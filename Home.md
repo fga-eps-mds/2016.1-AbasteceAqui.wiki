@@ -1,1 +1,1 @@
-Welcome to the 2016.1-AbasteceAqui wiki!
+![logoPrincipal](http://i.imgur.com/LF15mw1.png)
