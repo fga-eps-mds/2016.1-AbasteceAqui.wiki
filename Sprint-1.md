@@ -32,6 +32,7 @@ Responsáveis: @MarcoRLK @andersonms1
 ![Imgur](http://i.imgur.com/jPRkqSf.png)
 
 ## 3.3 Freqüência
+![Imgur](http://i.imgur.com/0DLIXZA.png)
 
 # 4. Qualidade
 ## 4.1 Saikuro
