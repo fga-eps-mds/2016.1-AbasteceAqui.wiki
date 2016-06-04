@@ -14,6 +14,13 @@ Eu como Gerente desejo configurar uma integração continua. Para diminuir um es
 
 Responsáveis: @jonnatas
 
+### TS 08 - Implementar Testes Funcionais
+Eu Como Desenvolvedor
+Desejo implementar testes funcionais das funcionalidades existentes
+Para garantir o comportamento correto das requisições da aplicação .
+
+Responsáveis: @MarcoRLK @andersonms1
+
 # 2. Resultados
 ## 2.1 EVM
 ## 2.2 Burndown
