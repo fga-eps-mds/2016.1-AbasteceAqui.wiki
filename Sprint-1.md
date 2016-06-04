@@ -27,6 +27,7 @@ Responsáveis: @MarcoRLK @andersonms1
 ## 2.3 Velocity
 # 3. Quadros 
 ## 3.1 Conhecimento
+![Imgur](http://i.imgur.com/EIwn6js.png)
 
 ## 3.2 Pareamento
 ![Imgur](http://i.imgur.com/jPRkqSf.png)
