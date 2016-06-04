@@ -27,8 +27,12 @@ Responsáveis: @MarcoRLK @andersonms1
 ## 2.3 Velocity
 # 3. Quadros 
 ## 3.1 Conhecimento
+
 ## 3.2 Pareamento
+![Imgur](http://i.imgur.com/jPRkqSf.png)
+
 ## 3.3 Freqüência
+
 # 4. Qualidade
 ## 4.1 Saikuro
 ## 4.2 Rails Best Practices
