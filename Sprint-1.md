@@ -10,9 +10,7 @@
 ![Imgur](http://i.imgur.com/kIBEuvR.png)
 
 ### TS 03 - Configurar Integração Contínua 
-Eu Como Gerente
-Desejo configurar uma integração continua.
-Para diminuir um esforço em atividades que podem ser automatizadas.
+Eu como Gerente desejo configurar uma integração continua. Para diminuir um esforço em atividades que podem ser automatizadas.
 
 Responsáveis: @jonnatas
 
