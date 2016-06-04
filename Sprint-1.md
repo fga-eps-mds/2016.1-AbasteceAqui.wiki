@@ -9,6 +9,13 @@
 ### US - 03
 ![Imgur](http://i.imgur.com/kIBEuvR.png)
 
+### TS 03 - Configurar Integração Contínua 
+Eu Como Gerente
+Desejo configurar uma integração continua.
+Para diminuir um esforço em atividades que podem ser automatizadas.
+
+Responsáveis: @jonnatas
+
 # 2. Resultados
 ## 2.1 EVM
 ## 2.2 Burndown
