@@ -6,6 +6,9 @@
 ![Imgur](http://i.imgur.com/f8fxob7.png)
 
 ## 1.3 Histórias De Usuário
+### US - 03
+![Imgur](http://i.imgur.com/kIBEuvR.png)
+
 # 2. Resultados
 ## 2.1 EVM
 ## 2.2 Burndown
