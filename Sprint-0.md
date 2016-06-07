@@ -1,7 +1,7 @@
 # 1. Planejamento Da Sprint
 ## 1.1 Papéis
 
-![Imgur](http://i.imgur.com/jrT47Tt.png)
+![](hhttps://lh3.googleusercontent.com/-FRoHiBl_EaY/V1cn-GSKmXI/AAAAAAAAAcU/t-3mQvmu-wUtQp8ovJ-NbV56r1y-88gBQCCo/s343/sprint%2B0.png)
 
 ## 1.2 Backlog Da Sprint
 
