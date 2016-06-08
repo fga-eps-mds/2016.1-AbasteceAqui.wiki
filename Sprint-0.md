@@ -5,7 +5,7 @@
 
 ## 1.2 Backlog Da Sprint
 
-![](http://i.imgur.com/2kAMrwX.png)
+![Imgur](http://i.imgur.com/4fhzQws.png)
 
 ## 1.3 Histórias De Usuário
 
