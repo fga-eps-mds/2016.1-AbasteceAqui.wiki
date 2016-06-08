@@ -23,8 +23,20 @@ Responsáveis: @MarcoRLK @andersonms1
 
 # 2. Resultados
 ## 2.1 EVM
+![Imgur](http://i.imgur.com/776zTYY.png)
+
+Gráfico de valor agregado
+![Imgur](http://i.imgur.com/NHnmkJM.png)
+
+Gráficos de performance
+![Imgur](http://i.imgur.com/i27ogdH.png)
+
 ## 2.2 Burndown
+![Imgur](http://i.imgur.com/4TdrVje.png)
+
 ## 2.3 Velocity
+![Imgur](http://i.imgur.com/VaULpsV.png)
+
 # 3. Quadros 
 ## 3.1 Conhecimento
 ![Imgur](http://i.imgur.com/EIwn6js.png)
