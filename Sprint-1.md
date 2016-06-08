@@ -37,7 +37,19 @@ Responsáveis: @MarcoRLK @andersonms1
 
 # 4. Qualidade
 ## 4.1 Saikuro
+![Classes](http://i.imgur.com/PMviFaK.png)
+
+![methods](http://i.imgur.com/Y2jgNWa.png)
+
+![files](http://i.imgur.com/ZL38VqC.png)
 ## 4.2 Rails Best Practices
+![Imgur](http://i.imgur.com/FLwGg2I.png)
+
 ## 4.3 Cobertura (Rspec)
+![Imgur](http://i.imgur.com/io9fYj1.png)
+
 ## 4.4 Stats
+![Imgur](http://i.imgur.com/lVzybQZ.png)
+
 ## 4.5 Flay
+![Imgur](http://i.imgur.com/8PRmixh.png)
