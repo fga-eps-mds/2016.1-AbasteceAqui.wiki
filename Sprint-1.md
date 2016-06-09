@@ -68,7 +68,7 @@ Gráficos de performance
 ![Imgur](http://i.imgur.com/io9fYj1.png)
 
 ## 4.4 Stats
-![Imgur](http://i.imgur.com/lVzybQZ.png)
+![Imgur](http://i.imgur.com/65GYTkp.png)
 
 ## 4.5 Flay
 ![Imgur](http://i.imgur.com/8PRmixh.png)
