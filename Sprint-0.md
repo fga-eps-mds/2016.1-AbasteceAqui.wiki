@@ -73,11 +73,16 @@ Responsáveis: **Thiago Lima e Marco Antônio**
 ![](http://i.imgur.com/pOJUxtv.png)
 # 4. Qualidade
 ## 4.1 Saikuro
+
+#### Métricas Fornecidas pelo Saikuro
+
 **4.1.1 Métrica 01**: Média de linhas de código por método, em uma classe.
+
+**4.1.2 Métrica 02**: A complexidade ciclomática, refere-se ao numero de caminhos independentes que o software pode seguir. Sendo ideal a complexidade ser a miníma possível.
+
 
 ![Classes](http://i.imgur.com/nCInjFt.png)
 
-**4.1.2 Métrica 02**: A complexidade ciclomática, refere-se ao numero de caminhos independentes que o software pode seguir. Sendo ideal a complexidade ser a miníma possível.
 
 ![Methods](http://i.imgur.com/ugrSLXg.png)
 
