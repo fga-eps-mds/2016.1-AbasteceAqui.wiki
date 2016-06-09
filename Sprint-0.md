@@ -77,7 +77,7 @@ Responsáveis: **Thiago Lima e Marco Antônio**
 
 ![Classes](http://i.imgur.com/nCInjFt.png)
 
-**4.1.2 Métrica 02**: A complexidade ciclomática, refere-se ao numero de caminhos independentes que o software pode seguir. Sendo ideal na ACCM o minimo valor possível.
+**4.1.2 Métrica 02**: A complexidade ciclomática, refere-se ao numero de caminhos independentes que o software pode seguir. Sendo ideal a complexidade ser a miníma possível.
 
 ![Methods](http://i.imgur.com/ugrSLXg.png)
 
