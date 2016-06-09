@@ -9,9 +9,11 @@
 
 ## 1.3 Histórias De Usuário
 
+### US01: Determinar rota para melhor abastecimento, entre dois munícipios - 13 Pontos
+
 ![](https://lh3.googleusercontent.com/-PsmdRaRKfyw/V1l9CAh3tgI/AAAAAAAAAcs/FGWxYMpaHlgomgYqd-V9qSsQ_UIIMgOkACCo/s639/Us01.PNG)
 
-### TS01 - 8 Pontos
+### TS01: Refatorar o Parser - 8 Pontos
 
 **Eu Como** Desenvolvedor
 
@@ -19,7 +21,7 @@
 
 **Para** que a base de dados seja atualizada constantemente
 
-### TS04 - 2 Pontos
+### TS04: Pesquisar e configurar a gem cucumber (teste funcional) - 2 Pontos
 
 **Eu Como** Desenvolvedor
 
@@ -27,7 +29,7 @@
 
 **Para** a automação de testes funcionais
 
-### TS05 - 3 Pontos
+### TS05: Atuar como Scrum Master - 3 Pontos
 
 **Eu Como** Gerente
 
@@ -35,7 +37,7 @@
 
 **Para** garantir que as práticas do scrum serão respeitadas.
 
-### TS06 - 2 Pontos
+### TS06: Atuar como Product Owner - 2 Pontos
 
 **Eu Como** Gerente
 
@@ -43,7 +45,7 @@
 
 **Para** garantir que o produto esteja de acordo com a visão do cliente.
 
-### TS07 - 5 Pontos
+### TS07: Atuar como Tracker - 5 Pontos
 
 **Eu Como** Gerente
 
