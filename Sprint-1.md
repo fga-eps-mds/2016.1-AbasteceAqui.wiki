@@ -10,8 +10,10 @@
 ![Imgur](http://i.imgur.com/kIBEuvR.png)
 
 ### TS 03: Configurar Integração Contínua - 8 Pontos
-**Eu** como Gerente 
-**Desejo** configurar uma integração continua** 
+**Eu como** Gerente 
+
+**Desejo** configurar uma integração continua 
+
 **Para** diminuir um esforço em atividades que podem ser automatizadas.
 
 Responsável: Jonnatas Lennon
