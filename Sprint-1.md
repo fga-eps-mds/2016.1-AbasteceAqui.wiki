@@ -10,17 +10,17 @@
 ![Imgur](http://i.imgur.com/kIBEuvR.png)
 
 ### TS 03: Configurar Integração Contínua - 8 Pontos
-** Eu como Gerente 
-** Desejo configurar uma integração continua 
-** Para diminuir um esforço em atividades que podem ser automatizadas.
+**Eu** como Gerente 
+**Desejo** configurar uma integração continua** 
+**Para** diminuir um esforço em atividades que podem ser automatizadas.
 
 Responsável: Jonnatas Lennon
 
 ### TS 08 - Implementar Testes Funcionais - 5 Pontos
 
-** Eu Como Desenvolvedor
-** Desejo implementar testes funcionais das funcionalidades existentes
-** Para garantir o comportamento correto das requisições da aplicação .
+**Eu** Como Desenvolvedor
+**Desejo** implementar testes funcionais das funcionalidades existentes
+**Para** garantir o comportamento correto das requisições da aplicação .
 
 Responsáveis: Marco Antônio e Anderson Silva
 
