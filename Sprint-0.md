@@ -21,6 +21,8 @@
 
 **Para** que a base de dados seja atualizada constantemente
 
+Responsáveis: Victor Henrique e Anderson Silva
+
 ### TS04: Pesquisar e configurar a gem cucumber (teste funcional) - 2 Pontos
 
 **Eu Como** Desenvolvedor
@@ -28,6 +30,8 @@
 **Desejo** pesquisar e configurar o cucumber
 
 **Para** a automação de testes funcionais
+
+Responsáveis: Thiago Lima e Marco Antônio
 
 ### TS05: Atuar como Scrum Master - 3 Pontos
 
