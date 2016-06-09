@@ -56,11 +56,12 @@ Gráficos de performance
 
 # 4. Qualidade
 ## 4.1 Saikuro
+![Imgur](http://i.imgur.com/PxagyAi.png)
+
 ![Classes](http://i.imgur.com/PMviFaK.png)
 
-![methods](http://i.imgur.com/Y2jgNWa.png)
-
 ![files](http://i.imgur.com/ZL38VqC.png)
+
 ## 4.2 Rails Best Practices
 ![Imgur](http://i.imgur.com/FLwGg2I.png)
 
