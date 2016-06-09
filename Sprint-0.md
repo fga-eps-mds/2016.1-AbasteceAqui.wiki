@@ -89,6 +89,7 @@ Responsáveis: **Thiago Lima e Marco Antônio**
 ![Arquivos](http://i.imgur.com/upQgvHg.png)
 
 ## 4.2 Rails Best Practices
+**Métrica 03:** Refere-se a tópicos no código-fonte de um programa, que possivelmente indicam problemas arquiteturais 
 ![Rails Best Practices](http://i.imgur.com/U6WdANS.png)
 
 ## 4.3 Cobertura (Rspec)
