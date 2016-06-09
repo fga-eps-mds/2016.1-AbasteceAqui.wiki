@@ -16,7 +16,7 @@
 
 **Para** diminuir um esforço em atividades que podem ser automatizadas.
 
-Responsável: Jonnatas Lennon
+Responsável: **Jonnatas Lennon**
 
 ### TS 08 - Implementar Testes Funcionais - 5 Pontos
 
@@ -26,7 +26,7 @@ Responsável: Jonnatas Lennon
 
 **Para** garantir o comportamento correto das requisições da aplicação.
 
-Responsáveis: Marco Antônio e Anderson Silva
+Responsáveis: **Marco Antônio e Anderson Silva**
 
 # 2. Resultados
 ## 2.1 EVM
