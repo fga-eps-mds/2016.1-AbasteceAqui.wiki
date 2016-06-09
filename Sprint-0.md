@@ -73,6 +73,7 @@ Responsáveis: **Thiago Lima e Marco Antônio**
 ![](http://i.imgur.com/pOJUxtv.png)
 # 4. Qualidade
 ## 4.1 Saikuro
+### 4.1.1 Descrição: Média de linhas de código por método, em uma classe. Métodos grandes podem levar a uma alta complexidade. 
 
 ![Classes](http://i.imgur.com/nCInjFt.png)
 
