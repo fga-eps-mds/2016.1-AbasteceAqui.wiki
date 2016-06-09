@@ -65,7 +65,7 @@ Gráficos de performance
 ![Imgur](http://i.imgur.com/FLwGg2I.png)
 
 ## 4.3 Cobertura (Rspec)
-![Imgur](http://i.imgur.com/io9fYj1.png)
+![Imgur](http://i.imgur.com/xnYnPXj.png)
 
 ## 4.4 Stats
 ![Imgur](http://i.imgur.com/65GYTkp.png)
