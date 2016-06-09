@@ -18,9 +18,11 @@ Responsável: Jonnatas Lennon
 
 ### TS 08 - Implementar Testes Funcionais - 5 Pontos
 
-**Eu** Como Desenvolvedor
+**Eu Como** Desenvolvedor
+
 **Desejo** implementar testes funcionais das funcionalidades existentes
-**Para** garantir o comportamento correto das requisições da aplicação .
+
+**Para** garantir o comportamento correto das requisições da aplicação.
 
 Responsáveis: Marco Antônio e Anderson Silva
 
