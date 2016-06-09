@@ -6,20 +6,23 @@
 ![Imgur](http://i.imgur.com/f8fxob7.png)
 
 ## 1.3 Histórias De Usuário
-### US - 03
+### US 03: Gráfico dos preços dos combustíveis dos munícipio no decorrer do anos. 5 Pontos
 ![Imgur](http://i.imgur.com/kIBEuvR.png)
 
-### TS 03 - Configurar Integração Contínua 
-Eu como Gerente desejo configurar uma integração continua. Para diminuir um esforço em atividades que podem ser automatizadas.
+### TS 03: Configurar Integração Contínua - 8 Pontos
+** Eu como Gerente 
+** Desejo configurar uma integração continua 
+** Para diminuir um esforço em atividades que podem ser automatizadas.
 
-Responsáveis: @jonnatas
+Responsável: Jonnatas Lennon
 
-### TS 08 - Implementar Testes Funcionais
-Eu Como Desenvolvedor
-Desejo implementar testes funcionais das funcionalidades existentes
-Para garantir o comportamento correto das requisições da aplicação .
+### TS 08 - Implementar Testes Funcionais - 5 Pontos
 
-Responsáveis: @MarcoRLK @andersonms1
+** Eu Como Desenvolvedor
+** Desejo implementar testes funcionais das funcionalidades existentes
+** Para garantir o comportamento correto das requisições da aplicação .
+
+Responsáveis: Marco Antônio e Anderson Silva
 
 # 2. Resultados
 ## 2.1 EVM
