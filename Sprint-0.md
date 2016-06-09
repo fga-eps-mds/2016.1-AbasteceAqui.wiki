@@ -9,7 +9,7 @@
 
 ## 1.3 Histórias De Usuário
 
-!(https://lh3.googleusercontent.com/-PsmdRaRKfyw/V1l9CAh3tgI/AAAAAAAAAcs/FGWxYMpaHlgomgYqd-V9qSsQ_UIIMgOkACCo/s639/Us01.PNG)
+![](https://lh3.googleusercontent.com/-PsmdRaRKfyw/V1l9CAh3tgI/AAAAAAAAAcs/FGWxYMpaHlgomgYqd-V9qSsQ_UIIMgOkACCo/s639/Us01.PNG)
 
 ### TS01 - 8 Pontos
 
