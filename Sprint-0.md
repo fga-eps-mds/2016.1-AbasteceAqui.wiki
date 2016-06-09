@@ -63,6 +63,7 @@ Responsáveis: **Thiago Lima e Marco Antônio**
 ## 2.2 Burndown
 ![](http://i.imgur.com/MIYT6fo.png)
 ## 2.3 Velocity
+![](https://lh3.googleusercontent.com/-IU76dxjODtE/V1nH5476nYI/AAAAAAAAAdM/JE8VIXm0U7k9FAtaTzT2ip12jSHi32BhgCCo/s599/velocity1.png)
 # 3. Quadros 
 ## 3.1 Conhecimento
 ![](http://i.imgur.com/R3PhEfC.png)
