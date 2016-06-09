@@ -73,7 +73,8 @@ Responsáveis: **Thiago Lima e Marco Antônio**
 ![](http://i.imgur.com/pOJUxtv.png)
 # 4. Qualidade
 ## 4.1 Saikuro
-### 4.1.1 Descrição: Média de linhas de código por método, em uma classe. Métodos grandes podem levar a uma alta complexidade. 
+**4.1.1 Métrica 01**: Média de linhas de código por método, em uma classe.
+**4.1.2 Métrica 02**: A complexidade ciclomática, refere-se ao numero de caminhos independentes que o software pode seguir. Sendo ideal na ACCM o minimo valor possível.
 
 ![Classes](http://i.imgur.com/nCInjFt.png)
 
