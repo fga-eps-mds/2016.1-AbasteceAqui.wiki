@@ -1,8 +1,19 @@
-# 1. Planejamento Da Sprint
+# 1. Planejamento da Sprint
 ## 1.1 Papéis
 ![](https://lh3.googleusercontent.com/-od489UaZvV0/V1xzpyNnd6I/AAAAAAAAAeI/15r2jbrvZlISI_2GerX1eMur7hC61ltSQCCo/s876/papeis%2Bsprint%2B2.PNG)
-## 1.2 Backlog Da Sprint
+## 1.2 Backlog da Sprint
+![](https://lh3.googleusercontent.com/-mPABfBPbMlI/V1x0QNM_TcI/AAAAAAAAAeU/a0pofKXCkfwTC1JENTUl8xxt88pA4FiRwCCo/s289/planejamento%2Bsprint%2B1.PNG)
 ## 1.3 Histórias De Usuário
+### US04: Visualizar gráficos dos preços dos combustíveis por estado, mensal - 5 pontos.
+![](https://lh3.googleusercontent.com/-U9yWhBuc12s/V1x5D26BLGI/AAAAAAAAAfg/-390g4rhYSQST4SgPxrXriXm-ptXi3CigCCo/s692/us04.PNG)
+
+### US05: Visualizar gráficos dos preços dos combustíveis por estado, no decorrer dos anos - 5 pontos.
+![](https://lh3.googleusercontent.com/-VsUrqRTv0HM/V1x5IWxST4I/AAAAAAAAAfg/i7RjzpfSxWc3JrqfZJU1R4s1vBYAqAMdACCo/s691/us05.PNG)
+
+### US08 - Visualizar ranking dos municípios no estado com base no preço dos combustíveis - 5 pontos.
+![](https://lh3.googleusercontent.com/-BBiUqRC8XPo/V1x5KUt8wtI/AAAAAAAAAfY/aLzuDspvilkUDJqSC-HW-vrtd0SeTwMvACCo/s667/us08.PNG)
+
+
 # 2. Resultados
 ## 2.1 EVM
 ## 2.2 Burndown
