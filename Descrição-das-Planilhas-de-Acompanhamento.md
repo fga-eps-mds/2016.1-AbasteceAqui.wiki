@@ -52,3 +52,12 @@ Descrição: Número de métodos por classe.
 **Indicador:**  Não foi encontrado na literatura um padrão que defina qual o máximo de código duplicado aceitável, apenas que menos duplicação é melhor, logo a equipe seguiu essa lógica, que é produzir a menor quantidade de código duplicado possível.
 
 **Estratégia de solução:** Remover duplicações que não causem impactos ao código.
+
+#### 7.5 Cobertura de código
+
+**Descrição: Medir quais métodos foram testados no código e quantos porcento deles foi testado.
+
+**Indicador:** A equipe seguiu uma das restrições do projeto que é de no mínimo 90% de cobertura de teste.
+
+**Estratégia de solução:** Testar o máximo possivel de métodos desenvolvidos.
+
