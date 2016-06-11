@@ -3,7 +3,7 @@
 
 * [Planejamento da Release](Planejamento-Da-Release)
  * [Backlog do Produto](Backlog-Do-Produto)
-* [Descrição das Planilhas de Acompanhamento](https://github.com/fga-gpp-mds/2016.1-AbasteceAqui/wiki/M%C3%A9tricas-e-Indicadores)
+* [Descrição das Planilhas de Acompanhamento](https://github.com/fga-gpp-mds/2016.1-AbasteceAqui/wiki/Descri%C3%A7%C3%A3o-das-Planilhas-de-Acompanhamento)
 
 Data de Inicio|Data de Fim| 
 ------------ | -------------
