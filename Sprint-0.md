@@ -59,7 +59,7 @@ Responsáveis: **Thiago Lima e Marco Antônio**
 
 # 2. Resultados
 ## 2.1 EVM
-![](http://i.imgur.com/UaL4bs9.png)
+![](http://i.imgur.com/1CDr0HC.png)
 
 ### 2.1.1 Descrição dos Resultados
 
