@@ -60,6 +60,15 @@ Responsáveis: **Thiago Lima e Marco Antônio**
 # 2. Resultados
 ## 2.1 EVM
 ![](http://i.imgur.com/IAVBHtX.png)
+
+### 2.1.1 Descrição dos Resultados
+
+* Nessa Sprint, uma história (US01), deixou de ser agregada, com isso, obtivemos uma diferença entre o valor agregado, planejado e real. 
+
+* Isso se deu pelo motivo de a equipe definir que apesar de uma história não tenha sido agragada completamente, existiu um esforço relacionada a ela.
+
+* Com isso definido, foi decidido pela equipe e os desenvolvedores da história que foram terminados 5 pontos dos 13 planejados para a mesma.
+
 ## 2.2 Burndown
 ![](http://i.imgur.com/MIYT6fo.png)
 ## 2.3 Velocity
