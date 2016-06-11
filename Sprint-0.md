@@ -65,9 +65,11 @@ Responsáveis: **Thiago Lima e Marco Antônio**
 
 * Nessa Sprint, uma história (US01), deixou de ser agregada, com isso, obtivemos uma diferença entre o valor agregado, planejado e real. 
 
-* Isso se deu pelo motivo de a equipe definir que apesar de uma história não tenha sido agragada completamente, existiu um esforço relacionada a ela.
+* Porém, a equipe definiu que apesar de uma história não tenha sido agragada completamente, existiu um esforço relacionado a ela.
 
 * Com isso definido, foi decidido pela equipe e os desenvolvedores da história que foram terminados 5 pontos dos 13 planejados para a mesma.
+
+* Por esse motivo os pontos agregados foram 20 e os pontos completos reais, foram 25. A partir disso existiu a diferença entre o valor agregado e o real. Já que realmente existiu trabalho referente a história, mas a mesma não foi agregada ao "cliente".
 
 ## 2.2 Burndown
 ![](http://i.imgur.com/MIYT6fo.png)
