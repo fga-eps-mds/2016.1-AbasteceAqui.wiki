@@ -27,5 +27,28 @@
 **Indicador**:
 ![](https://lh3.googleusercontent.com/-ifk0MpeBw3E/V1xV4Xihi0I/AAAAAAAAAds/QsfYayeQVkgu_PFNX5_IHvCrfvxwqkHAQCCo/s912/sprint%2Bindicador.png)
 
-**Estratégia de solução:** Refatorar o código até que o número de caminhos independentes que o software pode seguir seja reduzido ao mínimo, e sem comprometer a funcionalidade refatorada
+**Estratégia de solução:** Refatorar o código até que o número de caminhos independentes que o software pode seguir seja reduzido ao mínimo, e sem comprometer a funcionalidade refatorada.
 
+### 7.2 Stats
+
+Descrição: Número de métodos por classe.
+
+**Indicador**: Para aumentar a coesão do código, deve fazer com que uma classe deve possua poucas responsabilidades. Como definir um número mágico como limite é muito subjetivo, a equipe definiu que as classes que possuem um maior número de métodos, devem sempre ser analisadas afim de uma possível refatoração dessa classe, em uma ou mais classes.
+
+**Estratégia de solução:** Se necessário refatorar o código em novas classes, diminuindo assim a responsabilidade das mesmas.
+
+### 7.3 Rails best practices
+
+**Descrição:** Esta relacionada a tópicos no código-fonte de um programa, que possivelmente indicam problemas arquiteturais.
+
+**Indicador**:  A métrica gera um log com warnings de possíveis arquivos que possam estar fora do padrão rails, logo a equipe definiu que todos os warnings devem ser analisados e se possível o código em questão deve ser refatorado.
+
+**Estratégia de solução:** Refatorar as partes do código identificadas com problemas.
+
+### 7.4 Flay
+
+**Descrição:** Código idêntico ou muito similar existente em mais de um local.
+
+**Indicador:**  Não foi encontrado na literatura um padrão que defina qual o máximo de código duplicado aceitável, apenas que menos duplicação é melhor, logo a equipe seguiu essa lógica, que é produzir a menor quantidade de código duplicado possível.
+
+**Estratégia de solução:** Remover duplicações que não causem impactos ao código.
