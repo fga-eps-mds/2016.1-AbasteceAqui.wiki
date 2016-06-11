@@ -30,7 +30,7 @@ Responsáveis: **Marco Antônio e Anderson Silva**
 
 # 2. Resultados
 ## 2.1 EVM
-![Imgur](http://i.imgur.com/776zTYY.png)
+![Imgur](http://i.imgur.com/JSCFFrl.png)
 
 Gráfico de valor agregado
 ![Imgur](http://i.imgur.com/NHnmkJM.png)
