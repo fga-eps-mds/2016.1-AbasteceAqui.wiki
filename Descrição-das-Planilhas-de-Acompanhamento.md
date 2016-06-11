@@ -16,13 +16,13 @@
 
 #### Métricas Fornecidas pelo Saikuro
 
-**7.1.1 Métrica 01:** Média de linhas de código por método, em uma classe.
+**7.1.1 Descrição Métrica 01:** Média de linhas de código por método, em uma classe.
 
 **Indicador:** Para aumentar a coesão do código, um único método deve possuir poucas responsabilidades. Como definir um número mágico como limite é muito subjetivo, a equipe definiu que os métodos que possuem um maior número de linhas, devem sempre ser analisados afim de uma possível refatoração desse método, em um ou mais métodos.
 
 **Estratégia de solução:** Evitar métodos grandes, refatorando os mesmos em métodos menores.
 
-**8.1.2 Métrica 02**: Complexidade ciclomática, está métrica refere-se ao numero de caminhos independentes que o software pode seguir. Sendo ideal a complexidade ser a miníma possível.
+**8.1.2 Descrição Métrica 02**: Complexidade ciclomática, está métrica refere-se ao numero de caminhos independentes que o software pode seguir. Sendo ideal a complexidade ser a miníma possível.
 
 **Indicador**:
 ![](https://lh3.googleusercontent.com/-ifk0MpeBw3E/V1xV4Xihi0I/AAAAAAAAAds/QsfYayeQVkgu_PFNX5_IHvCrfvxwqkHAQCCo/s912/sprint%2Bindicador.png)
@@ -31,7 +31,7 @@
 
 ### 7.2 Stats
 
-Descrição: Número de métodos por classe.
+**Descrição:** Número de métodos por classe.
 
 **Indicador**: Para aumentar a coesão do código, deve fazer com que uma classe deve possua poucas responsabilidades. Como definir um número mágico como limite é muito subjetivo, a equipe definiu que as classes que possuem um maior número de métodos, devem sempre ser analisadas afim de uma possível refatoração dessa classe, em uma ou mais classes.
 
@@ -55,7 +55,7 @@ Descrição: Número de métodos por classe.
 
 #### 7.5 Cobertura de código
 
-**Descrição: Medir quais métodos foram testados no código e quantos porcento deles foi testado.
+**Descrição:** Medir quais métodos foram testados no código e quantos porcento deles foi testado.
 
 **Indicador:** A equipe seguiu uma das restrições do projeto que é de no mínimo 90% de cobertura de teste.
 
