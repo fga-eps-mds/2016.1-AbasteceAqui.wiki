@@ -1,8 +1,9 @@
 ![logoPrincipal](http://i.imgur.com/LF15mw1.png)
 
 
-* [Planejamento Da Release](Planejamento-Da-Release)
- * [Backlog Do Produto](Backlog-Do-Produto)
+* [Planejamento da Release](Planejamento-Da-Release)
+ * [Backlog do Produto](Backlog-Do-Produto)
+* [Métricas e Indicadores](https://github.com/fga-gpp-mds/2016.1-AbasteceAqui/wiki/M%C3%A9tricas-e-Indicadores)
 
 Data de Inicio|Data de Fim| 
 ------------ | -------------
