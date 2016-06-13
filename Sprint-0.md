@@ -89,7 +89,7 @@ Responsáveis: **Thiago Lima e Marco Antônio**
 ## 4.2 Rails Best Practices
 ![Rails Best Practices](http://i.imgur.com/U6WdANS.png)
 
-### 4.2.1
+### 4.2.1 Descrição dos resultados
 * Com a coleta desta métrica, percebeu-se que existem possíveis 17 arquivos a serem refatorados no projeto, para que estejam de acordo com as melhores práticas do Rails, entre estes arquivos estão helpers, views e migrations. Provavelmente, existirá uma nova história técnica para esta refatoração na Sprint seguinte, a Sprint 1.
 
 ## 4.3 Cobertura (Rspec)
