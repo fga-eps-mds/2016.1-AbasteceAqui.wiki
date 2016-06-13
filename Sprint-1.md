@@ -42,7 +42,7 @@ Responsáveis: **Marco Antônio e Anderson Silva**
 ![Imgur](http://i.imgur.com/4TdrVje.png)
 
 ### 2.2.1 Descrição dos resultados
-* De acordo com o gráfico do burndown, podemos ver que de acordo com a reta referente aos pontos planejados da Sprint, foi planejado que os pontos seriam concluídos pouco a pouco no decorrer dos dias pertencentes a ela, diferentemente a Sprint 0, a equipe conseguiu queimar os pontos pouco a pouco, assemelhando-se bem mais com o que foi planejado. Algo que fica bem visível no gráfico, onde as linhas estão bem mais próximas que na Sprint anterior. Outro ponto importante, é que desta todos os pontos planejados foram entregues, além de 8 pontos adicionais planejados para a Sprint 0 e que só foram entregues nessa Sprint.
+* De acordo com o gráfico do burndown, podemos ver que de acordo com a reta referente aos pontos planejados da Sprint, foi planejado que os pontos seriam concluídos pouco a pouco no decorrer dos dias pertencentes a ela, diferentemente a Sprint 0, a equipe conseguiu queimar os pontos pouco a pouco, assemelhando-se bem mais com o que foi planejado. Algo que fica bem visível no gráfico, onde as linhas estão bem mais próximas que na Sprint anterior. Outro ponto importante, é que desta vez todos os pontos planejados foram entregues, além de 8 pontos adicionais planejados para a Sprint 0 e que só foram entregues nessa Sprint.
 
 ## 2.3 Velocity
 ![Imgur](http://i.imgur.com/VaULpsV.png)
