@@ -81,7 +81,7 @@ Responsáveis: **Thiago Lima e Marco Antônio**
 ![](https://lh3.googleusercontent.com/-IU76dxjODtE/V1nH5476nYI/AAAAAAAAAdM/JE8VIXm0U7k9FAtaTzT2ip12jSHi32BhgCCo/s599/velocity1.png)]
 
 ### 2.3.1 Descrição dos resultados
-* Como o gráfico do velocity é uma referência que baseada em quantos pontos um time está entregando por Sprint. Esse primeiro velocity não será tão útil, pois não há como fazer ainda uma média entre Sprints. No caso,o time usaria esta informação para saber até quantos pontos de complexidade ele consegue assumir por Sprint. No caso desta Sprint, foram entregues 25 dos 33 planejados, levando-se em consideração pontos completos reais e não agregados.
+* Como o gráfico do velocity é uma referência baseada em quantos pontos um time está entregando por Sprint. Esse primeiro velocity não será tão útil, pois não há como fazer ainda uma média entre Sprints. No caso,o time usaria esta informação para saber até quantos pontos de complexidade ele consegue assumir por Sprint. No caso desta Sprint, foram entregues 25 dos 33 planejados, levando-se em consideração pontos completos reais e não agregados.
 
 # 3. Quadros 
 ## 3.1 Conhecimento
