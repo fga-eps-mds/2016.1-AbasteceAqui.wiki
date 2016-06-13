@@ -73,8 +73,14 @@ Responsáveis: **Thiago Lima e Marco Antônio**
 
 ## 2.2 Burndown
 ![](http://i.imgur.com/MIYT6fo.png)
+
+* De acordo com o gráfico do burndown, podemos ver que de acordo com a reta referente aos pontos planejados da Sprint, foi planejado que os pontos seriam concluídos pouco a pouco no decorrer dos dias pertencentes a ela, entretanto não foi o que aconteceu, sendo que a maioria dos pontos concluídos foram entregues mais no ínicio e no final da Sprint. Algo que provavelmente impactou na não entrega de 13 pontos planejados.
+
 ## 2.3 Velocity
-![](https://lh3.googleusercontent.com/-IU76dxjODtE/V1nH5476nYI/AAAAAAAAAdM/JE8VIXm0U7k9FAtaTzT2ip12jSHi32BhgCCo/s599/velocity1.png)
+![](https://lh3.googleusercontent.com/-IU76dxjODtE/V1nH5476nYI/AAAAAAAAAdM/JE8VIXm0U7k9FAtaTzT2ip12jSHi32BhgCCo/s599/velocity1.png)]
+
+* Como o gráfico do velocity uma referência que é baseada em quantos pontos um time está entregando por Sprint. Esse primeiro velocity não será tão útil, pois não há como fazer ainda uma média entre Sprints. No caso,o time usaria esta informação para saber até quantos pontos de complexidade ele consegue assumir por Sprint. No caso desta Sprint, foram entregues 25 dos 33 planejados, levando-se em consideração pontos completos reais e não agregados.
+
 # 3. Quadros 
 ## 3.1 Conhecimento
 ![](http://i.imgur.com/R3PhEfC.png)
