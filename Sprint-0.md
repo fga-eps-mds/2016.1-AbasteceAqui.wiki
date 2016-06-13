@@ -123,4 +123,4 @@ Responsáveis: **Thiago Lima e Marco Antônio**
 ![Flay](http://i.imgur.com/2cmzgWN.png)
 
 ### 4.5.1 Descrição dos resultados
-* De acordo com a métrica, não houve criação de duplicidade de código durante a Sprint, portanto não será programada refatoração de código para este objetivo na Sprint 1.
+* De acordo com a métrica, houve uma pequeno acréscimo de duplicidade de código durante a Sprint com relação a métrica coletada anteriormente, entretanto o grupo decidiu que não será programada nenhuma refatoração de código para este objetivo na Sprint 1.
