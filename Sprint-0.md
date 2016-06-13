@@ -109,13 +109,13 @@ Responsáveis: **Thiago Lima e Marco Antônio**
 ![Rails Best Practices](http://i.imgur.com/U6WdANS.png)
 
 ### 4.2.1 Descrição dos resultados
-* Com a coleta desta métrica, percebeu-se que existem possíveis 17 arquivos a serem refatorados no projeto, para que estejam de acordo com as melhores práticas do Rails, entre estes arquivos estão helpers, views e migrations. Provavelmente, existirá uma nova história técnica para esta refatoração na Sprint seguinte, a Sprint 1.
+* Com a coleta desta métrica, percebeu-se que existem possíveis 17 arquivos a serem refatorados no projeto, para que estejam de acordo com as melhores práticas do Rails, entre estes arquivos estão helpers, views e migrations. Provavelmente, existirá uma nova história técnica para esta refatoração na Sprint seguinte, a Sprint 1. É possível perceber que existem muitas refatorações fáceis de serem feitas, pois se tratam apenas de identação de código.
 
 ## 4.3 Cobertura (Rspec)
 ![Cobertura](http://i.imgur.com/ibvGLD2.png)
 
 ### 4.3.1 Descrição dos resultados
-* O time conseguiu manter a cobertura de testes no código em 100%, algo que já havia sido alcançado na primeira release com a metodologia tradicional. A cobertura de código é a métrica está sendo tratada como prioritária, ou seja, o código é sempre refatorado pela equipe, de modo que a cobertura atinja o seu máximo.Desta forma, não será necessária a introdução de uma nova história para refatoração dos testes para a Sprint seguinte
+* O time conseguiu manter a cobertura de testes no código em 100%, algo que já havia sido alcançado na primeira release com a metodologia tradicional. A cobertura de código é a métrica está sendo tratada como prioritária, ou seja, o código é sempre refatorado pela equipe, de modo que a cobertura atinja o seu máximo. Desta forma, não será necessária a introdução de uma nova história para refatoração dos testes para a Sprint seguinte.
 
 ## 4.4 Stats
 ![Stats](http://i.imgur.com/2Egx0cr.png)
