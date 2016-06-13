@@ -1,11 +1,11 @@
-# 1. Planejamento Da Sprint
+# 1. Planejamento da Sprint
 ## 1.1 Papéis
 ![Imgur](http://i.imgur.com/GzLT9rG.png)
 
-## 1.2 Backlog Da Sprint
+## 1.2 Backlog da Sprint
 ![Imgur](http://i.imgur.com/f8fxob7.png)
 
-## 1.3 Histórias De Usuário
+## 1.3 Histórias de Usuário
 ### US 03: Gráfico dos preços dos combustíveis dos munícipio no decorrer do anos. 5 Pontos
 ![Imgur](http://i.imgur.com/kIBEuvR.png)
 
@@ -32,17 +32,22 @@ Responsáveis: **Marco Antônio e Anderson Silva**
 ## 2.1 EVM
 ![Imgur](http://i.imgur.com/JSCFFrl.png)
 
-Gráfico de valor agregado
+## 2.1.1 Gráfico de valor agregado
 ![Imgur](http://i.imgur.com/NHnmkJM.png)
 
-Gráficos de performance
+## 2.1.2 Gráficos de performance
 ![Imgur](http://i.imgur.com/i27ogdH.png)
 
 ## 2.2 Burndown
 ![Imgur](http://i.imgur.com/4TdrVje.png)
 
+### 2.2.1 Descrição dos resultados
+* De acordo com o gráfico do burndown, podemos ver que de acordo com a reta referente aos pontos planejados da Sprint, foi planejado que os pontos seriam concluídos pouco a pouco no decorrer dos dias pertencentes a ela, diferentemente a Sprint 0, a equipe conseguiu queimar os pontos pouco a pouco, assemelhando-se bem mais com o que foi planejado. Algo que fica bem visível no gráfico, onde as linhas estão bem mais próximas que na Sprint anterior. Outro ponto importante, é que desta todos os pontos planejados foram entregues, além de 8 pontos adicionais planejados para a Sprint 0 e que só foram entregues nessa Sprint.
+
 ## 2.3 Velocity
 ![Imgur](http://i.imgur.com/VaULpsV.png)
+
+* Como o gráfico do velocity é uma referência baseada em quantos pontos um time está entregando por Sprint. Já nesse velocity o time consegue visualizar melhor até quantos pontos de complexidade ele consegue assumir por Sprint. Pode-se notar que a média subiu consideravelmente com relação a Sprint 0.
 
 # 3. Quadros 
 ## 3.1 Conhecimento
@@ -53,6 +58,8 @@ Gráficos de performance
 
 ## 3.3 Freqüência
 ![Imgur](http://i.imgur.com/0DLIXZA.png)
+
+* Falta do membro da equipe Marco Antônio, justificada.
 
 # 4. Qualidade
 ## 4.1 Saikuro
