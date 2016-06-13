@@ -65,7 +65,7 @@ Responsáveis: **Thiago Lima e Marco Antônio**
 
 * Nessa Sprint, uma história (US01), deixou de ser agregada, com isso, obtivemos uma diferença entre o valor agregado, planejado e real. 
 
-* Porém, a equipe definiu que apesar de uma história não tenha sido agragada completamente, existiu um esforço relacionado a ela.
+* Porém, a equipe definiu que apesar de uma história não tenha sido agregada completamente, existiu um esforço relacionado a ela.
 
 * Com isso definido, foi decidido pela equipe e os desenvolvedores da história que foram terminados 5 pontos dos 13 planejados para a mesma.
 
