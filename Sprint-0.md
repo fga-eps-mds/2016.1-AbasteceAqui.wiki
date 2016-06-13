@@ -102,7 +102,8 @@ Responsáveis: **Thiago Lima e Marco Antônio**
 ![Arquivos](http://i.imgur.com/upQgvHg.png)
 
 ### 4.1.1 Descrição dos resultados
-* É notorio que deverá haver um refatoramento posterior das classes e dos métodos listados. Sendo as classe **"SearchController"** e **"State"** as candidatas a um maior refatoramento, devido a grande quantidade de linhas pertencentes a classe e a sua alta complexidade. Existindo alguns métodos prioritários a refatoração, sendo eles o **"self.search_county_research"** presente na classe *"County"* e o método **"self.calculate"** presente na classe **"Calculator"**, pois ambos tem complexidade e números de linhas mais elevado.
+* É notorio que deverá haver refatoramento posterior das classes e dos métodos listados. Sendo as classe **"SearchController"** e **"State"** as candidatas a este refatoramento, devido a grande quantidade de linhas pertencentes a classe e a sua alta complexidade. 
+* Existindo assim alguns métodos prioritários a refatoração, sendo eles o **"self.search_county_research"** presente na classe **"County"** e o método **"self.calculate"** presente na classe **"Calculator"**, pois ambos tem complexidade e números de linhas mais elevados.
 
 ## 4.2 Rails Best Practices
 ![Rails Best Practices](http://i.imgur.com/U6WdANS.png)
