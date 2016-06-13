@@ -102,7 +102,7 @@ Responsáveis: **Thiago Lima e Marco Antônio**
 ![Arquivos](http://i.imgur.com/upQgvHg.png)
 
 ### 4.1.1 Descrição dos resultados
-* É notorio que deverá haver refatoramento posterior das classes e dos métodos listados. Sendo as classe **"SearchController"** e **"State"** as candidatas a este refatoramento, devido a grande quantidade de linhas pertencentes a classe e a sua alta complexidade. 
+* É notorio que deverá haver refatoramento posterior das classes e dos métodos listados. Sendo as classe **"SearchController"** e **"State"** as candidatas a este refatoramento, devido a grande quantidade de linhas pertencentes a classe e a sua alta complexidade (9), sendo o indicador utilizado pela equipe é de que quando a complexidade chega ao nível 7 é preocupante, e deverá haver rafatoração. 
 * Existindo assim alguns métodos prioritários a refatoração, sendo eles o **"self.search_county_research"** presente na classe **"County"** e o método **"self.calculate"** presente na classe **"Calculator"**, pois ambos tem complexidade e números de linhas mais elevados.
 
 ## 4.2 Rails Best Practices
@@ -121,3 +121,6 @@ Responsáveis: **Thiago Lima e Marco Antônio**
 ![Stats](http://i.imgur.com/2Egx0cr.png)
 ## 4.5 Flay
 ![Flay](http://i.imgur.com/2cmzgWN.png)
+
+### 4.5.1 Descrição dos resultados
+* De acordo com a métrica, não houve criação de duplicidade de código durante a Sprint, portanto não será programada refatoração de código para este objetivo na Sprint 1.
