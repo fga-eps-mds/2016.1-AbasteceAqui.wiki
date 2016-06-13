@@ -90,10 +90,20 @@ Responsáveis: **Thiago Lima e Marco Antônio**
 ![](http://i.imgur.com/EDD0naf.png)
 ## 3.3 Freqüência
 ![](http://i.imgur.com/pOJUxtv.png)
-# 4. Qualidade
+# 4. Qualidade - Métricas
+## 4.1 Saikuro
+* Segue a ordem das classes que possuem maior complexidade e número de linhas:
 ![Classes](http://i.imgur.com/nCInjFt.png)
+
+* Seguem os métodos de maior complexidade e número de linhas:
 ![Methods](http://i.imgur.com/ugrSLXg.png)
+
+* Seguem os arquivos onde se situam maior complexidade e número de linhas:
 ![Arquivos](http://i.imgur.com/upQgvHg.png)
+
+### 4.1.1 Descrição dos resultados
+* É notorio que deverá haver um refatoramento posterior das classes e dos métodos listados. Sendo as classe **"SearchController"** e **"State"** as candidatas a um maior refatoramento, devido a grande quantidade de linhas pertencentes a classe e a sua alta complexidade. Existindo alguns métodos prioritários a refatoração, sendo eles o **"self.search_county_research"** presente na classe *"County"* e o método **"self.calculate"** presente na classe **"Calculator"**, pois ambos tem complexidade e números de linhas mais elevado.
+
 ## 4.2 Rails Best Practices
 ![Rails Best Practices](http://i.imgur.com/U6WdANS.png)
 
