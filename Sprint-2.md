@@ -20,6 +20,7 @@
 ## 2.3 Velocity
 # 3. Quadros 
 ## 3.1 Conhecimento
+![](https://lh3.googleusercontent.com/-UHUbVuI34_U/V19MmnKgOxI/AAAAAAAAAgY/nZk93LVjg4c6DwBK8UyR63_Bb9hqn2BtwCCo/s902/qdconhes02.PNG)
 ## 3.2 Pareamento
 ![](https://lh3.googleusercontent.com/-Yo408oWh3Ds/V19NOFIWHpI/AAAAAAAAAgw/5b7PEz8xJRMHeSSvDsMYcaxkH_8N6OvSwCCo/s907/qdS02.PNG)
 ## 3.3 Freqüência
