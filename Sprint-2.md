@@ -21,6 +21,7 @@
 # 3. Quadros 
 ## 3.1 Conhecimento
 ## 3.2 Pareamento
+![](https://lh3.googleusercontent.com/-Yo408oWh3Ds/V19NOFIWHpI/AAAAAAAAAgw/5b7PEz8xJRMHeSSvDsMYcaxkH_8N6OvSwCCo/s907/qdS02.PNG)
 ## 3.3 Freqüência
 # 4. Qualidade
 ## 4.1 Saikuro
