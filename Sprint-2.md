@@ -27,7 +27,20 @@
 ![](https://lh3.googleusercontent.com/-ATO67RAI8GU/V19Mjf3-BiI/AAAAAAAAAhA/pbaf6lqPK5Ymb71uBHplXrdY4hTUHEqAQCCo/s683/freqs2.PNG)
 # 4. Qualidade
 ## 4.1 Saikuro
+### Classes
+![Imgur](http://i.imgur.com/c1kNciK.png)
+
+### Métodos
+![Imgur](http://i.imgur.com/C8LNNX9.png)
+
 ## 4.2 Rails Best Practices
+![Imgur](http://i.imgur.com/b8TqI8Y.png)
+
 ## 4.3 Cobertura (Rspec)
+![Imgur](http://i.imgur.com/Knv8ZVw.png)
+
 ## 4.4 Stats
+![Imgur](http://i.imgur.com/hHJv3DE.png)
+
 ## 4.5 Flay
+![Imgur](http://i.imgur.com/RFKlh6u.png)
