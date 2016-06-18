@@ -23,13 +23,28 @@
 
 * Nessa sprint foram completos somente os pontos planejados, sem débitos ou pagamentos.
 
-### 2.1.2 Gráfico de Variação CV/SV
+# 2. Resultados
+## 2.1 EVM
 
-![CV/SV2](http://imgur.com/gMN3EVe.png)
+![EVM2](http://i.imgur.com/ROfsUen.png)
+
+### 2.1.1 Descrição Dos Resultados
+
+* Nessa sprint foram completos somente os pontos planejados, sem débitos ou pagamentos.
+
+### 2.1.2 Gráfico De Valor Agregado
+
+![Agregado2](http://i.imgur.com/VmgnKG9.png)
 
 ### 2.1.3 Gráfico De Perfomance CPI/SPI
 
 ![performance2](http://imgur.com/iLzd0Mv.png)
+
+### 2.1.4 Gráfico de Variação CV/SV
+
+![CV/SV2](http://imgur.com/gMN3EVe.png)
+
+
 
 ## 2.2 Burndown
 
