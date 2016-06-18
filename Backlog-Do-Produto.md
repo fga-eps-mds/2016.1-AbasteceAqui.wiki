@@ -1,6 +1,6 @@
 ## Histórias de Usuários
 
-### US01- Determinar uma rota entre dois municípios - 13 Pontos
+### US01- Determinar rota - 13 Pontos
 
 **Eu Como** Usuário
 
