@@ -60,6 +60,9 @@
 
 ## 4.2 Rails Best Practices
 ![Imgur](http://i.imgur.com/b8TqI8Y.png)
+### 4.2.1 Descrição dos resultados
+Nesta _Sprint_ obtivemos um alto valor nesta métrica, com o _Rails Best Practices_ indicando vários 
+ problemas de _dsign_ no código, com os valores obtendo praticamente o dobro em relação a _release_ passada, assim é necessário uma refatoração na próxima _Sprint_.
 
 ## 4.3 Cobertura (Rspec)
 ![Imgur](http://i.imgur.com/Knv8ZVw.png)
