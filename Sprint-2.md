@@ -22,7 +22,11 @@
 ### 2.1.1 Descrição Dos Resultados
 
 * Nessa sprint foram completos somente os pontos planejados, sem débitos ou pagamentos.
+
 ## 2.2 Burndown
+
+![BurnDown2](http://imgur.com/kvjegCN.png)
+
 ## 2.3 Velocity
 # 3. Quadros 
 ## 3.1 Conhecimento
