@@ -2,6 +2,11 @@
 
 ## 2. Burndown
 
+O Burndown é o gráfico utilizado pelas equipes Scrum para representar diariamente o progresso do trabalho em desenvolvimento. Ou seja, após cada dia de trabalho o gráfico apresenta a porção de trabalho finalizada em comparação com o trabalho total planejado. 
+
+É comum a Equipe de Desenvolvimento usar esse gráfico ao longo da Sprint, para medir os pontos das histórias finalizadas ao longo dos dias da Sprint e ter uma visibilidade do seu ritmo de trabalho, verificando se o ritmo está adequado para atingir a meta da sprint, cumprindo com o que foi planejado.
+
+
 ## 3. Velocity
 
 O velocity é uma medida para um projeto Scrum, que evidência a velocidade do time. Esse número é calculado após a entrega de cada Sprint e é atualizado com frequência. É uma referência importante, baseando-se na média dos pontos entregues das Sprints concluídas. O Time usa essas informação para saber até quantos pontos de história eles conseguem produzir por Sprint.
