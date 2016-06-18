@@ -74,19 +74,28 @@ Responsáveis: **Marco Antônio e Anderson Silva**
 
 # 4. Qualidade
 ## 4.1 Saikuro
-* Esta métrica refere-se a complexidade ciclomática, sendo dividas em Classes, Métodos e Arquivos, no qual nosso foco se concentrará na complexidade ciclomática nos métodos: 
+Esta métrica refere-se a complexidade ciclomática, sendo dividas em Classes, Métodos e Arquivos, no qual nosso foco se concentrará na complexidade ciclomática nos métodos: 
+
+## 4.1.2 Saikuro _Methods_.
+Complexidade referente aos métodos.
 ![Methods](http://i.imgur.com/PxagyAi.png)
 
-### 4.1.1 Descrição dos resultados sobre os métodos.
+### Descrição dos resultados sobre os métodos.
 * Como o valor máximo alcançado foi de 5, e como pela definição no plano de qualidade os valores entre 3 e 5 são considerados como "Good", então não existe a necessidade de refatoração destas classes nesta _Sprint_.
 
-* Seguem os métodos de maior complexidade e número de linhas: 
+## 4.1.3 Saikuro _Classes_.
+Complexidade referente as classes.
 ![Classes](http://i.imgur.com/PMviFaK.png)
-### 4.1.1 Descrição dos resultados sobre as classes.
+
+### Descrição dos resultados sobre as classes.
 * Uma classe obteve um alto valor em uma das classes, porém como os métodos por enquanto possuem um bom valor, optou-se pela não refatoração no momento.
 
-* Seguem os arquivos onde se situam maior complexidade e número de linhas: 
+## 4.1.4 Saikuro _Files_.
+Complexidade referente aos arquivos, neste arquivo tem-se detalhadamente a complexidade por métodos dentro das classes.
 ![files](http://i.imgur.com/ZL38VqC.png)
+
+### Descrição dos resultados sobre os arqivos.
+Por enquanto não hove valores que necessitem de refatoração, sendo que não houve valores fora do intervalo considerado seguro. 
 
 ## 4.2 Rails Best Practices
 ![Imgur](http://i.imgur.com/FLwGg2I.png)
