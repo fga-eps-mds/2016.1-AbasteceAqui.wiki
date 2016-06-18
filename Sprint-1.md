@@ -46,6 +46,10 @@ Responsáveis: **Marco Antônio e Anderson Silva**
 ## 2.1.2 Gráficos de performance
 ![Imgur](http://i.imgur.com/i27ogdH.png)
 
+## 2.1.3 Gráfico De Variação CV/SV
+
+![CV/SV1](http://i.imgur.com/apmGfsT.png)
+
 ## 2.2 Burndown
 ![Imgur](http://i.imgur.com/4TdrVje.png)
 
