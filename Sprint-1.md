@@ -36,9 +36,9 @@ Responsáveis: **Marco Antônio e Anderson Silva**
 
 * Nessa Sprint, os pontos completos ficaram acima dos pontos planejados, e diferente dos pontos completos reais, pelos seguintes motivos:
 
-** Foram completos os pontos remanescentes de débito da sprint anterior, dos quais já haviam sido completos 5 dos 13 da US01.
+ * Foram completos os pontos remanescentes de débito da sprint anterior, dos quais já haviam sido completos 5 dos 13 da US01.
 
-** Os pontos completos diferem dos pontos completos reais, pois o grupo escolheu por considerar que mesmo que a história não seja agregada ao "cliente", existiu esforço relacionado a mesma.
+ * Os pontos completos diferem dos pontos completos reais, pois o grupo escolheu por considerar que mesmo que a história não seja agregada ao "cliente", existiu esforço relacionado a mesma.
 
 ## 2.1.1 Gráfico de valor agregado
 ![Imgur](http://i.imgur.com/NHnmkJM.png)
