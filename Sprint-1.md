@@ -66,7 +66,7 @@ Responsáveis: **Marco Antônio e Anderson Silva**
 * Falta do membro da equipe Marco Antônio, justificada.
 
 ## 3.4 Retrospectiva
-![Imgur](http://imgur.com/Vr5qD0L.png)
+![Imgur](http://imgur.com/7gmNoUp.png)
 
 # 4. Qualidade
 ## 4.1 Saikuro
