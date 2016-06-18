@@ -58,13 +58,18 @@
 # 4. Qualidade
 ## 4.1 Saikuro
 ### Classes
-![Imgur](http://i.imgur.com/c1kNciK.png)
+![Classes](http://i.imgur.com/c1kNciK.png)
+### 4.1.1 Descrição dos resultados
+Devido ao aumento de funcionalidade a complexidade das classes aumentou consideravelmente, porém estes valores ainda estão dentro do intervalo aceitável.
 
 ### Métodos
-![Imgur](http://i.imgur.com/C8LNNX9.png)
+![Métodos](http://i.imgur.com/C8LNNX9.png)
+### 4.2.1 Descrição dos resultados
+Obtivemos apenas um método com valores acima do aceitável, o mesmo será refatorado nas _Sprints_ seguintes. 
 
 ## 4.2 Rails Best Practices
 ![Imgur](http://i.imgur.com/b8TqI8Y.png)
+
 ### 4.2.1 Descrição dos resultados
 Nesta _Sprint_ obtivemos um alto valor nesta métrica, com o _Rails Best Practices_ indicando vários 
  problemas de _dsign_ no código, com os valores obtendo praticamente o dobro em relação a _release_ passada, assim é necessário uma refatoração na próxima _Sprint_.
