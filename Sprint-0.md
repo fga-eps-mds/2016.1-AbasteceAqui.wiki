@@ -90,6 +90,9 @@ Responsáveis: **Thiago Lima e Marco Antônio**
 ![](http://i.imgur.com/EDD0naf.png)
 ## 3.3 Freqüência
 ![](http://i.imgur.com/pOJUxtv.png)
+## 3.4 Retrospectiva
+![](http://i.imgur.com/m5tt3T0.png)
+
 # 4. Qualidade - Métricas
 ## 4.1 Saikuro
 * Segue a ordem das classes que possuem maior complexidade e número de linhas:
