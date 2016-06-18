@@ -13,16 +13,6 @@
 ### US08 - Visualizar ranking dos municípios no estado com base no preço dos combustíveis - 5 pontos.
 ![](https://lh3.googleusercontent.com/-BBiUqRC8XPo/V1x5KUt8wtI/AAAAAAAAAfY/aLzuDspvilkUDJqSC-HW-vrtd0SeTwMvACCo/s667/us08.PNG)
 
-
-# 2. Resultados
-## 2.1 EVM
-
-![EVM2](http://i.imgur.com/ROfsUen.png)
-
-### 2.1.1 Descrição Dos Resultados
-
-* Nessa sprint foram completos somente os pontos planejados, sem débitos ou pagamentos.
-
 # 2. Resultados
 ## 2.1 EVM
 
