@@ -1,6 +1,6 @@
 ## Histórias de Usuários
 
-### US01 - 13 Pontos
+### US01- Determinar uma rota entre dois municípios - 13 Pontos
 
 **Eu Como** Usuário
 
@@ -8,7 +8,7 @@
 
 **Para** que eu possa visualizar os melhores municípios para abastecer durante a viagem.
 
-### US02 - 5 Pontos
+### US02- Gráfico Municipal mensal - 5 Pontos
 
 **Eu Como** Usuário*
 
@@ -16,7 +16,7 @@
 
 **Para** que eu possa analisar a variação dos preços no decorrer dos meses.
 
-### US03 - 5 Pontos
+### US03- Gráfico Municipal Anual - 5 Pontos
 
 **Eu Como** Usuário*
 
@@ -24,7 +24,7 @@
 
 **Para** que eu possa analisar a variação dos preços no decorrer dos anos.
 
-### US04 - 5 Pontos
+### US04 - Gráfico estadual mensal -5 Pontos
 
 **Eu Como** Usuário*
 
@@ -32,7 +32,7 @@
 
 **Para** que eu possa analisar a variação dos preços no decorrer dos meses
 
-### US05 - 5 Pontos
+### US05 - Gráfico estadual anual - 5 Pontos
 
 **Eu Como** Usuário*
 
@@ -40,15 +40,15 @@
 
 **Para** eu possa analisar a variação dos preços no decorrer dos anos
 
-### US06 - 5 Pontos
+### US06 - Gráfico país mensal - 5 Pontos
 
 **Eu Como** Usuário*
 
 **Desejo** visualizar gráficos dos preços dos combustíveis no país 
 
-**Para** eu possa analisar a variação dos preços no decorrer dos anos
+**Para** eu possa analisar a variação dos preços no decorrer dos meses
 
-### US07 - 8 Pontos
+### US07 - Comparação gráfico Municipal - 8 Pontos
 
 **Eu Como** Usuário*
 
@@ -56,7 +56,7 @@
 
 **Para** analisar a diferença de preço entre os municípios desejados.
 
-### US08  - 5 Pontos
+### US08 - Ranking municipal Preço dos Combustíveis - 5 Pontos
 
 **Eu Como** Usuário*
 
@@ -64,11 +64,11 @@
 
 **Para** que eu possa fazer uma comparação entre municípios
 
-### US09 - 5 Pontos
+### US09 - Ranking Municipal Desvio Padrão -5 Pontos
 
 **Eu Como** Usuário*
 
-**Desejo** visualizar o ranking do desvio padrão dos combustíveis no estado
+**Desejo** visualizar o ranking do desvio padrão dos combustíveis no município
 
 **Para** que eu possa verificar a discrepância dos preços dos combustíveis
 
@@ -78,7 +78,7 @@
 
 ## Histórias Técnicas
 
-### TS01 - 8 Pontos
+### TS01 - Refatorar Parser -8 Pontos
 
 **Eu Como** Desenvolvedor
 
@@ -86,7 +86,7 @@
 
 **Para** que a base de dados seja atualizada constantemente
 
-### TS02 - 5 Pontos
+### TS02 - Refatorar Layout -5 Pontos
 
 **Eu Como** Desenvolvedor
 
@@ -94,7 +94,7 @@
 
 **Para** melhorar a interface do sistema
 
-### TS03 - 8 Pontos
+### TS03 - Configurar Integração Contínua -8 Pontos
 
 **Eu Como** Gerente
 
@@ -102,7 +102,7 @@
 
 **Para** diminuir um esforço em atividades que podem ser automatizadas.
 
-### TS04 - 2 Pontos
+### TS04 - Pesquisar e configurar o Cucumber -2 Pontos
 
 **Eu Como** Desenvolvedor
 
@@ -111,7 +111,7 @@
 **Para** a automação de testes funcionais
 
 
-### TS05 - 3 Pontos
+### TS05 - Atuar como Scrum Master -3 Pontos
 
 **Eu Como** Gerente
 
@@ -119,7 +119,7 @@
 
 **Para** garantir que as práticas do scrum serão respeitadas.
 
-### TS06 - 2 Pontos
+### TS06 - Atuar como P.O -2 Pontos
 
 **Eu Como** Gerente
 
@@ -127,7 +127,7 @@
 
 **Para** garantir que o produto esteja de acordo com a visão do cliente.
 
-### TS07 - 5 Pontos
+### TS07 - Atuar como Tracker-5 Pontos
 
 **Eu Como** Gerente
 
@@ -135,7 +135,7 @@
 
 **Para** garantir a qualidade do projeto.
 
-### TS08 - 5 Pontos
+### TS08 - Implementar teste Funcionais -5 Pontos
 
 **Eu Como** Desenvolvedor
 
