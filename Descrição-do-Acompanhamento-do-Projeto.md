@@ -24,6 +24,10 @@ Foi definido então a seguinte escala:
 
 ## 5. Quadro de Pareamento
 
+"Pair programming" ou Programação em par é uma das práticas mais conhecidas e mais polêmicas utilizadas pelos que adotam o Extreme Programming. Ela sugere que todo e qualquer código produzido no projeto seja sempre implementado por duas pessoas juntas, diante do mesmo computador, revezando-se no teclado. É uma técnica extremamente importante principalmente para a transmissão de conhecimento entre a equipe.
+
+O quadro de pareamento serve para o acompanhamento de quais membros já parearam entre si. O pareamento sempre ocorrerá de acordo com as tecnologias no quadro de conhecimento, ou seja, um membro com um conhecimento alto em determinada tecnologia, deve parear com um membro que tenha um conhecimento baixo nessa mesma tecnologia, garantindo assim que o conhecimento nas diversas tecnologias circule por toda a equipe.
+
 ## 6. Quadro de Frequência
 
 A equipe tem reuniões fixas semanalmente já definidas, sendo uma presencial e uma virtual. O quadro de frequência serve para acompanhar a presença de cada membro na equipe nas respectivas reuniões.
