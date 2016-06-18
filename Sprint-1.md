@@ -77,8 +77,12 @@ Responsáveis: **Marco Antônio e Anderson Silva**
 * Segue a ordem das classes que possuem maior complexidade e número de linhas: 
 ![Imgur](http://i.imgur.com/PxagyAi.png)
 
+### 4.1.1 Descrição dos resultados
+* Como o valor máximo alcançado foi de 5, e como pela definição no plano de qualidade os valores entre 3 e 5 são considerados como "Good", então não existe a nescessidade de refatoração destas classes nesta _Sprint_.
+
 * Seguem os métodos de maior complexidade e número de linhas: 
 ![Classes](http://i.imgur.com/PMviFaK.png)
+* Uma classe obteve um alto valor em uma das classes, porém como os métodos por enquanto possuem um bom valor, optou-se pela não refatoração no momento.
 
 * Seguem os arquivos onde se situam maior complexidade e número de linhas: 
 ![files](http://i.imgur.com/ZL38VqC.png)
