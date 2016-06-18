@@ -1,5 +1,24 @@
 ## 1. EVM
 
+----|----
+BAC|Valor disponível para release
+L|Tamanho da sprint (em dias)
+PS|Número de sprints planejadas
+SD|Data de ínicio da segunda release
+PRP|Pontos planejados para segunda release
+RPC|Pontos completados na release
+PPC|Porcentagem completa planejada
+APC|Porcentagem completa atual
+PC|Pontos completados
+PA|Pontos adicionados
+AC|Custo atual
+PV|Valor planejado
+EV|Valor agregado
+CV|Custo variado
+SV|Variação planejada
+CPI|Índice de performance de custo
+SPI|Índice de performance planejado
+
 ## 2. Burndown
 
 O Burndown é o gráfico utilizado pelas equipes Scrum para representar diariamente o progresso do trabalho em desenvolvimento. Ou seja, após cada dia de trabalho o gráfico apresenta a porção de trabalho finalizada em comparação com o trabalho total planejado. 
