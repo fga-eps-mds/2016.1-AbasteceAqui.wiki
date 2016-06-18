@@ -104,6 +104,7 @@ Como toda funcionalidade somente é considerada terminada quando todos os testes
 
 ## 4.5 Flay
 ![Imgur](http://i.imgur.com/8PRmixh.png)
+* Como pode ser visto no gráfico acima em relação a duplicidade de código, não houve mudanças referentes a esta métrica mantendo, apenas um indicativo de código similar manteve-se presente nas três _Sprints_ na qual a métrica foi rodada, deste modo não houve a necessidade de refatoração do código nesta _Sprint_. 
 
 ### 4.5.1 Descrição dos resultados
 * Nesta _Sprint_ manteve-se os resultados obtidos na _Sprint 00_, assim não houve uma necessidade de refatoração dos mesmos  e optamos por refatora-los em uma _Sprint_ especifica para evitar um retrabalho.
