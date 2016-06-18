@@ -34,6 +34,7 @@ A equipe tem reuniões fixas semanalmente já definidas, sendo uma presencial e 
 
 ## 7. Retrospectiva
 
+Retrospectiva é uma das práticas ágeis mais importantes, onde podemos avaliar a melhoria contínua do time no decorrer do projeto. Questões sobre o que foi bom, o que foi ruim e o que deve melhorar sempre são levantadas ao final de cada sprint, afim de garantir que a equipe está realmente evoluindo. No projeto AbasteceAqui, a retrospectiva acontecia ao fim de cada sprint, em reunião com todo o time.
 
 ## 8. Métricas
 ### 8.1 Saikuro
