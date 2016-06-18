@@ -92,8 +92,8 @@ Como toda funcionalidade somente é considerada terminada quando todos os testes
 
 ## 4.4 Stats
 ![Imgur](http://i.imgur.com/65GYTkp.png)
-
-
+### 4.5.1 Descrição dos resultados
+* Houve um pequeno aumento no _LOC_ real desconsiderando os códigos de javascript gerados automaticamente ao adicionar algumas extensões nas funcionalidades. Sendo que o maior _LOC_ foi de 23 um valor aceitável.
 
 ## 4.5 Flay
 ![Imgur](http://i.imgur.com/8PRmixh.png)
