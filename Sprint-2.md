@@ -16,6 +16,12 @@
 
 # 2. Resultados
 ## 2.1 EVM
+
+![EVM2](http://i.imgur.com/ROfsUen.png)
+
+### 2.1.1 Descrição Dos Resultados
+
+* Nessa sprint foram completos somente os pontos planejados, sem débitos ou pagamentos.
 ## 2.2 Burndown
 ## 2.3 Velocity
 # 3. Quadros 
