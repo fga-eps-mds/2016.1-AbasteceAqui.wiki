@@ -61,3 +61,6 @@
 
 ## 4.5 Flay
 ![Imgur](http://i.imgur.com/RFKlh6u.png)
+
+### 4.5.1 Descrição dos resultados
+Nesta _Sprint_ Obtivemos um valor alarmante, sendo que o gráfico referente a duplicação de código obteve um alto valor indo de 0.32 na _Sprint 01_ para 1.152 nesta Sprint, este valor foi alto principalmente por causa das _Views_ que possuem um _Laylout_ bem parecido, no qual a lógica de renderização das páginas é bem similar, assim foi decidido que na _Sprint 03_ haverá uma _Technique Story_ somente para a refatoração de código, nesta _TS_ tentaremos reduzir essa duplicação ao máximo possível.
