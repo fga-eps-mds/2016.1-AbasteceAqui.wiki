@@ -4,6 +4,8 @@
 
 ## 3. Velocity
 
+O velocity é uma medida para um projeto Scrum, que evidência a velocidade do time. Esse número é calculado após a entrega de cada Sprint e é atualizado com frequência. É uma referência importante, baseando-se na média dos pontos entregues das Sprints concluídas. O Time usa essas informação para saber até quantos pontos de história eles conseguem produzir por Sprint.
+
 ## 4. Quadro de Conhecimento
 
 O quadro de conhecimento guarda informações referentes ao conhecimento técnico de cada membro, nas tecnologias envolvidas no projeto. Este quadro nos permite não só acompanhar a evolução de cada membro nas respectivas tecnologias, mas também acompanhar se o conhecimento está circulando ao longo das sprints.
