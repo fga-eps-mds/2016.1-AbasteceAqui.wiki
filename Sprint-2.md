@@ -52,13 +52,22 @@
 
 ## 2.2 Burndown
 
-![BurnDown2](http://imgur.com/kvjegCN.png)
+![Burndown2](http://imgur.com/LFW4jco.png)
+
+### 2.2.1 Descrição dos resultados
+
+Observando o gráfico acima referente a essa sprint, podemos observar que a equipe chegou bem próximo a reta ideal(linha azul), e isso foi um ótimo resultado se observarmos a sprint passada, significando que a equipe distribuiu os pontos das histórias a serem completas de maneira uniforme durante os dias da sprint. Também podemos observar que todos os pontos planejados nessa sprint foram entregues.
 
 ## 2.3 Velocity
 
-![Velocity2](http://imgur.com/LFW4jco.png)
+![Velocity2](http://imgur.com/kvjegCN.png)
+
+### 2.3.1 Descrição dos resultados
+
+Observando o gráfico acima, podemos observar que o time manteve uma boa produtividade, com um velocity de 28,7 pontos.
 
 # 3. Quadros 
+
 ## 3.1 Conhecimento
 ![](https://lh3.googleusercontent.com/-UHUbVuI34_U/V19MmnKgOxI/AAAAAAAAAgY/nZk93LVjg4c6DwBK8UyR63_Bb9hqn2BtwCCo/s902/qdconhes02.PNG)
 ## 3.2 Pareamento
