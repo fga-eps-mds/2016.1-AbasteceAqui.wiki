@@ -63,3 +63,4 @@
 
 **Estratégia de solução:** Testar o máximo possivel de métodos desenvolvidos.
 
+## 9. Resultados
