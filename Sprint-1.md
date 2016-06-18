@@ -88,9 +88,12 @@ Responsáveis: **Marco Antônio e Anderson Silva**
 
 ## 4.3 Cobertura (Rspec)
 ![Imgur](http://i.imgur.com/xnYnPXj.png)
+Como toda funcionalidade somente é considerada terminada quando todos os testes referentes as mesmas são realizados, a cobertura de código manteve-se em 100%.
 
 ## 4.4 Stats
 ![Imgur](http://i.imgur.com/65GYTkp.png)
+
+
 
 ## 4.5 Flay
 ![Imgur](http://i.imgur.com/8PRmixh.png)
