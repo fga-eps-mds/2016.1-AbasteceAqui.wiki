@@ -74,14 +74,16 @@ Responsáveis: **Thiago Lima e Marco Antônio**
 ## 2.2 Burndown
 ![](http://i.imgur.com/MIYT6fo.png)
 
-### 2.2.1 Descrição dos resultados
-* De acordo com o gráfico do burndown, podemos ver que de acordo com a reta referente aos pontos planejados da Sprint, foi planejado que os pontos seriam concluídos pouco a pouco no decorrer dos dias pertencentes a ela, entretanto não foi o que aconteceu, sendo que a maioria dos pontos concluídos foram entregues mais no ínicio e no final da Sprint. Algo que provavelmente impactou na não entrega de 13 pontos planejados.
+### 2.2.1 Descrição dos resultado
+
+* Observando o gráfico acima referente a essa sprint, se considerarmos a reta ideal(linha azul), podemos observar que a equipe não distribuiu os pontos de maneira uniforme durante os dias da sprint, concluindo a maioria dos pontos apenas no início e no final da mesma. E também podemos observar que ficou um débito de 8 pontos referente a US01.
 
 ## 2.3 Velocity
 ![](https://lh3.googleusercontent.com/-IU76dxjODtE/V1nH5476nYI/AAAAAAAAAdM/JE8VIXm0U7k9FAtaTzT2ip12jSHi32BhgCCo/s599/velocity1.png)]
 
 ### 2.3.1 Descrição dos resultados
-* Como o gráfico do velocity é uma referência baseada em quantos pontos um time está entregando por Sprint. Esse primeiro velocity não será tão útil, pois não há como fazer ainda uma média entre Sprints. No caso,o time usaria esta informação para saber até quantos pontos de complexidade ele consegue assumir por Sprint. No caso desta Sprint, foram entregues 25 dos 33 planejados, levando-se em consideração pontos completos reais e não agregados.
+
+* Como o velocity é a média dos pontos concluídos entre as sprints, e no caso temos apenas uma sprint , o velocity foi exatamente 25 pontos, que foi o número de pontos concluídos nessa sprint. Ou seja, analisando inicialmente e talvez equivocadamente, 25 pontos é o número de pontos que a equipe entrega em média por Sprint de acordo com esta análise.
 
 # 3. Quadros 
 ## 3.1 Conhecimento
