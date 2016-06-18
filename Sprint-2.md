@@ -109,7 +109,7 @@ Como nossas funcionalidade somente são consideradas completas após a realizaç
 ### 4.4.1 Descrição dos resultados
 Esta métrica acabou se mostrando poouco ineficiente para atestar a qualidade deste projeto, uma vez que as métricas _LOC_ e _LOT_ acabam não sendo calculadas realmente sobre o código produzido no projeto, sendo bastante definida pelo código _Javascript_ produzido no projeto.
 
-Assim o _Flay_ se demonstrou altamente subjetivo, e optamos por não utiliza-la para atestar a qualidade deste projeto.
+Assim o _Stats_ se demonstrou altamente subjetivo, e optamos por não utiliza-la para atestar a qualidade deste projeto.
 
 ## 4.5 Flay
 ![Imgur](http://i.imgur.com/RFKlh6u.png)
