@@ -26,6 +26,8 @@ Foi definido então a seguinte escala:
 
 ## 6. Quadro de Frequência
 
+A equipe tem reuniões fixas semanalmente já definidas, sendo uma presencial e uma virtual. O quadro de frequência serve para acompanhar a presença de cada membro na equipe nas respectivas reuniões.
+
 ## 7. Retrospectiva
 
 
