@@ -2,7 +2,7 @@
 
 ### US01- Determinar rota - 13 Pontos
 
-**Eu Como** Usuário
+**Eu Como** Usuário*
 
 **Desejo** determinar uma rota entre dois municípios
 
@@ -24,7 +24,7 @@
 
 **Para** que eu possa analisar a variação dos preços no decorrer dos anos.
 
-### US04 - Gráfico estadual mensal -5 Pontos
+### US04 - Gráfico estadual mensal - 5 Pontos
 
 **Eu Como** Usuário*
 
@@ -64,7 +64,7 @@
 
 **Para** que eu possa fazer uma comparação entre municípios
 
-### US09 - Ranking Municipal Desvio Padrão -5 Pontos
+### US09 - Ranking Municipal Desvio Padrão - 5 Pontos
 
 **Eu Como** Usuário*
 
@@ -78,7 +78,7 @@
 
 ## Histórias Técnicas
 
-### TS01 - Refatorar Parser -8 Pontos
+### TS01 - Refatorar Parser - 8 Pontos
 
 **Eu Como** Desenvolvedor
 
@@ -86,7 +86,7 @@
 
 **Para** que a base de dados seja atualizada constantemente
 
-### TS02 - Refatorar Layout -5 Pontos
+### TS02 - Refatorar Layout - 5 Pontos
 
 **Eu Como** Desenvolvedor
 
@@ -94,7 +94,7 @@
 
 **Para** melhorar a interface do sistema
 
-### TS03 - Configurar Integração Contínua -8 Pontos
+### TS03 - Configurar Integração Contínua - 8 Pontos
 
 **Eu Como** Gerente
 
@@ -102,7 +102,7 @@
 
 **Para** diminuir um esforço em atividades que podem ser automatizadas.
 
-### TS04 - Pesquisar e configurar o Cucumber -2 Pontos
+### TS04 - Pesquisar e configurar o Cucumber - 2 Pontos
 
 **Eu Como** Desenvolvedor
 
@@ -111,7 +111,7 @@
 **Para** a automação de testes funcionais
 
 
-### TS05 - Atuar como Scrum Master -3 Pontos
+### TS05 - Atuar como Scrum Master - 3 Pontos
 
 **Eu Como** Gerente
 
@@ -119,7 +119,7 @@
 
 **Para** garantir que as práticas do scrum serão respeitadas.
 
-### TS06 - Atuar como P.O -2 Pontos
+### TS06 - Atuar como P.O - 2 Pontos
 
 **Eu Como** Gerente
 
@@ -127,7 +127,7 @@
 
 **Para** garantir que o produto esteja de acordo com a visão do cliente.
 
-### TS07 - Atuar como Tracker-5 Pontos
+### TS07 - Atuar como Tracker - 5 Pontos
 
 **Eu Como** Gerente
 
@@ -135,7 +135,7 @@
 
 **Para** garantir a qualidade do projeto.
 
-### TS08 - Implementar teste Funcionais -5 Pontos
+### TS08 - Implementar teste Funcionais - 5 Pontos
 
 **Eu Como** Desenvolvedor
 
