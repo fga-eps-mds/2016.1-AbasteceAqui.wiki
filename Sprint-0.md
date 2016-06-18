@@ -119,12 +119,13 @@ Responsáveis: **Thiago Lima e Marco Antônio**
 
 ## 4.4 Stats
 ![Stats](http://i.imgur.com/2Egx0cr.png)
+
+### 4.4.1 Descrição dos resultados
 * Nesta _Sprint_ hove um bom numero referente as métricas de linhas por código, uma vez que poucas historias foram desenvolvidas, não havendo assim a necessidade de uma refatoração destas métricas. Houve poucas linhas por métodos, sendo que o maior valor obtido foi de 10 _LOC_ na _Model_ este sendo bom valor. E o _LOC_ total foi de 1.650, devido aos métodos do Javascript gerados automaticamente. 
 
 
 ## 4.5 Flay
 ![Flay](http://i.imgur.com/2cmzgWN.png)
-Nesta _Sprint_ tem-se apenas duas classes com métodos duplicados, sendo que a equipe optou pela refatoração dos mesmos em uma _Sprint_ específica.
 
 ### 4.5.1 Descrição dos resultados
 * De acordo com a métrica, houve uma pequeno acréscimo de duplicidade de código durante a Sprint com relação a métrica coletada anteriormente, entretanto o grupo decidiu que não será programada nenhuma refatoração de código para este objetivo na Sprint 1.
