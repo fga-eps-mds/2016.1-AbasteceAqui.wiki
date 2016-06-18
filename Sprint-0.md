@@ -90,9 +90,6 @@ Responsáveis: **Thiago Lima e Marco Antônio**
 ![](http://i.imgur.com/EDD0naf.png)
 ## 3.3 Freqüência
 ![](http://i.imgur.com/pOJUxtv.png)
-## 3.4 Retrospectiva
-![](http://i.imgur.com/m5tt3T0.png)
-
 # 4. Qualidade - Métricas
 ## 4.1 Saikuro
 * Segue a ordem das classes que possuem maior complexidade e número de linhas:
@@ -118,12 +115,16 @@ Responsáveis: **Thiago Lima e Marco Antônio**
 ![Cobertura](http://i.imgur.com/ibvGLD2.png)
 
 ### 4.3.1 Descrição dos resultados
-* O time conseguiu manter a cobertura de testes no código em 100%, algo que já havia sido alcançado na primeira release com a metodologia tradicional. A cobertura de código é a métrica está sendo tratada como prioritária, ou seja, o código é sempre refatorado pela equipe, de modo que a cobertura atinja o seu máximo. Desta forma, não será necessária a introdução de uma nova história para refatoração dos testes para a Sprint seguinte.
+* O time conseguiu manter a cobertura de testes no código em 100%, algo que já havia sido alcançado na primeira elease com a metodologia tradicional. A cobertura de código é a métrica está sendo tratada como prioritária, ou seja, o código é sempre refatorado pela equipe, de modo que a cobertura atinja o seu máximo. Desta forma, não será necessária a introdução de uma nova história para refatoração dos testes para a Sprint seguinte.
 
 ## 4.4 Stats
 ![Stats](http://i.imgur.com/2Egx0cr.png)
+* Nesta _Sprint_ hove um bom numero referente as métricas de linhas por código, uma vez que poucas historias foram desenvolvidas, não havendo assim a necessidade de uma refatoração destas métricas. Houve poucas linhas por métodos, sendo que o maior valor obtido foi de 10 _LOC_ na _Model_ este sendo bom valor. E o _LOC_ total foi de 1.650, devido aos métodos do Javascript gerados automaticamente. 
+
+
 ## 4.5 Flay
 ![Flay](http://i.imgur.com/2cmzgWN.png)
+Nesta _Sprint_ tem-se apenas duas classes com métodos duplicados, sendo que a equipe optou pela refatoração dos mesmos em uma _Sprint_ específica.
 
 ### 4.5.1 Descrição dos resultados
 * De acordo com a métrica, houve uma pequeno acréscimo de duplicidade de código durante a Sprint com relação a métrica coletada anteriormente, entretanto o grupo decidiu que não será programada nenhuma refatoração de código para este objetivo na Sprint 1.
