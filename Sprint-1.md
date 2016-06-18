@@ -78,13 +78,15 @@ Esta métrica refere-se a complexidade ciclomática, sendo dividas em Classes, M
 
 ## 4.1.2 Saikuro _Methods_.
 Complexidade referente aos métodos.
+
 ![Methods](http://i.imgur.com/PxagyAi.png)
 
 ### Descrição dos resultados sobre os métodos.
-* Como o valor máximo alcançado foi de 5, e como pela definição no plano de qualidade os valores entre 3 e 5 são considerados como "Good", então não existe a necessidade de refatoração destas classes nesta _Sprint_.
+Como o valor máximo alcançado foi de 5, e como pela definição no plano de qualidade os valores entre 3 e 5 são considerados como "Good", então não existe a necessidade de refatoração destas classes nesta _Sprint_.
 
 ## 4.1.3 Saikuro _Classes_.
 Complexidade referente as classes.
+
 ![Classes](http://i.imgur.com/PMviFaK.png)
 
 ### Descrição dos resultados sobre as classes.
@@ -92,6 +94,7 @@ Complexidade referente as classes.
 
 ## 4.1.4 Saikuro _Files_.
 Complexidade referente aos arquivos, neste arquivo tem-se detalhadamente a complexidade por métodos dentro das classes.
+
 ![files](http://i.imgur.com/ZL38VqC.png)
 
 ### Descrição dos resultados sobre os arqivos.
@@ -99,20 +102,24 @@ Por enquanto não hove valores que necessitem de refatoração, sendo que não h
 
 ## 4.2 Rails Best Practices
 ![Imgur](http://i.imgur.com/FLwGg2I.png)
+
 ### 4.2.1 Descrição dos resultados
 * Nesta métrica houve um grande aumento de problemas, porém os mesmos não possuem uma dificuldade para a refatoração dos mesmos, não necessitando assim de uma refatoração imediata.
 
 ## 4.3 Cobertura (Rspec)
 ![Imgur](http://i.imgur.com/xnYnPXj.png)
+
 ### 4.3.1 Descrição dos resultados
 Como toda funcionalidade somente é considerada terminada quando todos os testes referentes as mesmas são realizados, a cobertura de código manteve-se em 100%.
 
 ## 4.4 Stats
 ![Imgur](http://i.imgur.com/65GYTkp.png)
+
 ### 4.4.1 Descrição dos resultados
 * Houve um pequeno aumento no _LOC_ real desconsiderando os códigos de javascript gerados automaticamente ao adicionar algumas extensões nas funcionalidades. Sendo que o maior _LOC_ foi de 23 um valor aceitável.
 
 ## 4.5 Flay
 ![Imgur](http://i.imgur.com/8PRmixh.png)
+
 ### 4.5.1 Descrição dos resultados
 * Nesta _Sprint_ manteve-se os resultados obtidos na _Sprint 00_, assim não houve uma necessidade de refatoração dos mesmos  e optamos por refatora-los em uma _Sprint_ especifica para evitar um retrabalho.
