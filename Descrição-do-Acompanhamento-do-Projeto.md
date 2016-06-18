@@ -11,17 +11,17 @@ PA|Pontos Adicionados|São os pontos adicionados em cada sprint, podendo ser pos
 PRP|Pontos Planejados Da Release|É a soma dos pontos planejados para toda a release, sendo eles imutáveis no decorrer da mesma
 RPC|Pontos Completos Na Release|É a soma dos pontos completos na release, de acordo com as sprints(PC).
 PPC|Porcentagem Completa Planejada| Pontos Planejados Sprint(PP) / Pontos Planejados Totais(PRP)
-APC|Porcentagem Completa Atual|Pontos Completos Sprint(PC) / Pontos Planejados Totais
-BAC|Valor Disponível Para A Release
-AC|Custo Real
-PV|Valor Planejado
-EV|Valor Agregado
-CV|Variação De Custo
-SV|Variação De Cronograma
-CPI|Índice de performance de custo
-SPI|Índice de performance planejado
-ETC|Estimate To Complete
-EAC|Estimate At Complete
+APC|Porcentagem Completa Real|Pontos Completos Sprint(PC) / Pontos Planejados Totais(PRP)
+BAC|Custo Total Planejado|Pontos Planejados Totais(PRP) * Custo do ponto
+AC|Custo Real|Pontos Completos Reais (PCR) * Custo Do Ponto
+PV|Valor Planejado|Porcentagem planejada Completa (PPC) * Custo Total Planejado (BAC)
+EV|Valor Agregado|Porcentagem Completa Real (APC) * Custo Total Planejado (BAC)
+CV|Variação De Custo|Valor Agregado(EV) - Custo Real(AC)
+SV|Variação De Cronograma|Valor Agregado(EV) - Valor Planejado(PV)
+CPI|Índice de performance de custo|Valor Agregado(EV) - Custo Real(AC)
+SPI|Índice de performance planejado|Valor Agregado(EV) - Valor Planejado(PV)
+ETC|Estimate To Complete|1/Indice De Performance De Custo(CPI) * (Custo Total Planejado(BAC) – Valor Agregado(EV))
+EAC|Estimate At Complete|Custo Real(AC) + (ETC)
 
 ### 1.2 Fórmulas E Significados
 
