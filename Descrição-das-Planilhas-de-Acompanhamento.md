@@ -1,22 +1,24 @@
-## 1. Quadro de Conhecimento
+## 1. EVM
 
-## 2. Quadro de Pareamento
+## 2. Burndown
 
-## 3. Planilha de Presença
+## 3. Velocity
 
-## 4. Burndown
+## 4. Quadro de Conhecimento
 
-## 5. Cronograma
+## 5. Quadro de Pareamento
 
-## 6. Retrospectiva
+## 6. Quadro de Frequência
+
+## 7. Retrospectiva
 
 
-## 7. Métricas
-### 7.1 Saikuro
+## 8. Métricas
+### 8.1 Saikuro
 
 #### Métricas Fornecidas pelo Saikuro
 
-**7.1.1 Descrição Métrica 01:** Média de linhas de código por método, em uma classe.
+**8.1.1 Descrição Métrica 01:** Média de linhas de código por método, em uma classe.
 
 **Indicador:** Para aumentar a coesão do código, um único método deve possuir poucas responsabilidades. Como definir um número mágico como limite é muito subjetivo, a equipe definiu que os métodos que possuem um maior número de linhas, devem sempre ser analisados afim de uma possível refatoração desse método, em um ou mais métodos.
 
@@ -29,7 +31,7 @@
 
 **Estratégia de solução:** Refatorar o código até que o número de caminhos independentes que o software pode seguir seja reduzido ao mínimo, e sem comprometer a funcionalidade refatorada.
 
-### 7.2 Stats
+### 8.2 Stats
 
 **Descrição:** Número de métodos por classe.
 
@@ -37,7 +39,7 @@
 
 **Estratégia de solução:** Se necessário refatorar o código em novas classes, diminuindo assim a responsabilidade das mesmas.
 
-### 7.3 Rails best practices
+### 8.3 Rails best practices
 
 **Descrição:** Esta relacionada a tópicos no código-fonte de um programa, que possivelmente indicam problemas arquiteturais.
 
@@ -45,7 +47,7 @@
 
 **Estratégia de solução:** Refatorar as partes do código identificadas com problemas.
 
-### 7.4 Flay
+### 8.4 Flay
 
 **Descrição:** Código idêntico ou muito similar existente em mais de um local.
 
@@ -53,7 +55,7 @@
 
 **Estratégia de solução:** Remover duplicações que não causem impactos ao código.
 
-#### 7.5 Cobertura de código
+#### 8.5 Cobertura de código
 
 **Descrição:** Medir quais métodos foram testados no código e quantos porcento deles foi testado.
 
