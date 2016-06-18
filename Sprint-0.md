@@ -91,7 +91,7 @@ Responsáveis: **Thiago Lima e Marco Antônio**
 ## 3.3 Freqüência
 ![](http://i.imgur.com/pOJUxtv.png)
 ## 3.4 Retrospectiva
-![](http://i.imgur.com/m5tt3T0.png)
+![Imgur](http://i.imgur.com/rOObtG0.png)
 
 # 4. Qualidade - Métricas
 ## 4.1 Saikuro
