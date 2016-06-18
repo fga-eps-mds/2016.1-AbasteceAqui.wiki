@@ -53,7 +53,7 @@
 ![](https://lh3.googleusercontent.com/-ATO67RAI8GU/V19Mjf3-BiI/AAAAAAAAAhA/pbaf6lqPK5Ymb71uBHplXrdY4hTUHEqAQCCo/s683/freqs2.PNG)
 
 ## 3.4 Retrospectiva
-![Imgur](http://imgur.com/Vr5qD0L.png)
+![Imgur](http://i.imgur.com/Dmo32Bt.png)
 
 # 4. Qualidade
 ## 4.1 Saikuro
