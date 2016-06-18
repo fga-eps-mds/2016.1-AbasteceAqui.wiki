@@ -32,6 +32,10 @@ Responsáveis: **Marco Antônio e Anderson Silva**
 ## 2.1 EVM
 ![Imgur](http://i.imgur.com/JSCFFrl.png)
 
+### 2.1.1 Descrição Dos Resultados
+
+* Nessa Sprint,
+
 ## 2.1.1 Gráfico de valor agregado
 ![Imgur](http://i.imgur.com/NHnmkJM.png)
 
