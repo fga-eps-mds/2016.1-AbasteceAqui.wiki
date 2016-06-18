@@ -26,15 +26,29 @@
 
 ![Agregado2](http://i.imgur.com/VmgnKG9.png)
 
+### 2.1.2.1 Descrição dos resultados
+
+* Como todos os pontos planejados nessa sprint foram entregues, os valores agregado, real e planejado continuaram iguais com um valor de R$ 8.425,02.
+
 ### 2.1.3 Gráfico De Perfomance CPI/SPI
 
 ![performance2](http://imgur.com/iLzd0Mv.png)
+
+### 2.1.3.1 Descrição dos resultados
+
+* Como os valores de custo agregado e planejado foram iguais nessa sprint e o SPI é calculado pela divisão entre os dois, o mesmo teve valor igual a 1, significando que o andamento do projeto está de acordo com o que foi planejado inicialmente.
+
+* Como os valores de custo agregado e reais foram iguais nessa sprint e o CPI é calculado pela divisão entre os dois, o mesmo teve valor igual a 1, significando que o custo do projeto está de acordo com o que foi planejado inicialmente.
 
 ### 2.1.4 Gráfico de Variação CV/SV
 
 ![CV/SV2](http://imgur.com/gMN3EVe.png)
 
+### 2.1.4.1 Descrição dos resultados
 
+* Como os valores de custo agregado e real foram iguais nessa sprint e o CV é calculado pela subtração de ambos respectivamente, o mesmo teve valor igual a 0, significando que o custo do projeto está de acordo com o que foi planejado inicialmente.
+
+* Como os valores de custo agregado e planejado foram iguais nessa sprint e o SV é calculado pela subtração de ambos respectivamente, o mesmo teve valor igual a 0, significando que o andamento do projeto está de acordo com o que foi planejado inicialmente.
 
 ## 2.2 Burndown
 
