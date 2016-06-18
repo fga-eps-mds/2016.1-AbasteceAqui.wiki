@@ -67,6 +67,9 @@ Nesta _Sprint_ obtivemos um alto valor nesta métrica, com o _Rails Best Practic
 ## 4.3 Cobertura (Rspec)
 ![Imgur](http://i.imgur.com/Knv8ZVw.png)
 
+### 4.3.1 Descrição dos resultados
+Como nossas funcionalidade somente são consideradas completas após a realização de testes nas mesmas, esta cobertura manteve-se em 100%, resultado que possivelmente será mantido até o final do projeto.
+
 ## 4.4 Stats
 ![Imgur](http://i.imgur.com/hHJv3DE.png)
 
