@@ -23,11 +23,11 @@
 
 * Nessa sprint foram completos somente os pontos planejados, sem débitos ou pagamentos.
 
-### 2.1.2 Gŕafico de Variação CV/SV
+### 2.1.2 Gráfico de Variação CV/SV
 
 ![CV/SV2](http://imgur.com/gMN3EVe.png)
 
-### 2.1.3 Gŕafico De Perfomance CPI/SPI
+### 2.1.3 Gráfico De Perfomance CPI/SPI
 
 ![performance2](http://imgur.com/iLzd0Mv.png)
 
