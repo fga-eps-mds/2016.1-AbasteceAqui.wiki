@@ -28,6 +28,9 @@
 ![BurnDown2](http://imgur.com/kvjegCN.png)
 
 ## 2.3 Velocity
+
+![Velocity2](http://imgur.com/LFW4jco.png)
+
 # 3. Quadros 
 ## 3.1 Conhecimento
 ![](https://lh3.googleusercontent.com/-UHUbVuI34_U/V19MmnKgOxI/AAAAAAAAAgY/nZk93LVjg4c6DwBK8UyR63_Bb9hqn2BtwCCo/s902/qdconhes02.PNG)
