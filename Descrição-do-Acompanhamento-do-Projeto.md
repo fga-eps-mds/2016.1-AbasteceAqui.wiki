@@ -1,24 +1,39 @@
 ## 1. EVM
 
-Sigla | Significado
----- | ----
-BAC|Valor disponível para release
-L|Tamanho da sprint (em dias)
-PS|Número de sprints planejadas
-SD|Data de ínicio da segunda release
-PRP|Pontos planejados para segunda release
-RPC|Pontos completados na release
-PPC|Porcentagem completa planejada
-APC|Porcentagem completa atual
-PC|Pontos completados
-PA|Pontos adicionados
-AC|Custo atual
-PV|Valor planejado
-EV|Valor agregado
-CV|Custo variado
-SV|Variação planejada
+### 1.1 Siglas, Significados e Fórmulas 
+
+Sigla | Significado | Descrição/Fórmula
+---- | ---- | ----
+PP|Pontos Planejados|Pontos planejados para cada sprint, planejados desde de o planejamento inicial da release
+PC|Pontos Completados|Pontos completos em cada sprint, considerando somente as histórias agregadas ao cliente
+PCR|Pontos Completos Reais|Pontos completos na sprint, considerando também os pontos relacionados ao esforço da história, mesmo que a história não seja terminada
+PA|Pontos Adicionados|São os pontos adicionados em cada sprint, podendo ser positivos ou negativos
+PRP|Pontos Planejados Da Release|É a soma dos pontos planejados para toda a release, sendo eles imutáveis no decorrer da mesma
+RPC|Pontos Completos Na Release|É a soma dos pontos completos na release, de acordo com as sprints(PC).
+PPC|Porcentagem Completa Planejada| Pontos Planejados Sprint(PP) / Pontos Planejados Totais(PRP)
+APC|Porcentagem Completa Atual|Pontos Completos Sprint(PC) / Pontos Planejados Totais
+BAC|Valor Disponível Para A Release
+AC|Custo Real
+PV|Valor Planejado
+EV|Valor Agregado
+CV|Variação De Custo
+SV|Variação De Cronograma
 CPI|Índice de performance de custo
 SPI|Índice de performance planejado
+ETC|Estimate To Complete
+EAC|Estimate At Complete
+
+### 1.2 Fórmulas E Significados
+
+
+Pontos Adicionados - Pontos Completos - Pontos Planejados	
+PPC - Pontos Planejados Sprint / Pontos Planejados Totais	
+APC - Pontos Completos Sprint / Pontos Planejados Totais	
+BAC - Custo Total do Projeto	Pontos Planejados Totais * Preço do ponto	
+AC	?	
+Planned Value	Porcentagem planejada Completa (PPC) * Custo Total Planejado (BAC)	
+Earned Value	Pontos Completos Sprint (APC) * Custo Total Planejado (BAC)	
+CPI		
 
 ## 2. Burndown
 
