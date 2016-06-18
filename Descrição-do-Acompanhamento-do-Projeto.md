@@ -1,6 +1,10 @@
 ## 1. EVM
 
-### 1.1 Siglas, Significados e Fórmulas 
+### 1.1 Descrição 
+
+De acordo com o artigo _AgileEVM – Earned Value Management in Scrum Projects_ a AgileEVM ( Agile Earned Value Management ) é uma adaptação da EVM tradicional, agregando valores de custo, cronograma e escopo, tudo isso relacionado com uma baselina planejada no inicio da release.
+
+### 1.2 Siglas, Significados e Fórmulas 
 
 Sigla | Significado | Descrição/Fórmula
 ---- | ---- | ----
@@ -21,19 +25,7 @@ SV|Variação De Cronograma|Valor Agregado(EV) - Valor Planejado(PV)
 CPI|Índice de performance de custo|Valor Agregado(EV) - Custo Real(AC)
 SPI|Índice de performance planejado|Valor Agregado(EV) - Valor Planejado(PV)
 ETC|Estimate To Complete|1/Indice De Performance De Custo(CPI) * (Custo Total Planejado(BAC) – Valor Agregado(EV))
-EAC|Estimate At Complete|Custo Real(AC) + (ETC)
-
-### 1.2 Fórmulas E Significados
-
-
-Pontos Adicionados - Pontos Completos - Pontos Planejados	
-PPC - Pontos Planejados Sprint / Pontos Planejados Totais	
-APC - Pontos Completos Sprint / Pontos Planejados Totais	
-BAC - Custo Total do Projeto	Pontos Planejados Totais * Preço do ponto	
-AC	?	
-Planned Value	Porcentagem planejada Completa (PPC) * Custo Total Planejado (BAC)	
-Earned Value	Pontos Completos Sprint (APC) * Custo Total Planejado (BAC)	
-CPI		
+EAC|Estimate At Complete|Custo Real(AC) + Estimate To Complete(ETC)
 
 ## 2. Burndown
 
