@@ -54,12 +54,13 @@ Responsáveis: **Marco Antônio e Anderson Silva**
 ![Imgur](http://i.imgur.com/4TdrVje.png)
 
 ### 2.2.1 Descrição dos resultados
-* De acordo com o gráfico do burndown, podemos ver que de acordo com a reta referente aos pontos planejados da Sprint, foi planejado que os pontos seriam concluídos pouco a pouco no decorrer dos dias pertencentes a ela, diferentemente a Sprint 0, a equipe conseguiu queimar os pontos pouco a pouco, assemelhando-se bem mais com o que foi planejado. Algo que fica bem visível no gráfico, onde as linhas estão bem mais próximas que na Sprint anterior. Outro ponto importante, é que desta vez todos os pontos planejados foram entregues, além de 8 pontos adicionais planejados para a Sprint 0 e que só foram entregues nessa Sprint.
+
+* De acordo com o gráfico do burndown, considerando a reta ideal(linha azul) , podemos observar que houve melhoras em relação a distribuição dos pontos durante os dias da print. Algo que fica bem visível no gráfico, onde as linhas estão bem mais próximas que na Sprint anterior. Mas ainda sim, podemos observar que a maioria dos pontos foram entregues no fim da Sprint. Outro ponto importante, é que desta vez todos os pontos planejados foram entregues, além de 8 pontos adicionais planejados para a Sprint 0 e que só foram entregues nessa Sprint.
 
 ## 2.3 Velocity
 ![Imgur](http://i.imgur.com/VaULpsV.png)
 
-* Como o gráfico do velocity é uma referência baseada em quantos pontos um time está entregando por Sprint. Já nesse velocity o time consegue visualizar melhor até quantos pontos de complexidade ele consegue assumir por Sprint. Pode-se notar que a média subiu consideravelmente com relação a Sprint 0.
+* Inicialmente na sprint 1 foram planejados 28 pontos, mas foram concluídos 36, que são os 28 pontos dessa sprint mais os 8 pontos da sprint passada que ficaram como débitos. Logo, fazendo os cálculos chegamos a um velocity de 30,5 pontos, que aumentou consideravelmente, em relação a sprint passada, que é um ótimo resultado.
 
 # 3. Quadros 
 ## 3.1 Conhecimento
