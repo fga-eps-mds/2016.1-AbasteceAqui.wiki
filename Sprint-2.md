@@ -25,6 +25,10 @@
 ![](https://lh3.googleusercontent.com/-Yo408oWh3Ds/V19NOFIWHpI/AAAAAAAAAgw/5b7PEz8xJRMHeSSvDsMYcaxkH_8N6OvSwCCo/s907/qdS02.PNG)
 ## 3.3 Freqüência
 ![](https://lh3.googleusercontent.com/-ATO67RAI8GU/V19Mjf3-BiI/AAAAAAAAAhA/pbaf6lqPK5Ymb71uBHplXrdY4hTUHEqAQCCo/s683/freqs2.PNG)
+
+## 3.4 Retrospectiva
+![Imgur](http://imgur.com/Vr5qD0L.png)
+
 # 4. Qualidade
 ## 4.1 Saikuro
 ### Classes
