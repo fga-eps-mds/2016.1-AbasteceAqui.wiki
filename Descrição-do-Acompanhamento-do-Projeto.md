@@ -1,6 +1,7 @@
 ## 1. EVM
 
-----|----
+Sigla | Significado
+---- | ----
 BAC|Valor disponível para release
 L|Tamanho da sprint (em dias)
 PS|Número de sprints planejadas
