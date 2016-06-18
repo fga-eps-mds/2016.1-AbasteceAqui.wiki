@@ -34,7 +34,11 @@ Responsáveis: **Marco Antônio e Anderson Silva**
 
 ### 2.1.1 Descrição Dos Resultados
 
-* Nessa Sprint,
+* Nessa Sprint, os pontos completos ficaram acima dos pontos planejados, e diferente dos pontos completos reais, pelos seguintes motivos:
+
+** Foram completos os pontos remanescentes de débito da sprint anterior, dos quais já haviam sido completos 5 dos 13 da US01.
+
+** Os pontos completos diferem dos pontos completos reais, pois o grupo escolheu por considerar que mesmo que a história não seja agregada ao "cliente", existiu esforço relacionado a mesma.
 
 ## 2.1.1 Gráfico de valor agregado
 ![Imgur](http://i.imgur.com/NHnmkJM.png)
@@ -70,10 +74,13 @@ Responsáveis: **Marco Antônio e Anderson Silva**
 
 # 4. Qualidade
 ## 4.1 Saikuro
+* Segue a ordem das classes que possuem maior complexidade e número de linhas: 
 ![Imgur](http://i.imgur.com/PxagyAi.png)
 
+* Seguem os métodos de maior complexidade e número de linhas: 
 ![Classes](http://i.imgur.com/PMviFaK.png)
 
+* Seguem os arquivos onde se situam maior complexidade e número de linhas: 
 ![files](http://i.imgur.com/ZL38VqC.png)
 
 ## 4.2 Rails Best Practices
