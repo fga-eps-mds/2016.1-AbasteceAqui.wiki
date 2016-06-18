@@ -85,14 +85,17 @@ Responsáveis: **Marco Antônio e Anderson Silva**
 
 ## 4.2 Rails Best Practices
 ![Imgur](http://i.imgur.com/FLwGg2I.png)
+### 4.2.1 Descrição dos resultados
+* Nesta métrica houve um grande aumento de problemas, porém os mesmos não possuem uma dificuldade para a refatoração dos mesmos, não necessitando assim de uma refatoração imediata.
 
 ## 4.3 Cobertura (Rspec)
 ![Imgur](http://i.imgur.com/xnYnPXj.png)
+### 4.3.1 Descrição dos resultados
 Como toda funcionalidade somente é considerada terminada quando todos os testes referentes as mesmas são realizados, a cobertura de código manteve-se em 100%.
 
 ## 4.4 Stats
 ![Imgur](http://i.imgur.com/65GYTkp.png)
-### 4.5.1 Descrição dos resultados
+### 4.4.1 Descrição dos resultados
 * Houve um pequeno aumento no _LOC_ real desconsiderando os códigos de javascript gerados automaticamente ao adicionar algumas extensões nas funcionalidades. Sendo que o maior _LOC_ foi de 23 um valor aceitável.
 
 ## 4.5 Flay
