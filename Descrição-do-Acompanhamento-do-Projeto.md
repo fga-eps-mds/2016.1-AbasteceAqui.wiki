@@ -6,6 +6,15 @@
 
 ## 4. Quadro de Conhecimento
 
+O quadro de conhecimento guarda informações referentes ao conhecimento técnico de cada membro, nas tecnologias envolvidas no projeto. Este quadro nos permite não só acompanhar a evolução de cada membro nas respectivas tecnologias, mas também acompanhar se o conhecimento está circulando ao longo das sprints.
+
+Foi definido então a seguinte escala:
+
+* =D Conhecimento alto da tecnologia;
+* =) Conhecimento acima da média da tecnologia;
+* =| Conhecimento mediano da tecnologia;
+* =( Baixo ou nenhum conhecimento da tecnologia.
+
 ## 5. Quadro de Pareamento
 
 ## 6. Quadro de Frequência
