@@ -34,7 +34,7 @@ Responsáveis: **Marco Antônio e Anderson Silva**
 
 ### 2.1.1 Descrição Dos Resultados
 
-* Nessa Sprint,foram pagos os pontos remanescentes da sprint anterior, ou seja, oito pontos dos 13 pontos da US01, a qual ficou como débito da sprint 0.
+* Nessa Sprint,
 
 ## 2.1.1 Gráfico de valor agregado
 ![Imgur](http://i.imgur.com/NHnmkJM.png)
@@ -87,3 +87,6 @@ Responsáveis: **Marco Antônio e Anderson Silva**
 
 ## 4.5 Flay
 ![Imgur](http://i.imgur.com/8PRmixh.png)
+
+### 4.5.1 Descrição dos resultados
+* Nesta _Sprint_ manteve-se os resultados obtidos na _Sprint 00_, assim não houve uma necessidade de refatoração dos mesmos  e optamos por refatora-los em uma _Sprint_ especifica para evitar um retrabalho.
