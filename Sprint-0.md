@@ -69,7 +69,7 @@ Responsáveis: **Thiago Lima e Marco Antônio**
 
 * Com isso definido, foi decidido pela equipe e os desenvolvedores da história que foram terminados 5 pontos dos 13 planejados para a mesma.
 
-* Por esse motivo os pontos agregados foram 20 e os pontos completos reais, foram 25. A partir disso existiu a diferença entre o valor agregado e o real. Já que realmente existiu trabalho referente a história, mas a mesma não foi agregada ao "cliente".
+* Por esse motivo os pontos agregados foram 20 e os pontos completos reais, foram 25. A partir disso existiu a diferença entre o valor agregado e o real. Já que realmente existiu trabalho referente a história, mas a mesma não foi entregue ao "cliente".
 
 ## 2.2 Burndown
 ![](http://i.imgur.com/MIYT6fo.png)
