@@ -56,7 +56,7 @@
 
 ### 2.2.1 Descrição dos resultados
 
-Observando o gráfico acima referente a essa sprint, podemos observar que a equipe chegou bem próximo a reta ideal(linha azul), e isso foi um ótimo resultado se observarmos a sprint passada, significando que a equipe distribuiu os pontos das histórias a serem completas de maneira uniforme durante os dias da sprint. Também podemos observar que todos os pontos planejados nessa sprint foram entregues.
+Observando o gráfico acima referente a essa sprint, podemos observar que a equipe chegou bem próximo a reta ideal (linha azul), e isso foi um ótimo resultado se observarmos a sprint passada, significando que a equipe distribuiu os pontos das histórias a serem completas de maneira uniforme durante os dias da sprint. Também podemos observar que todos os pontos planejados nessa sprint foram entregues.
 
 ## 2.3 Velocity
 
@@ -83,7 +83,7 @@ Observando o gráfico acima, podemos observar que o time manteve uma boa produti
 ### Classes
 ![Classes](http://i.imgur.com/c1kNciK.png)
 ### 4.1.1 Descrição dos resultados
-Devido ao aumento de funcionalidade a complexidade das classes aumentou consideravelmente, porém estes valores ainda estão dentro do intervalo aceitável.
+Devido ao aumento de funcionalidades a complexidade das classes aumentou consideravelmente, porém estes valores ainda estão dentro do intervalo aceitável.
 
 ### Métodos
 ![Métodos](http://i.imgur.com/C8LNNX9.png)
@@ -95,7 +95,7 @@ Obtivemos apenas um método com valores acima do aceitável, o mesmo será refat
 
 ### 4.2.1 Descrição dos resultados
 Nesta _Sprint_ obtivemos um alto valor nesta métrica, com o _Rails Best Practices_ indicando vários 
- problemas de _dsign_ no código, com os valores obtendo praticamente o dobro em relação a _release_ passada, assim é necessário uma refatoração na próxima _Sprint_.
+ problemas de _design_ no código, com os valores obtendo praticamente o dobro em relação a _release_ passada, assim é necessário uma refatoração na próxima _Sprint_.
 
 ## 4.3 Cobertura (Rspec)
 ![Imgur](http://i.imgur.com/Knv8ZVw.png)
@@ -107,7 +107,7 @@ Como nossas funcionalidade somente são consideradas completas após a realizaç
 ![Imgur](http://i.imgur.com/hHJv3DE.png)
 
 ### 4.4.1 Descrição dos resultados
-Esta métrica acabou se mostrando poouco ineficiente para atestar a qualidade deste projeto, uma vez que as métricas _LOC_ e _LOT_ acabam não sendo calculadas realmente sobre o código produzido no projeto, sendo bastante definida pelo código _Javascript_ produzido no projeto.
+Esta métrica acabou se mostrando poouco eficiente para atestar a qualidade deste projeto, uma vez que as métricas _LOC_ e _LOT_ acabam não sendo calculadas realmente sobre o código produzido no projeto, sendo bastante definida pelo código _Javascript_ produzido no projeto.
 
 Assim o _Stats_ se demonstrou altamente subjetivo, e optamos por não utiliza-la para atestar a qualidade deste projeto.
 
@@ -115,4 +115,4 @@ Assim o _Stats_ se demonstrou altamente subjetivo, e optamos por não utiliza-la
 ![Imgur](http://i.imgur.com/RFKlh6u.png)
 
 ### 4.5.1 Descrição dos resultados
-Nesta _Sprint_ Obtivemos um valor alarmante, sendo que o gráfico referente a duplicação de código obteve um alto valor indo de 0.32 na _Sprint 01_ para 1.152 nesta Sprint, este valor foi alto principalmente por causa das _Views_ que possuem um _Laylout_ bem parecido, no qual a lógica de renderização das páginas é bem similar, assim foi decidido que na _Sprint 03_ haverá uma _Technique Story_ somente para a refatoração de código, nesta _TS_ tentaremos reduzir essa duplicação ao máximo possível.
+Nesta _Sprint_ obtivemos um valor alarmante, sendo que o gráfico referente a duplicação de código obteve um alto valor indo de 0.32 na _Sprint 01_ para 1.152 nesta Sprint, este valor foi alto principalmente por causa das _Views_ que possuem um _Layout_ bem parecido, no qual a lógica de renderização das páginas é bem similar, assim foi decidido que na _Sprint 03_ haverá uma _Technique Story_ somente para a refatoração de código, nesta _TS_ tentaremos reduzir essa duplicação ao máximo possível.
