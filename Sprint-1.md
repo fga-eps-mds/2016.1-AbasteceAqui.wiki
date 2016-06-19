@@ -100,7 +100,7 @@ Esta métrica refere-se a complexidade ciclomática, sendo dividas em Classes, M
 Como o valor máximo alcançado foi de 5, e como pela definição no plano de qualidade os valores entre 3 e 5 são considerados como "Good", então não existe a necessidade de refatoração destas classes nesta _Sprint_.
 
 ## 4.1.3 Saikuro _Classes_.
-* Complexidade referente as classes.
+Complexidade referente as classes.
 
 ![Classes](http://i.imgur.com/PMviFaK.png)
 
@@ -108,18 +108,18 @@ Como o valor máximo alcançado foi de 5, e como pela definição no plano de qu
 * Uma classe obteve um alto valor em uma das classes, porém como os métodos por enquanto possuem um bom valor, optou-se pela não refatoração no momento.
 
 ## 4.1.4 Saikuro _Files_.
-* Complexidade referente aos arquivos, neste arquivo tem-se detalhadamente a complexidade por métodos dentro das classes.
+Complexidade referente aos arquivos, neste arquivo tem-se detalhadamente a complexidade por métodos dentro das classes.
 
 ![files](http://i.imgur.com/ZL38VqC.png)
 
-### Descrição dos resultados sobre os arqivos.
-Por enquanto não hove valores que necessitem de refatoração, sendo que não houve valores fora do intervalo considerado seguro. 
+### Descrição dos resultados sobre os arquivos.
+Por enquanto não encontrou-se valores que indiquem que deva haver refatoração, sendo que não existem valores fora do intervalo considerado seguro pela equipe. 
 
 ## 4.2 Rails Best Practices
 ![Imgur](http://i.imgur.com/FLwGg2I.png)
 
 ### 4.2.1 Descrição dos resultados
-* Nesta métrica houve um grande aumento de problemas, porém os mesmos não possuem uma dificuldade para a refatoração dos mesmos, não necessitando assim de uma refatoração imediata.
+* Na coleta desta métrica ficou claro que houve um grande aumento de problemas, porém os mesmos não possuem uma dificuldade para a refatoração, não necessitando assim que ações sejam tomadas de forma imediata.
 
 ## 4.3 Cobertura (Rspec)
 ![Imgur](http://i.imgur.com/xnYnPXj.png)
@@ -131,10 +131,10 @@ Como toda funcionalidade somente é considerada terminada quando todos os testes
 ![Imgur](http://i.imgur.com/65GYTkp.png)
 
 ### 4.4.1 Descrição dos resultados
-* Houve um pequeno aumento no _LOC_ real desconsiderando os códigos de javascript gerados automaticamente ao adicionar algumas extensões nas funcionalidades. Sendo que o maior _LOC_ foi de 23 um valor aceitável.
+* Houve um pequeno aumento no _LOC_ real desconsiderando os códigos de javascript gerados automaticamente ao adicionar algumas extensões nas funcionalidades. Sendo que o maior _LOC_ foi de 23, um valor aceitável.
 
 ## 4.5 Flay
 ![Imgur](http://i.imgur.com/8PRmixh.png)
 
 ### 4.5.1 Descrição dos resultados
-* Nesta _Sprint_ manteve-se os resultados obtidos na _Sprint 00_, assim não houve uma necessidade de refatoração dos mesmos  e optamos por refatora-los em uma _Sprint_ especifica para evitar um retrabalho.
+* Nesta _Sprint_ manteve-se os resultados obtidos na _Sprint 0_, assim não há uma necessidade de refatoração dos mesmos e a equipe resolver por refatora-los em uma _Sprint_ especifica para evitar um retrabalho.
