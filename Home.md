@@ -25,6 +25,7 @@ Thiago Lima|[@ThiagosLima](https://github.com/ThiagosLima)
  * [Planejamento da Release](Planejamento-Da-Release)
   * [Backlog do Produto](Backlog-Do-Produto)
   * [Descrição do Acompanhamento do Projeto](https://github.com/fga-gpp-mds/2016.1-AbasteceAqui/wiki/Descri%C3%A7%C3%A3o-do-Acompanhamento-do-Projeto)
+  *[Planilha de Custo - EVM](https://docs.google.com/spreadsheets/d/1kpvUevjaWCmweTwVKNtqcgg-Y2rJQDE2yzvnJWTsck0/edit)
 
 #### Sprints do Projeto
 Data de Inicio|Data de Fim| 
