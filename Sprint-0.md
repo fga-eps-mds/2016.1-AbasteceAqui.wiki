@@ -108,6 +108,7 @@ Responsáveis: **Thiago Lima e Marco Antônio**
 
 ### 4.1.1 Descrição dos resultados
 * É notorio que não deverá haver refatoramento posterior nas classes e dos métodos listados. Sendo as classe **"SearchController"** e **"State"** que possuem a maior quantidade de linhas e complexidade (9), entretanto o indicador utilizado pela equipe é de que quando a complexidade de um método chega ao nível 7 é preocupante, e deverá haver rafatoração, ou seja, a classe toda possuindo 9, a maioria dos métodos estão com baixa complexidade (em média 3), bem abaixo do indicador proposto. 
+
 * Porém caso a equipe queira refatorar mesmo assim o código com intuito de abaixar ainda mais a complexidade dos métodos, existem alguns métodos prioritários a refatoração, sendo eles o **"self.search_county_research"** presente na classe **"County"** e o método **"self.calculate"** presente na classe **"Calculator"**, pois ambos tem complexidade e números de linhas mais elevados.
 
 ## 4.2 Rails Best Practices
