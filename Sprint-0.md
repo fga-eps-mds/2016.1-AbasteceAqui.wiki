@@ -74,7 +74,7 @@ Responsáveis: **Thiago Lima e Marco Antônio**
 ## 2.2 Burndown
 ![](http://i.imgur.com/MIYT6fo.png)
 
-### 2.2.1 Descrição dos resultado
+### 2.2.1 Descrição dos resultados
 
 * Observando o gráfico acima referente a essa sprint, se considerarmos a reta ideal(linha azul), podemos observar que a equipe não distribuiu os pontos de maneira uniforme durante os dias da sprint, concluindo a maioria dos pontos apenas no início e no final da mesma. E também podemos observar que ficou um débito de 8 pontos referente a US01.
 
