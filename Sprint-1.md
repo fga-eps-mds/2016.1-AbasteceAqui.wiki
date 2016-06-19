@@ -36,9 +36,9 @@ Responsáveis: **Marco Antônio e Anderson Silva**
 
 * Nessa Sprint, os pontos completos ficaram acima dos pontos planejados, e diferente dos pontos completos reais, pelos seguintes motivos:
 
- * Foram completos os pontos remanescentes de débito da sprint anterior, dos quais já haviam sido completos 5 dos 13 da US01, ou seja, foram entregues 8 pontos restantes e a funcionalidade da Sprint 0 agora na Sprint 1.
+ * Foram completos os pontos remanescentes de débito da sprint anterior, dos quais já haviam sido completos 5 dos 13 da US01, ou seja, foram entregues 8 pontos restantes e a funcionalidade da Sprint 0(US01), foi totalmente entregue agora na Sprint 1.
 
- * Os pontos completos diferem dos pontos completos reais, pois o grupo escolheu por considerar que mesmo que a história não seja agregada ao "cliente", existiu esforço relacionado a mesma.
+ * Os pontos completos diferem dos pontos completos reais, pois o grupo escolheu por considerar que mesmo que a história não seja agregada ao "cliente", existiu esforço relacionado a mesma, ou seja os pontos completos consideram a história somente quando ela é totalmente entregue, já os pontos completos reais, consideram o esforço relacionado a mesma.
 
 ## 2.1.1 Gráfico de valor agregado
 ![Imgur](http://i.imgur.com/NHnmkJM.png)
@@ -92,7 +92,7 @@ Responsáveis: **Marco Antônio e Anderson Silva**
 Esta métrica refere-se a complexidade ciclomática, sendo dividas em Classes, Métodos e Arquivos, no qual nosso foco se concentrará na complexidade ciclomática nos métodos: 
 
 ## 4.1.2 Saikuro _Methods_.
-Complexidade referente aos métodos.
+* Complexidade referente aos métodos.
 
 ![Methods](http://i.imgur.com/PxagyAi.png)
 
@@ -100,7 +100,7 @@ Complexidade referente aos métodos.
 Como o valor máximo alcançado foi de 5, e como pela definição no plano de qualidade os valores entre 3 e 5 são considerados como "Good", então não existe a necessidade de refatoração destas classes nesta _Sprint_.
 
 ## 4.1.3 Saikuro _Classes_.
-Complexidade referente as classes.
+* Complexidade referente as classes.
 
 ![Classes](http://i.imgur.com/PMviFaK.png)
 
@@ -108,7 +108,7 @@ Complexidade referente as classes.
 * Uma classe obteve um alto valor em uma das classes, porém como os métodos por enquanto possuem um bom valor, optou-se pela não refatoração no momento.
 
 ## 4.1.4 Saikuro _Files_.
-Complexidade referente aos arquivos, neste arquivo tem-se detalhadamente a complexidade por métodos dentro das classes.
+* Complexidade referente aos arquivos, neste arquivo tem-se detalhadamente a complexidade por métodos dentro das classes.
 
 ![files](http://i.imgur.com/ZL38VqC.png)
 
