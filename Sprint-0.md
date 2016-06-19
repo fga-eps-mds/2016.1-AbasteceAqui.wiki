@@ -107,8 +107,8 @@ Responsáveis: **Thiago Lima e Marco Antônio**
 ![Arquivos](http://i.imgur.com/upQgvHg.png)
 
 ### 4.1.1 Descrição dos resultados
-* É notorio que deverá haver refatoramento posterior das classes e dos métodos listados. Sendo as classe **"SearchController"** e **"State"** as candidatas a este refatoramento, devido a grande quantidade de linhas pertencentes a classe e a sua alta complexidade (9), sendo o indicador utilizado pela equipe é de que quando a complexidade chega ao nível 7 é preocupante, e deverá haver rafatoração. 
-* Existindo assim alguns métodos prioritários a refatoração, sendo eles o **"self.search_county_research"** presente na classe **"County"** e o método **"self.calculate"** presente na classe **"Calculator"**, pois ambos tem complexidade e números de linhas mais elevados.
+* É notorio que não deverá haver refatoramento posterior nas classes e dos métodos listados. Sendo as classe **"SearchController"** e **"State"** que possuem a maior quantidade de linhas e complexidade (9), entretanto o indicador utilizado pela equipe é de que quando a complexidade de um método chega ao nível 7 é preocupante, e deverá haver rafatoração, ou seja, a classe toda possuindo 9, a maioria dos métodos estão com baixa complexidade (em média 3), bem abaixo do indicador proposto. 
+* Porém caso a equipe queira refatorar mesmo assim o código com intuito de abaixar ainda mais a complexidade dos métodos, existem alguns métodos prioritários a refatoração, sendo eles o **"self.search_county_research"** presente na classe **"County"** e o método **"self.calculate"** presente na classe **"Calculator"**, pois ambos tem complexidade e números de linhas mais elevados.
 
 ## 4.2 Rails Best Practices
 ![Rails Best Practices](http://i.imgur.com/U6WdANS.png)
@@ -126,11 +126,11 @@ Responsáveis: **Thiago Lima e Marco Antônio**
 ![Stats](http://i.imgur.com/2Egx0cr.png)
 
 ### 4.4.1 Descrição dos resultados
-* Nesta _Sprint_ hove um bom numero referente as métricas de linhas por código, uma vez que poucas historias foram desenvolvidas, não havendo assim a necessidade de uma refatoração destas métricas. Houve poucas linhas por métodos, sendo que o maior valor obtido foi de 10 _LOC_ na _Model_ este sendo bom valor. E o _LOC_ total foi de 1.650, devido aos métodos do Javascript gerados automaticamente. 
+* Nesta _Sprint,  os números referentes as métricas de linhas por código estão classificados como bons, uma vez que poucas historias foram desenvolvidas, não havendo assim a necessidade de uma refatoração para diminuição do valor destas métricas. Houve poucas linhas por métodos, sendo que o maior valor obtido foi de 10 _LOC_ na _Model_ este sendo bom valor. E o _LOC_ total foi de 1.650, devido aos métodos do Javascript gerados automaticamente. 
 
 
 ## 4.5 Flay
 ![Flay](http://i.imgur.com/2cmzgWN.png)
 
 ### 4.5.1 Descrição dos resultados
-* De acordo com a métrica, houve uma pequeno acréscimo de duplicidade de código durante a Sprint com relação a métrica coletada anteriormente, entretanto o grupo decidiu que não será programada nenhuma refatoração de código para este objetivo na Sprint 1.
+* De acordo com a métrica, houve uma pequeno acréscimo de duplicidade de código durante a Sprint com relação a métrica coletada anteriormente, logo o grupo decidiu que não será programada nenhuma refatoração de código para este objetivo na Sprint 1.
