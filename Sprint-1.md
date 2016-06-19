@@ -38,7 +38,7 @@ Responsáveis: **Marco Antônio e Anderson Silva**
 
  * Foram completos os pontos remanescentes de débito da sprint anterior, dos quais já haviam sido completos 5 dos 13 da US01, ou seja, foram agregados 8 pontos restantes, que faltavam da Sprint 0, e a funcionalidade da Sprint 0 (US01) foi de fato entregue somente agora na Sprint 1.
 
- * Os pontos completos diferem dos pontos completos reais, pois o grupo escolheu por considerar que mesmo que a história não seja agregada ao "cliente", existiu esforço relacionado a mesma, ou seja os pontos completos consideram a história somente quando ela é totalmente entregue (13 pontos restantes), já os pontos completos reais, consideram o esforço relacionado a mesma (somente 8 pontos faltavam nesta Sprint).
+ * Os pontos completos diferem dos pontos completos reais, pois o grupo escolheu por considerar que mesmo que a história não seja agregada ao "cliente", existiu esforço relacionado a mesma, ou seja os pontos completos consideram a história somente quando ela é totalmente entregue (13 pontos), já os pontos completos reais, consideram o esforço relacionado a mesma (somente 8 pontos faltavam nesta Sprint).
 
 ## 2.1.1 Gráfico de valor agregado
 ![Imgur](http://i.imgur.com/NHnmkJM.png)
