@@ -1,5 +1,6 @@
 ![logoPrincipal](http://i.imgur.com/LF15mw1.png)
 
+*[Release 1](http://lappis.unb.br/redmine/projects/grupo-7-gasolina/wiki)
 
 * [Planejamento da Release](Planejamento-Da-Release)
  * [Backlog do Produto](Backlog-Do-Produto)
