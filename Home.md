@@ -1,14 +1,13 @@
 ![logoPrincipal](http://i.imgur.com/LF15mw1.png)
 
-#### Equipe GPP                                              #### Equipe MDS
-Membro|Usuário git                                          Membro|Usuário git
------------------------ | -------------------------------   ----------------------- | --------------------------------
-João Guilherme|[@joaaogui](https://github.com/joaaogui)     Anderson Silva|[@andersonms1](https://github.com/andersonms1)
-Jônnatas Lennon|[@jonnatas](https://github.com/jonnatas)    Marcelo Cristiano|[@marceloabk](https://github.com/marceloabk)
-Ruan Donato|[@ruandonato](https://github.com/ruandonato)    Marco Antônio|[@MarcoRLK](https://github.com/MarcoRLK)
-Victor Fernandes|[@victorhmf](https://github.com/victorhmf) Ygor Galeno|[@jokman](https://github.com/jokman)
-                                                            Thiago Lima|[@ThiagosLima](https://github.com/ThiagosLima)
-#### Equipe MDS
+#### Equipe GPP                                              
+Membro|Usuário git                                          
+----------------------- | -------------------------------   
+João Guilherme|[@joaaogui](https://github.com/joaaogui)     
+Jônnatas Lennon|[@jonnatas](https://github.com/jonnatas)    
+Ruan Donato|[@ruandonato](https://github.com/ruandonato)    
+Victor Fernandes|[@victorhmf](https://github.com/victorhmf) 
+                                                           
 Membro|Usuário git
 ----------------------- | --------------------------------
 Anderson Silva|[@andersonms1](https://github.com/andersonms1)
