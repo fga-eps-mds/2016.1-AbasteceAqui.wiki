@@ -65,7 +65,7 @@ Responsáveis: **Marco Antônio e Anderson Silva**
 
 ### 2.2.1 Descrição dos resultados
 
-* De acordo com o gráfico do burndown, considerando a reta ideal(linha azul) , podemos observar que houve melhoras em relação a distribuição dos pontos durante os dias da print. Algo que fica bem visível no gráfico, onde as linhas estão bem mais próximas que na Sprint anterior. Mas ainda sim, podemos observar que a maioria dos pontos foram entregues no fim da Sprint. Outro ponto importante, é que desta vez todos os pontos planejados foram entregues, além de 8 pontos adicionais planejados para a Sprint 0 e que só foram entregues nessa Sprint.
+* De acordo com o gráfico do burndown, considerando a reta ideal (linha azul) , podemos observar que houve melhoras em relação a distribuição dos pontos durante os dias da print. Algo que fica bem visível no gráfico, onde as linhas estão bem mais próximas que na Sprint anterior. Mas ainda sim, podemos observar que a maioria dos pontos foram entregues no fim da Sprint. Outro ponto importante, é que desta vez todos os pontos planejados foram entregues, além de 8 pontos adicionais planejados para a Sprint 0 e que só foram entregues nessa Sprint.
 
 ## 2.3 Velocity
 ![Imgur](http://i.imgur.com/VaULpsV.png)
