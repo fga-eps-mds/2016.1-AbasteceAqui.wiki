@@ -1,9 +1,5 @@
 ![logoPrincipal](http://i.imgur.com/LF15mw1.png)
 
-* [Release 1](http://lappis.unb.br/redmine/projects/grupo-7-gasolina/wiki)
-
-* [Release 2](https://github.com/fga-gpp-mds/2016.1-AbasteceAqui/wiki)
-
 #### Equipe GPP
 Membro|Usuário git
 ----------------------- | --------------------------------
@@ -21,6 +17,10 @@ Marco Antônio|[@MarcoRLK](https://github.com/MarcoRLK)
 Ygor Galeno|[@jokman](https://github.com/jokman)
 Thiago Lima|[@ThiagosLima](https://github.com/ThiagosLima)
 
+* [Release 1](http://lappis.unb.br/redmine/projects/grupo-7-gasolina/wiki)
+
+* [Release 2](https://github.com/fga-gpp-mds/2016.1-AbasteceAqui/wiki)
+
  * [Planejamento da Release](Planejamento-Da-Release)
   * [Backlog do Produto](Backlog-Do-Produto)
   * [Descrição do Acompanhamento do Projeto](https://github.com/fga-gpp-mds/2016.1-AbasteceAqui/wiki/Descri%C3%A7%C3%A3o-do-Acompanhamento-do-Projeto)
@@ -36,3 +36,4 @@ Data de Inicio|Data de Fim|
 * [[Postmortem - Release 2]]
 * [[Apresentação Release 2]]
 
+* [Aplicação AbasteceAqui](http://www.abasteceaqui.net.br/)
