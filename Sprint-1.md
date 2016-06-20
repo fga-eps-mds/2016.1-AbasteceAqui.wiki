@@ -70,7 +70,7 @@ Responsáveis: **Marco Antônio e Anderson Silva**
 ## 2.3 Velocity
 ![Imgur](http://i.imgur.com/VaULpsV.png)
 
-* Inicialmente na sprint 1 foram planejados 28 pontos, mas foram concluídos 36, que são os 28 pontos dessa sprint mais os 8 pontos da sprint passada que ficaram como débitos. Logo, fazendo os cálculos chegamos a um velocity de 30,5 pontos, que aumentou consideravelmente, em relação a sprint passada, que é um ótimo resultado.
+* Inicialmente na sprint 1 foram planejados 28 pontos, mas foram concluídos 36, que são os 28 pontos dessa sprint mais os 8 pontos da sprint passada que ficaram como débitos. Logo, fazendo os cálculos chegamos a um velocity de 30,5 pontos, que aumentou consideravelmente em relação a sprint passada, sendo um ótimo resultado.
 
 # 3. Quadros 
 ## 3.1 Conhecimento
