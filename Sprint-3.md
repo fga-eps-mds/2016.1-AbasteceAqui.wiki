@@ -9,9 +9,9 @@
 # 3. Quadros 
 ## 3.1 Conhecimento
 ## 3.2 Pareamento
-[](https://lh3.googleusercontent.com/-osBUH_4TORo/V2iC7m2dtiI/AAAAAAAAAjE/B0htKaaATf8BF3shinToUoqeGdGCXiaMQCCo/s912/qs03.png)
+![](https://lh3.googleusercontent.com/-osBUH_4TORo/V2iC7m2dtiI/AAAAAAAAAjE/B0htKaaATf8BF3shinToUoqeGdGCXiaMQCCo/s912/qs03.png)
 ## 3.3 Freqüência
-[](https://lh3.googleusercontent.com/-wZkKtOmSat8/V2iC2z2RBvI/AAAAAAAAAjM/xGORgLZr8l4jnrEYEzUQ6RB9O7P4myzGwCCo/s912/qFs3.png)
+![](https://lh3.googleusercontent.com/-wZkKtOmSat8/V2iC2z2RBvI/AAAAAAAAAjM/xGORgLZr8l4jnrEYEzUQ6RB9O7P4myzGwCCo/s912/qFs3.png)
 # 4. Qualidade
 ## 4.1 Saikuro
 ## 4.2 Rails Best Practices
