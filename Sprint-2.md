@@ -3,7 +3,7 @@
 ![](https://lh3.googleusercontent.com/-od489UaZvV0/V1xzpyNnd6I/AAAAAAAAAeI/15r2jbrvZlISI_2GerX1eMur7hC61ltSQCCo/s876/papeis%2Bsprint%2B2.PNG)
 ## 1.2 Backlog da Sprint
 ![](https://lh3.googleusercontent.com/-mPABfBPbMlI/V1x0QNM_TcI/AAAAAAAAAeU/a0pofKXCkfwTC1JENTUl8xxt88pA4FiRwCCo/s289/planejamento%2Bsprint%2B1.PNG)
-## 1.3 Histórias De Usuário
+## 1.3 Histórias De Usuário (US) / Histórias Técnicas (TS)
 ### US04: Visualizar gráficos dos preços dos combustíveis por estado, mensal - 5 pontos.
 ![](https://lh3.googleusercontent.com/-U9yWhBuc12s/V1x5D26BLGI/AAAAAAAAAfg/-390g4rhYSQST4SgPxrXriXm-ptXi3CigCCo/s692/us04.PNG)
 
