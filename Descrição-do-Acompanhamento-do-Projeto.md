@@ -25,7 +25,7 @@ SV|Variação De Cronograma|Valor Agregado(EV) - Valor Planejado(PV)
 CPI|Índice de performance de custo|Valor Agregado(EV) - Custo Real(AC)
 SPI|Índice de performance planejado|Valor Agregado(EV) - Valor Planejado(PV)
 ETC|Estimate To Complete|1/Indice De Performance De Custo(CPI) * (Custo Total Planejado(BAC) – Valor Agregado(EV))
-EAC|Estimate At Complete|Custo Real(AC) + Estimate To Complete(ETC)
+EAC|Estimate At Complete|Custo Total Planejado(BAC)/Indice De Performance De Custo(CPI)
 
 ## 2. Burndown
 
