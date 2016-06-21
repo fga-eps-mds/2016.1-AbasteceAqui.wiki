@@ -1,5 +1,6 @@
 # 1. Planejamento Da Sprint
 ## 1.1 Papéis
+![](https://lh3.googleusercontent.com/-cWiME_CesH4/V2iGmSahToI/AAAAAAAAAj4/KNrtDy9l08EIXKSo9S6g2NENFHa_Es-SwCCo/s912/papeis.png)
 ## 1.2 Backlog Da Sprint
 ## 1.3 Histórias De Usuário
 # 2. Resultados
