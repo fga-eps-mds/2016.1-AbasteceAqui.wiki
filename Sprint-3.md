@@ -4,6 +4,7 @@
 ## 1.2 Backlog da Sprint
 ![](https://lh3.googleusercontent.com/-xow49rBcPP0/V2iHffOFhdI/AAAAAAAAAkI/amFOAUegW_QzK14Fa6-QXoQuANLxTR2FQCCo/s385/backlog.png)
 ## 1.3 Histórias de Usuário
+![]()
 # 2. Resultados
 ## 2.1 EVM
 ## 2.2 Burndown
@@ -12,7 +13,7 @@
 ## 3.1 Conhecimento
 ![](https://lh3.googleusercontent.com/-Kw-DObcTcqE/V2iFMbH5M5I/AAAAAAAAAjg/NxthQttVeBg0QSdnDOEx0RqLYEtX94TpwCCo/s912/qdCs03.png)
 ## 3.2 Pareamento
-![](https://lh3.googleusercontent.com/-osBUH_4TORo/V2iC7m2dtiI/AAAAAAAAAjE/B0htKaaATf8BF3shinToUoqeGdGCXiaMQCCo/s912/qs03.png)
+![](https://lh3.googleusercontent.com/-3V1Qp-Agn98/V2iJgs-EsWI/AAAAAAAAAkw/wUZjYP6yCMoE-ClLBtzcM9HV2ggyYqwkwCCo/s912/pareamentos3.png)
 ## 3.3 Freqüência
 ![](https://lh3.googleusercontent.com/-wZkKtOmSat8/V2iC2z2RBvI/AAAAAAAAAjM/xGORgLZr8l4jnrEYEzUQ6RB9O7P4myzGwCCo/s912/qFs3.png)
 # 4. Qualidade
