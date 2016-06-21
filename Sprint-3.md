@@ -6,11 +6,15 @@
 ![](https://lh3.googleusercontent.com/-xow49rBcPP0/V2iHffOFhdI/AAAAAAAAAkI/amFOAUegW_QzK14Fa6-QXoQuANLxTR2FQCCo/s385/backlog.png)
 
 ## 1.3 Histórias de Usuário (US) / Histórias Técnicas (TS)
-### US09: Visualizar o ranking do desvio padrão dos combustíveis no Brasil por município - 5 pontos
-![](https://lh3.googleusercontent.com/-_Wk3o1jmTMc/V2iQ3CCm89I/AAAAAAAAAmA/EcXH0ihYQLIq-DYfoJedFsKIQvSub30zgCCo/s691/us09.png)
+
+### US02: Visualizar gráfico do preço dos combustíveis nos munícipios, mensalmente - 5 pontos
+![](https://lh3.googleusercontent.com/-Yf7S46bVhvQ/V2iWvgskvbI/AAAAAAAAAmw/vBw6yGE6U7IQTFtxsoUIb5zBMDVOdwRMACCo/s694/us02.png)
 
 ### US06: Visualizar gráficos dos preços dos combustíveis no país - 5 pontos
 ![](https://lh3.googleusercontent.com/-2YOywUej828/V2iQ02CddYI/AAAAAAAAAl0/qw7iKW-ETNQPATgkcJmx8-ALWC15fYlQQCCo/s691/us06.png)
+
+### US09: Visualizar o ranking do desvio padrão dos combustíveis no Brasil por município - 5 pontos
+![](https://lh3.googleusercontent.com/-_Wk3o1jmTMc/V2iQ3CCm89I/AAAAAAAAAmA/EcXH0ihYQLIq-DYfoJedFsKIQvSub30zgCCo/s691/us09.png)
 
 ### TS09: Otimizar e refatorar código - 13 pontos
 ![](https://lh3.googleusercontent.com/-v77T4Oou7Jo/V2iO8KGMWgI/AAAAAAAAAlk/hb-xpJpKF-A07pZxm9c_eXl2E5-oNOpgACCo/s691/ts09.png)
@@ -22,6 +26,8 @@
 **Desejo** refatorar o layout
 
 **Para** melhorar a interface do sistema.
+
+Responsáveis: **Todos**
 
 ### TS05: Atuar como Scrum Master - 3 Pontos
 
