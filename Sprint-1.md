@@ -28,6 +28,30 @@ Responsável: **Jonnatas Lennon**
 
 Responsáveis: **Marco Antônio e Anderson Silva**
 
+### TS05: Atuar como Scrum Master - 3 Pontos
+
+**Eu Como** Gerente
+
+**Desejo** atuar como scrum master
+
+**Para** garantir que as práticas do scrum serão respeitadas.
+
+### TS06: Atuar como Product Owner - 2 Pontos
+
+**Eu Como** Gerente
+
+**Desejo** atuar como P.O.
+
+**Para** garantir que o produto esteja de acordo com a visão do cliente.
+
+### TS07: Atuar como Tracker - 5 Pontos
+
+**Eu Como** Gerente
+
+**Desejo** atuar como tracker
+
+**Para** garantir a qualidade do projeto.
+
 # 2. Resultados
 ## 2.1 EVM
 ![Imgur](http://i.imgur.com/JSCFFrl.png)
