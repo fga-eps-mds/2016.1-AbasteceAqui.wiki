@@ -4,14 +4,14 @@
 ## 1.2 Backlog da Sprint
 ![](https://lh3.googleusercontent.com/-xow49rBcPP0/V2iHffOFhdI/AAAAAAAAAkI/amFOAUegW_QzK14Fa6-QXoQuANLxTR2FQCCo/s385/backlog.png)
 ## 1.3 Histórias de Usuário
-![]()
+![](https://lh3.googleusercontent.com/-3V1Qp-Agn98/V2iJgs-EsWI/AAAAAAAAAlA/Un-NEv80FxQgGXkQRJ5tu_IZ-gi3mcPDQCCo/s912/pareamentos3.png)
 # 2. Resultados
 ## 2.1 EVM
 ## 2.2 Burndown
 ## 2.3 Velocity
 # 3. Quadros 
 ## 3.1 Conhecimento
-![](https://lh3.googleusercontent.com/-Kw-DObcTcqE/V2iFMbH5M5I/AAAAAAAAAjg/NxthQttVeBg0QSdnDOEx0RqLYEtX94TpwCCo/s912/qdCs03.png)
+![](https://lh3.googleusercontent.com/-Kw-DObcTcqE/V2iFMbH5M5I/AAAAAAAAAkA/AZK8b1XacyUAQM8KbV9KVqqShzMCzBgugCCo/s912/qdCs03.png)
 ## 3.2 Pareamento
 ![](https://lh3.googleusercontent.com/-3V1Qp-Agn98/V2iJgs-EsWI/AAAAAAAAAlA/Un-NEv80FxQgGXkQRJ5tu_IZ-gi3mcPDQCCo/s912/pareamentos3.png)
 ## 3.3 Freqüência
