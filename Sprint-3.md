@@ -1,9 +1,12 @@
 # 1. Planejamento da Sprint
 ## 1.1 Papéis
-![](https://lh3.googleusercontent.com/-cWiME_CesH4/V2iGmSahToI/AAAAAAAAAj4/KNrtDy9l08EIXKSo9S6g2NENFHa_Es-SwCCo/s912/papeis.png)
+![](http://i.imgur.com/yL0k2y5.png)
 
 ## 1.2 Backlog da Sprint
 ![](https://lh3.googleusercontent.com/-xow49rBcPP0/V2iHffOFhdI/AAAAAAAAAkI/amFOAUegW_QzK14Fa6-QXoQuANLxTR2FQCCo/s385/backlog.png)
+
+* Azul Escuro: Histórias Da Sprint 4
+* Verde : História criada nessa sprint
 
 ## 1.3 Histórias de Usuário (US) / Histórias Técnicas (TS)
 
