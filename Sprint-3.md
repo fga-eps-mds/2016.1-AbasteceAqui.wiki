@@ -8,6 +8,7 @@
 # 2. Resultados
 ## 2.1 EVM
 ## 2.2 Burndown
+![](http://i.imgur.com/5Xfwfvv.png)
 ## 2.3 Velocity
 # 3. Quadros 
 ## 3.1 Conhecimento
