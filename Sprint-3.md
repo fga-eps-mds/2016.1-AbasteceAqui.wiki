@@ -11,8 +11,42 @@
 
 ### US06: Visualizar gráficos dos preços dos combustíveis no país - 5 pontos
 ![](https://lh3.googleusercontent.com/-2YOywUej828/V2iQ02CddYI/AAAAAAAAAl0/qw7iKW-ETNQPATgkcJmx8-ALWC15fYlQQCCo/s691/us06.png)
+
 ### TS09: Otimizar e refatorar código - 13 pontos
 ![](https://lh3.googleusercontent.com/-v77T4Oou7Jo/V2iO8KGMWgI/AAAAAAAAAlk/hb-xpJpKF-A07pZxm9c_eXl2E5-oNOpgACCo/s691/ts09.png)
+
+### TS05: Refatorar o Layout - 5 pontos
+
+**Eu Como** Desenvolvedor
+
+**Desejo** refatorar o layout
+
+**Para** melhorar a interface do sistema.
+
+### TS05: Atuar como Scrum Master - 3 Pontos
+
+**Eu Como** Gerente
+
+**Desejo** atuar como scrum master
+
+**Para** garantir que as práticas do scrum serão respeitadas.
+
+### TS06: Atuar como Product Owner - 2 Pontos
+
+**Eu Como** Gerente
+
+**Desejo** atuar como P.O.
+
+**Para** garantir que o produto esteja de acordo com a visão do cliente.
+
+### TS07: Atuar como Tracker - 5 Pontos
+
+**Eu Como** Gerente
+
+**Desejo** atuar como tracker
+
+**Para** garantir a qualidade do projeto.
+
 
 
 # 2. Resultados
