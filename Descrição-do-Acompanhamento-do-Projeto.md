@@ -117,10 +117,10 @@ Retrospectiva é uma das práticas ágeis mais importantes, onde podemos avaliar
 
 Os resultados estão descritos especificamente em cada sprint:
 
-[[Sprint 0]]
+[Sprint 0](https://github.com/fga-gpp-mds/2016.1-AbasteceAqui/wiki/Sprint-0#4-qualidade---m%C3%A9tricas)
 
-[[Sprint 1]]
+[Sprint 1](https://github.com/fga-gpp-mds/2016.1-AbasteceAqui/wiki/Sprint-1#4-qualidade)
 
-[[Sprint 2]]
+[Sprint 2](https://github.com/fga-gpp-mds/2016.1-AbasteceAqui/wiki/Sprint-2#4-qualidade)
 
-[[Sprint 3]]
+[Sprint 3](https://github.com/fga-gpp-mds/2016.1-AbasteceAqui/wiki/Sprint-3#4-qualidade)
