@@ -7,6 +7,14 @@
 ![](https://lh3.googleusercontent.com/-3V1Qp-Agn98/V2iJgs-EsWI/AAAAAAAAAlA/Un-NEv80FxQgGXkQRJ5tu_IZ-gi3mcPDQCCo/s912/pareamentos3.png)
 # 2. Resultados
 ## 2.1 EVM
+
+### 2.2 Gráfico valor agregado
+![](http://imgur.com/AHWGLZc)
+### 2.3 Gráfico de variação de custo e cronograma
+![](http://i.imgur.com/Jax3wI5.png)
+### 2.4 Gráfico de performance
+![](http://i.imgur.com/towrmkM.png)
+
 ## 2.2 Burndown
 ![](http://i.imgur.com/5Xfwfvv.png)
 ## 2.3 Velocity
