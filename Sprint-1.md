@@ -5,8 +5,8 @@
 ## 1.2 Backlog da Sprint
 ![Imgur](http://i.imgur.com/f8fxob7.png)
 
-## 1.3 Histórias de Usuário
-### US 03: Gráfico dos preços dos combustíveis dos munícipio no decorrer do anos. 5 Pontos
+## 1.3 Histórias de Usuário (US) / Histórias Técnicas (TS)
+ (### US 03: Gráfico dos preços dos combustíveis dos munícipio no decorrer do anos. 5 Pontos
 ![Imgur](http://i.imgur.com/kIBEuvR.png)
 
 ### TS 03: Configurar Integração Contínua - 8 Pontos
