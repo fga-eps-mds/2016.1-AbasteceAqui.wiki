@@ -20,18 +20,27 @@
 ![](http://i.imgur.com/towrmkM.png)
 
 ## 2.2 Burndown
-![](http://i.imgur.com/5Xfwfvv.png)
+
 ## 2.3 Velocity
+![](http://i.imgur.com/5Xfwfvv.png)
+
 # 3. Quadros 
 ## 3.1 Conhecimento
 ![](https://lh3.googleusercontent.com/-Kw-DObcTcqE/V2iFMbH5M5I/AAAAAAAAAkA/AZK8b1XacyUAQM8KbV9KVqqShzMCzBgugCCo/s912/qdCs03.png)
+
 ## 3.2 Pareamento
 ![](https://lh3.googleusercontent.com/-3V1Qp-Agn98/V2iJgs-EsWI/AAAAAAAAAlA/Un-NEv80FxQgGXkQRJ5tu_IZ-gi3mcPDQCCo/s912/pareamentos3.png)
+
 ## 3.3 Freqüência
 ![](https://lh3.googleusercontent.com/-wZkKtOmSat8/V2iC2z2RBvI/AAAAAAAAAjM/xGORgLZr8l4jnrEYEzUQ6RB9O7P4myzGwCCo/s912/qFs3.png)
+
 # 4. Qualidade
 ## 4.1 Saikuro
+
 ## 4.2 Rails Best Practices
+
 ## 4.3 Cobertura (Rspec)
+
 ## 4.4 Stats
+
 ## 4.5 Flay
