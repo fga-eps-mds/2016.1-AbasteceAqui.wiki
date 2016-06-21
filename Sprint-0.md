@@ -3,11 +3,11 @@
 
 ![Imgur](http://i.imgur.com/MFwmsF5.png)
 
-## 1.2 Backlog Da Sprint
+## 1.2 Backlog da Sprint
 
 ![Imgur](http://i.imgur.com/4fhzQws.png)
 
-## 1.3 Histórias De Usuário
+## 1.3 Histórias de Usuário (US) / Histórias Técnicas (TS)
 
 ### US01: Determinar rota para melhor abastecimento, entre dois munícipios - 13 Pontos
 
