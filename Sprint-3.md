@@ -6,9 +6,14 @@
 ![](https://lh3.googleusercontent.com/-xow49rBcPP0/V2iHffOFhdI/AAAAAAAAAkI/amFOAUegW_QzK14Fa6-QXoQuANLxTR2FQCCo/s385/backlog.png)
 
 ## 1.3 Histórias de Usuário (US) / Histórias Técnicas (TS)
+### US09: Visualizar o ranking do desvio padrão dos combustíveis no Brasil por município - 5 pontos
 ![](https://lh3.googleusercontent.com/-_Wk3o1jmTMc/V2iQ3CCm89I/AAAAAAAAAmA/EcXH0ihYQLIq-DYfoJedFsKIQvSub30zgCCo/s691/us09.png)
+
+### US06: Visualizar gráficos dos preços dos combustíveis no país - 5 pontos
 ![](https://lh3.googleusercontent.com/-2YOywUej828/V2iQ02CddYI/AAAAAAAAAl0/qw7iKW-ETNQPATgkcJmx8-ALWC15fYlQQCCo/s691/us06.png)
+### TS09: Otimizar e refatorar código - 13 pontos
 ![](https://lh3.googleusercontent.com/-v77T4Oou7Jo/V2iO8KGMWgI/AAAAAAAAAlk/hb-xpJpKF-A07pZxm9c_eXl2E5-oNOpgACCo/s691/ts09.png)
+
 
 # 2. Resultados
 ## 2.1 EVM
