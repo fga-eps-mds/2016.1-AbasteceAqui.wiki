@@ -67,8 +67,9 @@ Responsáveis: **Todos**
 ![](http://i.imgur.com/towrmkM.png)
 
 ## 2.2 Burndown
-![](http://i.imgur.com/5Xfwfvv.png)
+
 ## 2.3 Velocity
+![](http://i.imgur.com/5Xfwfvv.png)
 # 3. Quadros 
 ## 3.1 Conhecimento
 ![](https://lh3.googleusercontent.com/-Kw-DObcTcqE/V2iFMbH5M5I/AAAAAAAAAkA/AZK8b1XacyUAQM8KbV9KVqqShzMCzBgugCCo/s912/qdCs03.png)
