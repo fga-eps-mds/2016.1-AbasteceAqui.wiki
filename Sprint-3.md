@@ -1,17 +1,21 @@
 # 1. Planejamento da Sprint
 ## 1.1 Papéis
 ![](https://lh3.googleusercontent.com/-cWiME_CesH4/V2iGmSahToI/AAAAAAAAAj4/KNrtDy9l08EIXKSo9S6g2NENFHa_Es-SwCCo/s912/papeis.png)
+
 ## 1.2 Backlog da Sprint
 ![](https://lh3.googleusercontent.com/-xow49rBcPP0/V2iHffOFhdI/AAAAAAAAAkI/amFOAUegW_QzK14Fa6-QXoQuANLxTR2FQCCo/s385/backlog.png)
+
 ## 1.3 Histórias de Usuário
 ![](https://lh3.googleusercontent.com/-3V1Qp-Agn98/V2iJgs-EsWI/AAAAAAAAAlA/Un-NEv80FxQgGXkQRJ5tu_IZ-gi3mcPDQCCo/s912/pareamentos3.png)
+
 # 2. Resultados
 ## 2.1 EVM
-
 ### 2.2 Gráfico valor agregado
 ![](http://imgur.com/AHWGLZc)
+
 ### 2.3 Gráfico de variação de custo e cronograma
 ![](http://i.imgur.com/Jax3wI5.png)
+
 ### 2.4 Gráfico de performance
 ![](http://i.imgur.com/towrmkM.png)
 
