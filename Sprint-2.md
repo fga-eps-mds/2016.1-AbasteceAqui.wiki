@@ -13,6 +13,31 @@
 ### US08 - Visualizar ranking dos municípios no estado com base no preço dos combustíveis - 5 pontos.
 ![](https://lh3.googleusercontent.com/-BBiUqRC8XPo/V1x5KUt8wtI/AAAAAAAAAfY/aLzuDspvilkUDJqSC-HW-vrtd0SeTwMvACCo/s667/us08.PNG)
 
+### TS05: Atuar como Scrum Master - 3 Pontos
+
+**Eu Como** Gerente
+
+**Desejo** atuar como scrum master
+
+**Para** garantir que as práticas do scrum serão respeitadas.
+
+### TS06: Atuar como Product Owner - 2 Pontos
+
+**Eu Como** Gerente
+
+**Desejo** atuar como P.O.
+
+**Para** garantir que o produto esteja de acordo com a visão do cliente.
+
+### TS07: Atuar como Tracker - 5 Pontos
+
+**Eu Como** Gerente
+
+**Desejo** atuar como tracker
+
+**Para** garantir a qualidade do projeto.
+
+
 # 2. Resultados
 ## 2.1 EVM
 
