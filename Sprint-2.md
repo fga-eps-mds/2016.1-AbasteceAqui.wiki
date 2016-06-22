@@ -58,7 +58,7 @@
 
 ### 2.1.3 Gráfico De Perfomance CPI/SPI
 
-![performance2](http://imgur.com/iLzd0Mv.png)
+![performance2](http://imgur.com/pIbchn8.png)
 
 ### 2.1.3.1 Descrição dos resultados
 
