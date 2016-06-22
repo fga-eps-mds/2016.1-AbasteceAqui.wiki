@@ -105,40 +105,41 @@ Observando o gráfico acima, podemos observar que o time manteve uma boa produti
 ![Imgur](http://i.imgur.com/Dmo32Bt.png)
 
 # 4. Qualidade
-## 4.1 Saikuro
-### Classes
-![Classes](http://i.imgur.com/c1kNciK.png)
-### 4.1.1 Descrição dos resultados
-Devido ao aumento de funcionalidades a complexidade das classes aumentou consideravelmente, porém estes valores ainda estão dentro do intervalo aceitável.
 
-### Métodos
+## 4.1 Saikuro
+
+* Segue a ordem das classes que possuem maior complexidade e número de linhas:
+![Classes](http://i.imgur.com/c1kNciK.png)
+
+* Seguem os métodos de maior complexidade e número de linhas:
 ![Métodos](http://i.imgur.com/C8LNNX9.png)
-### 4.2.1 Descrição dos resultados
-Obtivemos apenas um método com valores acima do aceitável, o mesmo será refatorado nas _Sprints_ seguintes. 
+
+### 4.1.1 Descrição dos resultados
+* Como podemos observar, temos apenas um método com complexidade de 7 pontos, que de acordo com os indicadores pré estabelecidos, já pode ser considerada uma complexidade ruim, logo, esse método deve ser refatorado nas sprints seguintes.
 
 ## 4.2 Rails Best Practices
 ![Imgur](http://i.imgur.com/b8TqI8Y.png)
 
 ### 4.2.1 Descrição dos resultados
-Nesta _Sprint_ obtivemos um alto valor nesta métrica, com o _Rails Best Practices_ indicando vários 
- problemas de _design_ no código, com os valores obtendo praticamente o dobro em relação a _release_ passada, assim é necessário uma refatoração na próxima _Sprint_.
+* Nesta _Sprint_ obtivemos um alto valor nesta métrica, com o _Rails Best Practices_ indicando vários 
+problemas de _design_ no código, com os valores obtendo praticamente o dobro em relação a _release_ passada, assim é necessário uma refatoração na próxima _Sprint_.
 
 ## 4.3 Cobertura (Rspec)
 ![Imgur](http://i.imgur.com/Knv8ZVw.png)
 
 ### 4.3.1 Descrição dos resultados
-Como nossas funcionalidade somente são consideradas completas após a realização de testes nas mesmas, esta cobertura manteve-se em 100%, resultado que possivelmente será mantido até o final do projeto.
+* Como nossas funcionalidade somente são consideradas completas após a realização de testes nas mesmas, esta cobertura manteve-se em 100%, resultado que possivelmente será mantido até o final do projeto.
 
 ## 4.4 Stats
 ![Imgur](http://i.imgur.com/hHJv3DE.png)
 
 ### 4.4.1 Descrição dos resultados
-Esta métrica acabou se mostrando poouco eficiente para atestar a qualidade deste projeto, uma vez que as métricas _LOC_ e _LOT_ acabam não sendo calculadas realmente sobre o código produzido no projeto, sendo bastante definida pelo código _Javascript_ produzido no projeto.
+* Esta métrica acabou se mostrando pouco eficiente para atestar a qualidade deste projeto, uma vez que as métricas _LOC_ e _LOT_ acabam não sendo calculadas realmente sobre o código produzido no projeto, sendo bastante definida pelo código _Javascript_ produzido no projeto.
 
-Assim o _Stats_ se demonstrou altamente subjetivo, e optamos por não utiliza-la para atestar a qualidade deste projeto.
+* Assim o _Stats_ se demonstrou altamente subjetivo, e optamos por não utiliza-la para atestar a qualidade deste projeto.
 
 ## 4.5 Flay
 ![Imgur](http://i.imgur.com/RFKlh6u.png)
 
 ### 4.5.1 Descrição dos resultados
-Nesta _Sprint_ obtivemos um valor alarmante, sendo que o gráfico referente a duplicação de código obteve um alto valor indo de 0.32 na _Sprint 01_ para 1.152 nesta Sprint, este valor foi alto principalmente por causa das _Views_ que possuem um _Layout_ bem parecido, no qual a lógica de renderização das páginas é bem similar, assim foi decidido que na _Sprint 03_ haverá uma _Technique Story_ somente para a refatoração de código, nesta _TS_ tentaremos reduzir essa duplicação ao máximo possível.
+* Nesta _Sprint_ obtivemos um valor alarmante, sendo que o gráfico referente a duplicação de código obteve um alto valor indo de 0.32 na _Sprint 01_ para 1.152 nesta Sprint, este valor foi alto principalmente por causa das _Views_ que possuem um _Layout_ bem parecido, no qual a lógica de renderização das páginas é bem similar, assim foi decidido que na _Sprint 03_ haverá uma _Technique Story_ somente para a refatoração de código, nesta _TS_ tentaremos reduzir essa duplicação ao máximo possível.
