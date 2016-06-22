@@ -80,7 +80,7 @@ Responsáveis: **Marco Antônio e Anderson Silva**
 
 ![CV/SV1](http://imgur.com/tvLTUgw.png)
 
-* Como os valores acumulados do custo agregado e real foram iguais nessa sprint e o CV é calculado pela subtração de ambos respectivamente, o mesmo teve valor igual a 0, significando que foi gasto no projeto até o momento exatamente o que foi agregado ao cliente.
+* Como os valores acumulados do custo agregado e real foram iguais nessa sprint e o CV é calculado pela subtração de ambos respectivamente, o mesmo teve valor igual a 0, significando que foi gasto no projeto até o momento, exatamente o que foi agregado ao cliente.
 
 * Como os valores acumulados do custo agregado e planejado foram iguais nessa sprint e o SV é calculado pela subtração de ambos respectivamente, o mesmo teve valor igual a 0, significando que o andamento do projeto está de acordo com o que foi planejado inicialmente.
 
@@ -137,7 +137,7 @@ Responsáveis: **Marco Antônio e Anderson Silva**
 ![Imgur](http://i.imgur.com/xnYnPXj.png)
 
 ### 4.3.1 Descrição dos resultados
-Como toda funcionalidade somente é considerada terminada quando todos os testes referentes as mesmas são realizados, a cobertura de código manteve-se em 100%.
+* Como toda funcionalidade somente é considerada terminada quando todos os testes referentes as mesmas são realizados, a cobertura de código manteve-se em 100%.
 
 ## 4.4 Stats
 ![Imgur](http://i.imgur.com/65GYTkp.png)
