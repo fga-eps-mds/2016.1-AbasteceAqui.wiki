@@ -1,6 +1,6 @@
 # 1. Planejamento da Sprint
 ## 1.1 Papéis
-![Imgur](http://i.imgur.com/GzLT9rG.png)
+![Imgur](http://i.imgur.com/8PeOdcA.png)
 
 ## 1.2 Backlog da Sprint
 ![Imgur](http://i.imgur.com/f8fxob7.png)
@@ -54,7 +54,7 @@ Responsáveis: **Marco Antônio e Anderson Silva**
 
 # 2. Resultados
 ## 2.1 EVM
-![Imgur](http://i.imgur.com/JSCFFrl.png)
+![Imgur](http://i.imgur.com/s2PK8eH.png)
 
 ### 2.1.1 Descrição Dos Resultados
 
