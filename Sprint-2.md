@@ -68,7 +68,7 @@
 
 ### 2.1.4 Gráfico de Variação CV/SV
 
-![CV/SV2](http://imgur.com/gMN3EVe.png)
+![CV/SV2](http://imgur.com/EVSU6zf.png)
 
 ### 2.1.4.1 Descrição dos resultados
 
