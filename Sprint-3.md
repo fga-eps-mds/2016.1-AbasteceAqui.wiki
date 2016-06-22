@@ -84,9 +84,27 @@ Responsáveis: **Todos**
 ![](http://i.imgur.com/qwXav79.png)
 ## 3.3 Freqüência
 ![](https://lh3.googleusercontent.com/-wZkKtOmSat8/V2iC2z2RBvI/AAAAAAAAAjM/xGORgLZr8l4jnrEYEzUQ6RB9O7P4myzGwCCo/s912/qFs3.png)
+
 # 4. Qualidade
 ## 4.1 Saikuro
+
 ## 4.2 Rails Best Practices
+![Imgur](http://i.imgur.com/hUoEUZY.png)
+
 ## 4.3 Cobertura (Rspec)
+Nesta métrica conseguirmos atingir o valor mínimo possível, zerando o indicador de qualidade desta métrica, sendo este um resultado bem eficiente o qual concertou varias violações na arquitetura e em práticas definidas pela comunidade Ruby, 
+
+## 4.3 Cobertura (Rspec)
+![Imgur](http://i.imgur.com/dn49wQY.png)
+
+### 4.3.1 Descrição dos resultados
+Como ao decorrer das Sprints anteriores, conseguimos manter a cobertura de código em 100% na Sprint 3 e ao longo de toda Release 2.
+
 ## 4.4 Stats
+Ao decorrer do projeto o grupo constatou a ineficiência desta métrica no contexto deste projeto, deste modo optou-se pela desconsideração desta métrica como estimativa de qualidade.
+
 ## 4.5 Flay
+![Imgur](http://i.imgur.com/pOIEhJ7.png)
+
+### 4.5.1 Descrição dos resultados
+Como evidenciado no gráfico acima, o grupo atingiu um valor extremamente eficiente conseguindo reduzir consideravelmente a duplicação no código, saindo de 2.272 para 426 um valor cinco vezes inferior ao obtido na Sprint 2.
