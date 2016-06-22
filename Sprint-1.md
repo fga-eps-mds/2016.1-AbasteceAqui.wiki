@@ -116,17 +116,16 @@ Responsáveis: **Marco Antônio e Anderson Silva**
 ## 4.1 Saikuro
 
 * Segue a ordem das classes que possuem maior complexidade e número de linhas: 
+![Classes](http://i.imgur.com/PMviFaK.png)
 
+* Seguem os métodos de maior complexidade e número de linhas: 
+![Methods](http://i.imgur.com/PxagyAi.png)
 
-### Descrição dos resultados sobre os métodos.
-Como o valor máximo alcançado foi de 5, e como pela definição no plano de qualidade os valores entre 3 e 5 são considerados como "Good", então não existe a necessidade de refatoração destas classes nesta _Sprint_.
-
-
-
+* Seguem os arquivos onde se situam maior complexidade e número de linhas:
 ![files](http://i.imgur.com/ZL38VqC.png)
-
-### Descrição dos resultados sobre os arquivos.
-Por enquanto não encontrou-se valores que indiquem que deva haver refatoração, sendo que não existem valores fora do intervalo considerado seguro pela equipe. 
+ 
+### 4.1.1 Descrição dos resultados
+* Como podemos observar o método de maior complexidade foi de 5 pontos, e como pela definição no plano de qualidade os valores entre 3 e 5 são considerados como "Good", então não existe a necessidade de refatoração nessa sprint no que se diz a complexidade ciclomática dos métodos.
 
 ## 4.2 Rails Best Practices
 ![Imgur](http://i.imgur.com/FLwGg2I.png)
