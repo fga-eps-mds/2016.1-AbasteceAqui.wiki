@@ -36,7 +36,9 @@ Data de Inicio|Data de Fim|
 [[Sprint 3]]|14/06/2016 - 23/06/2016| 
 
 * [[Postmortem - Release 2]]
+
 * [[Relatório de Fechamento do Projeto]]
+
 * [[Apresentação Release 2]]
 
 * [Aplicação AbasteceAqui](http://www.abasteceaqui.net.br/)
