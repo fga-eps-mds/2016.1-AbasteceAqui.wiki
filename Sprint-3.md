@@ -66,11 +66,11 @@ Responsáveis: **Todos**
 ### 2.2 Gráfico valor agregado
 ![](http://imgur.com/AHWGLZc.png)
 
-### 2.3 Gráfico de variação de custo e cronograma
-![](http://i.imgur.com/Jax3wI5.png)
-
-### 2.4 Gráfico de performance
+### 2.3 Gráfico de performance
 ![](http://i.imgur.com/towrmkM.png)
+
+### 2.4 Gráfico de variação de custo e cronograma
+![](http://imgur.com/kk5A0Ap.png)
 
 ## 2.2 Burndown
 
