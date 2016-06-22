@@ -67,7 +67,7 @@ Responsáveis: **Todos**
 ![](http://imgur.com/AHWGLZc.png)
 
 ### 2.3 Gráfico de performance
-![](http://i.imgur.com/towrmkM.png)
+![](http://imgur.com/OCtTtLr.png)
 
 ### 2.4 Gráfico de variação de custo e cronograma
 ![](http://imgur.com/kk5A0Ap.png)
