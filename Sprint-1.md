@@ -78,7 +78,7 @@ Responsáveis: **Marco Antônio e Anderson Silva**
 
 ## 2.1.3 Gráfico De Variação CV/SV
 
-![CV/SV1](http://i.imgur.com/apmGfsT.png)
+![CV/SV1](http://imgur.com/tvLTUgw.png)
 
 * Como os valores de custo agregado e real foram iguais nessa sprint e o CV é calculado pela subtração de ambos respectivamente, o mesmo teve valor igual a 0, significando que o custo do projeto está de acordo com o que foi planejado inicialmente.
 
