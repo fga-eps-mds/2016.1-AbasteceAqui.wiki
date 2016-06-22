@@ -72,17 +72,17 @@ Responsáveis: **Marco Antônio e Anderson Silva**
 ## 2.1.2 Gráficos de performance
 ![Imgur](http://imgur.com/TmyB19Y.png)
 
-* Como os valores de custo agregado e planejado foram iguais nessa sprint e o SPI é calculado pela divisão entre os dois respectivamente, o mesmo teve valor igual a 1, significando que o andamento do projeto está de acordo com o que foi planejado inicialmente.
+* Como os valores acumulados do custo agregado e planejado foram iguais nessa sprint e o SPI é calculado pela divisão entre os dois respectivamente, o mesmo teve valor igual a 1, significando que o andamento do projeto está de acordo com o que foi planejado inicialmente.
 
-* Como os valores de custo agregado e reais foram iguais nessa sprint e o CPI é calculado pela divisão entre os dois respectivamente, o mesmo teve valor igual a 1, significando que o custo do projeto está de acordo com o orçamento.
+* Como os valores acumulados do custo agregado e real foram iguais nessa sprint e o CPI é calculado pela divisão entre os dois respectivamente, o mesmo teve valor igual a 1, significando que o custo do projeto está de acordo com o orçamento.
 
 ## 2.1.3 Gráfico De Variação CV/SV
 
 ![CV/SV1](http://imgur.com/tvLTUgw.png)
 
-* Como os valores de custo agregado e real foram iguais nessa sprint e o CV é calculado pela subtração de ambos respectivamente, o mesmo teve valor igual a 0, significando que foi gasto no projeto até o momento exatamente o que foi agregado ao cliente.
+* Como os valores acumulados do custo agregado e real foram iguais nessa sprint e o CV é calculado pela subtração de ambos respectivamente, o mesmo teve valor igual a 0, significando que foi gasto no projeto até o momento exatamente o que foi agregado ao cliente.
 
-* Como os valores de custo agregado e planejado foram iguais nessa sprint e o SV é calculado pela subtração de ambos respectivamente, o mesmo teve valor igual a 0, significando que o andamento do projeto está de acordo com o que foi planejado inicialmente.
+* Como os valores acumulados do custo agregado e planejado foram iguais nessa sprint e o SV é calculado pela subtração de ambos respectivamente, o mesmo teve valor igual a 0, significando que o andamento do projeto está de acordo com o que foi planejado inicialmente.
 
 ## 2.2 Burndown
 ![Imgur](http://i.imgur.com/4TdrVje.png)
