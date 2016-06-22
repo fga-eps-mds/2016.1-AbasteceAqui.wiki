@@ -61,7 +61,7 @@ Responsáveis: **Todos**
 # 2. Resultados
 ## 2.1 EVM
 
-![](http://i.imgur.com/jF9qols.png)
+![](http://i.imgur.com/Wfk0V4q.png)
 
 ### 2.2 Gráfico valor agregado
 ![](http://imgur.com/AHWGLZc.png)
