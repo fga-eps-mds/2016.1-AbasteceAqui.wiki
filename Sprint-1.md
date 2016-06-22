@@ -112,27 +112,16 @@ Responsáveis: **Marco Antônio e Anderson Silva**
 ![Imgur](http://i.imgur.com/kEpmxc5.png)
 
 # 4. Qualidade
+
 ## 4.1 Saikuro
-Esta métrica refere-se a complexidade ciclomática, sendo dividas em Classes, Métodos e Arquivos, no qual nosso foco se concentrará na complexidade ciclomática nos métodos: 
 
-## 4.1.2 Saikuro _Methods_.
-* Complexidade referente aos métodos.
+* Segue a ordem das classes que possuem maior complexidade e número de linhas: 
 
-![Methods](http://i.imgur.com/PxagyAi.png)
 
 ### Descrição dos resultados sobre os métodos.
 Como o valor máximo alcançado foi de 5, e como pela definição no plano de qualidade os valores entre 3 e 5 são considerados como "Good", então não existe a necessidade de refatoração destas classes nesta _Sprint_.
 
-## 4.1.3 Saikuro _Classes_.
-Complexidade referente as classes.
 
-![Classes](http://i.imgur.com/PMviFaK.png)
-
-### Descrição dos resultados sobre as classes.
-* Uma classe obteve um alto valor em uma das classes, porém como os métodos por enquanto possuem um bom valor, optou-se pela não refatoração no momento.
-
-## 4.1.4 Saikuro _Files_.
-Complexidade referente aos arquivos, neste arquivo tem-se detalhadamente a complexidade por métodos dentro das classes.
 
 ![files](http://i.imgur.com/ZL38VqC.png)
 
