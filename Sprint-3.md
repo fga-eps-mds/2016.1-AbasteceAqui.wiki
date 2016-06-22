@@ -73,6 +73,7 @@ Responsáveis: **Todos**
 ![](http://imgur.com/kk5A0Ap.png)
 
 ## 2.2 Burndown
+![](http://imgur.com/LfSB7Ri.png)
 
 ## 2.3 Velocity
 ![](http://i.imgur.com/5Xfwfvv.png)
