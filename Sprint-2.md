@@ -1,6 +1,6 @@
 # 1. Planejamento da Sprint
 ## 1.1 Papéis
-![](https://lh3.googleusercontent.com/-od489UaZvV0/V1xzpyNnd6I/AAAAAAAAAeI/15r2jbrvZlISI_2GerX1eMur7hC61ltSQCCo/s876/papeis%2Bsprint%2B2.PNG)
+![](http://i.imgur.com/2GR4IXd.png)
 ## 1.2 Backlog da Sprint
 ![](https://lh3.googleusercontent.com/-mPABfBPbMlI/V1x0QNM_TcI/AAAAAAAAAeU/a0pofKXCkfwTC1JENTUl8xxt88pA4FiRwCCo/s289/planejamento%2Bsprint%2B1.PNG)
 ## 1.3 Histórias De Usuário (US) / Histórias Técnicas (TS)
@@ -41,8 +41,7 @@
 # 2. Resultados
 ## 2.1 EVM
 
-![EVM1](https://lh3.googleusercontent.com/-RXWfpwCCeJE/V2bSJkqt2OI/AAAAAAAAAh0/An3ZXDwQ6HU8r9v2ujkzV6rOHuIk3PxbgCCo/s912/sprint%2B2%2B-%2Bevm.PNG)
-![EVM2](https://lh3.googleusercontent.com/-PzNJriztsCQ/V2bSpJ73pWI/AAAAAAAAAiI/a2e24Q9m7yw83Odqw7obFesJqSPj5-7DwCCo/s912/sprint%2B2%2B-%2Bevm2.PNG)
+![EVM1](http://i.imgur.com/n1yJr6b.png)
 
 ### 2.1.1 Descrição Dos Resultados
 
