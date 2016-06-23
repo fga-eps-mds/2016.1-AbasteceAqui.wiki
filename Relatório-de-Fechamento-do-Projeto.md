@@ -28,8 +28,11 @@ O Custo real ao final da Release foi de R$ 13.029,30, um valor um pouco acima do
 Caso queira saber o motivo pela variação do custo ao decorrer das Sprints, cada Sprint contém uma secção detalhando os custos na Sprint.
 
 [Sprint 00](https://github.com/fga-gpp-mds/2016.1-AbasteceAqui/wiki/Sprint-0#2-resultados)
+
 [Sprint 01](https://github.com/fga-gpp-mds/2016.1-AbasteceAqui/wiki/Sprint-1#2-resultados)
+
 [Sprint 02](https://github.com/fga-gpp-mds/2016.1-AbasteceAqui/wiki/Sprint-2#2-resultados)
+
 [Sprint 03](https://github.com/fga-gpp-mds/2016.1-AbasteceAqui/wiki/Sprint-3#2-resultados)
 
 ## Conclusão
