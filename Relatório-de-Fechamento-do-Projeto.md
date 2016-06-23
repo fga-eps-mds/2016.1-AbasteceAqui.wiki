@@ -51,6 +51,9 @@ Caso queira saber o motivo pela variação do custo ao decorrer das Sprints, cad
 # Quadro
 
 ## Conhecimento
+### Conhecimento Inicial 
+![](http://i.imgur.com/R3PhEfC.png)
+### Conhecimento Fianl
 ![](https://lh3.googleusercontent.com/-Kw-DObcTcqE/V2iFMbH5M5I/AAAAAAAAAkA/AZK8b1XacyUAQM8KbV9KVqqShzMCzBgugCCo/s912/qdCs03.png)
 
 ## Pareamento
