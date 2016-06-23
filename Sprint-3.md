@@ -4,7 +4,7 @@
 
 ## 1.2 Backlog da Sprint
 
-**Observação**: Mudanças tiveram que ser feitas para a Sprint em questão, já que as entregas do projeto foram adiantadas em uma semana, o que ocasionaria uma Sprint 4 (sprint seguinte) de apenas 2 dias. Desta forma, o grupo decidiu que não haveria Sprint 4, exclui-se uma história e foram trazidas duas histórias previstas para a Sprint 4 para a Sprint 3. Os dois dias que sobrariam da Sprint 4, foram adicionados a Sprint 3. O Roadpmap abaixo evidência as mudanças:
+**Observação**: Mudanças tiveram que ser feitas para a Sprint em questão, já que as entregas do projeto foram adiantadas em uma semana, o que ocasionaria uma Sprint 4 (sprint seguinte) de apenas 2 dias. Desta forma, o grupo decidiu que não haveria Sprint 4, exclui-se uma história e foram trazidas duas histórias previstas para a Sprint 4 para a Sprint 3. Os dois dias que sobrariam da Sprint 4, foram adicionados a Sprint 3. O Roadmap abaixo evidência as mudanças:
  
 ![](https://lh3.googleusercontent.com/-MqHDmJ8T7-A/V2ssrvc9mMI/AAAAAAAAAoE/NpB0xoMpk3oN_szV_TlDWwFrwJxfCtongCCo/s345/road3.PNG)
 
@@ -82,7 +82,7 @@ Responsáveis: **Todos**
 ## 2.3 Velocity
 ![](http://i.imgur.com/5Xfwfvv.png)
 
-### 2.3.1 Descrição dos resultados: Inicialmente para esta Sprint foram planejados 28 pontos, mas por conta da redução do tempo da Sprint 4 e a necessidade da criação de uma TS para refatoração e otimização do código a partir das métricas que vinham sendo coletadas ao longos das Sprints, o grupo decidiu que seria necessária a remoção de uma US no projeto, para o que mesmo fosse entregue em tempo hábil. A história a ser removida foi a US07 (Visualizar gráfico de comparação entre preços dos combustíveis entre dois municípios escolhidos) que agregaria 8 pontos para a Sprint. A história a ser criada foi a TS09(Refatorar e otimizar código) agregou 13 pontos a Sprint, sem contar os pontos trazidos da Sprint 4 que foram adicionados a Sprint 3. Outro ponto importante, foi que os pontos das TS's de atuar como Scrum Master, P.O e Tracker subiram alguns ponto nesta Sprint, pois a mesma durou mais tempo. Tudo isto, totalizou os 47 pontos que foram agregados nela.
+2.3.1 Descrição dos resultados: Inicialmente para esta Sprint foram planejados 28 pontos, mas por conta da redução do tempo da Sprint 4 e a necessidade da criação de uma TS para refatoração e otimização do código a partir das métricas que vinham sendo coletadas ao longos das Sprints, o grupo decidiu que seria necessária a remoção de uma US no projeto, para o que mesmo fosse entregue em tempo hábil. A história a ser removida foi a US07 (Visualizar gráfico de comparação entre preços dos combustíveis entre dois municípios escolhidos) que agregaria 8 pontos para a Sprint. A história a ser criada foi a TS09(Refatorar e otimizar código) agregou 13 pontos a Sprint, sem contar os pontos trazidos da Sprint 4 que foram adicionados a Sprint 3. Outro ponto importante, foi que os pontos das TS's de atuar como Scrum Master, P.O e Tracker subiram alguns ponto nesta Sprint, pois a mesma durou mais tempo. Tudo isto, totalizou os 47 pontos que foram agregados nela.
   
 # 3. Quadros 
 ## 3.1 Conhecimento
