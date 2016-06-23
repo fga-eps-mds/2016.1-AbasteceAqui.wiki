@@ -97,15 +97,13 @@ Responsáveis: **Todos**
 
 ## 4.2 Rails Best Practices
 ![Imgur](http://i.imgur.com/hUoEUZY.png)
-
-## 4.3 Cobertura (Rspec)
-Nesta métrica conseguirmos atingir o valor mínimo possível, zerando o indicador de qualidade desta métrica, sendo este um resultado bem eficiente o qual concertou varias violações na arquitetura e em práticas definidas pela comunidade Ruby, 
+**Descrição dos resultados:** Como é perceptível, quando as métricas foram retiradas ao final da Sprint 2 (sprint anterior), esta métrica se encontrava com números elevados (56). Com a criação da história técnica de refatoração e otimização do código nesta Sprint (03), a equipe conseguiu fazer com que essa métrica atingisse o nível 0. Respeitando todos os conceitos que a comunidade Rails recomenda para uma aplicação, algo que a princípio não achou-se que seria possível. 
 
 ## 4.3 Cobertura (Rspec)
 ![Imgur](http://i.imgur.com/dn49wQY.png)
 
 ### 4.3.1 Descrição dos resultados
-Como ao decorrer das Sprints anteriores, conseguimos manter a cobertura de código em 100% na Sprint 3 e ao longo de toda Release 2.
+Com o decorrer das Sprints anteriores, conseguiu-se manter a cobertura de código em 100% na Sprint 3 e ao longo de toda Release 2.
 
 ## 4.4 Stats
 Ao decorrer do projeto o grupo constatou a ineficiência desta métrica no contexto deste projeto, deste modo optou-se pela desconsideração desta métrica como estimativa de qualidade.
@@ -114,4 +112,4 @@ Ao decorrer do projeto o grupo constatou a ineficiência desta métrica no conte
 ![Imgur](http://i.imgur.com/pOIEhJ7.png)
 
 ### 4.5.1 Descrição dos resultados
-Como evidenciado no gráfico acima, o grupo atingiu um valor extremamente eficiente conseguindo reduzir consideravelmente a duplicação no código, saindo de 2.272 para 426 um valor cinco vezes inferior ao obtido na Sprint 2.
+Como evidenciado no gráfico acima, o grupo atingiu um valor extremamente significativo e positivo conseguindo reduzir consideravelmente a duplicação no código, saindo de um score de 2.272 (ao final da Sprint 02) para um de 426 um valor cinco vezes inferior na Sprint 03. Algo que também refletiu a importância e a utilidade da história técnica de refatoração e otimização do código.
