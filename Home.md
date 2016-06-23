@@ -22,7 +22,8 @@ Ygor Galeno|[@jokman](https://github.com/jokman)
 Thiago Lima|[@ThiagosLima](https://github.com/ThiagosLima)
 
 ![R1](https://lh3.googleusercontent.com/-6suN0KGhXOA/V2wpdsiKmsI/AAAAAAAAAqg/zlkDX47K12MeRgGEq8kyAraRj0cwuMsTQCCo/s195/release1.jpg) 
-[R1](http://lappis.unb.br/redmine/projects/grupo-7-gasolina/wiki)
+
+[Link Aqui](http://lappis.unb.br/redmine/projects/grupo-7-gasolina/wiki)
 
 ![R2](https://lh3.googleusercontent.com/-MV8yULHd8Ys/V2wpYpgHReI/AAAAAAAAAqs/9gpFvJKS4bUg432xMm-unYguWwiYdTtqACCo/s195/r2.jpg)
  * [Planejamento da Release](Planejamento-Da-Release)
