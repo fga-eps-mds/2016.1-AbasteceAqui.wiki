@@ -127,4 +127,4 @@ Ao decorrer do projeto o grupo constatou a ineficiência desta métrica no conte
 ![Imgur](http://i.imgur.com/3gtu8eN.png)
 
 ### 4.5.1 Descrição dos resultados
-Como evidenciado no gráfico acima, o grupo atingiu um valor extremamente significativo e positivo conseguindo reduzir consideravelmente a duplicação no código, saindo de um score de 2.272 (ao final da Sprint 02) para um de 426, um valor cinco vezes inferior na Sprint 03. Algo que também refletiu a importância e a utilidade da história técnica de refatoração e otimização do código.
+Como evidenciado no gráfico acima, o grupo atingiu um valor extremamente significativo e positivo conseguindo reduzir consideravelmente a duplicação no código, saindo de um score de 2.272 (ao final da Sprint 02) para um de 386, um valor cinco vezes inferior na Sprint 03. Algo que também refletiu a importância e a utilidade da história técnica de refatoração e otimização do código.
