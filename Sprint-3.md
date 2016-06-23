@@ -70,10 +70,13 @@ Responsáveis: **Todos**
 ![](http://imgur.com/AHWGLZc.png)
 
 #### 2.2.1 Descrição dos resultados:
-Como pode-se notar, o gráfico acima mostra como o projeto se desenvolveu com relação aos custos (planejado, real e agregado). Ao final da Sprint 0, o valor agregado se encontrava abaixo do planejado e do real, pois uma das histórias planejadas não foi entregue, apesar de ter havido esforço na mesma. Entretanto, ao final da Sprint 1, todos os pontos previstos mais os pontos da história não entregue na Sprint anterior foram agregados, fazendo com que a reta dos três gráficos se encontra-se. Ao final da Sprint 02, como todos os pontos previstos foram entregues, a reta se manteve constante e a mesma com relação aos três custos. Já ao final de Sprint 03, como a mesma foi adaptada a receber mais histórias referente a Sprint 04, os custos real e agregado ficaram acima do planejado, algo que é possível perceber pois está ilustrado no gráfico.
+Como pode-se notar, o gráfico acima mostra como o projeto se desenvolveu com relação aos custos (planejado, real e agregado). Ao final da Sprint 0, o valor agregado se encontrava abaixo do planejado e do real, pois uma das histórias planejadas não foi entregue, apesar de ter havido esforço na mesma. Entretanto, ao final da Sprint 1, todos os pontos previstos, juntamente com os os pontos da história não entregue na Sprint anterior foram agregados, fazendo com que as retas dos três gráficos se encontrassem. Ao final da Sprint 02, como todos os pontos previstos para a mesma foram entregues, as retas se mantiveram constantes e as mesmas com relação aos três custos. Já ao final de Sprint 03, como a mesma foi adaptada a receber mais histórias referente a Sprint 04, as retas dos custos real e agregado ficaram acima da reta do planejado, algo que é possível perceber pois está ilustrado no gráfico.
 
 ### 2.3 Gráfico de performance
 ![](http://imgur.com/OCtTtLr.png)
+
+#### 2.3.1 Descrição dos resultados:
+Este gráfico mostra que até o final da Sprint 01, o projeto estava custando mais do que deveria. Mas é notório também que a partir do final desta mesma Sprint, como o custo real e o agregado caminhavam juntos, o CPI ao final do projeto se encontrou exatamente em 1, indicando que o custo do projeto com relação ao que foi entregue se encontrava compatível. É possível identificar também que ao final do projeto, como foi entregue mais do que planejado anteriormente para a Sprint 03, o SPI do projeto ficou maior que 1.
 
 ### 2.4 Gráfico de variação de custo e cronograma
 ![](http://imgur.com/kk5A0Ap.png)
