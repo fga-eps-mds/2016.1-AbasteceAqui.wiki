@@ -24,3 +24,5 @@
 
 - [Aplicação AbasteceAqui](http://www.abasteceaqui.net.br/)
 
+- [Notas da Release](https://github.com/fga-gpp-mds/2016.1-AbasteceAqui/wiki/Notas-da-Release)
+
