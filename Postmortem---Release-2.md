@@ -25,7 +25,7 @@ Este documentos busca mostrar os pontos positivos e negativos da release, també
 
 **Gráfico de commits discrepante:** Alguns membros trabalharam mais que os outros, apesar dos mesmos terem mais conhecimento sobre as linguagens, isto não deveria ocorrer.
 
-4. Melhorias
+### 4. Melhorias
 
 **Maior foco nas reuniões:** Evitar brincadeiras ou utilização de ferramentas que não auxiliam na execução do projeto, tais como celular.
 
