@@ -42,40 +42,40 @@ Caso queira saber o motivo pela variação do custo ao decorrer das Sprints, cad
 
 [Sprint 03](https://github.com/fga-gpp-mds/2016.1-AbasteceAqui/wiki/Sprint-3#2-resultados)
 
-## Burndown
+## 2.4 Burndown
 
-## Velocity
+## 2.5 Velocity
 ![](http://i.imgur.com/5Xfwfvv.png)
 
-# Quadro
+## 2.6 Quadro
 
 ## Conhecimento
 ![](https://lh3.googleusercontent.com/-Kw-DObcTcqE/V2iFMbH5M5I/AAAAAAAAAkA/AZK8b1XacyUAQM8KbV9KVqqShzMCzBgugCCo/s912/qdCs03.png)
 
-## Pareamento
+## 2.7 Pareamento
 ![](http://i.imgur.com/qwXav79.png)
 
-## Freqüência
+## 2.8 Freqüência
 ![](https://lh3.googleusercontent.com/-wZkKtOmSat8/V2iC2z2RBvI/AAAAAAAAAjM/xGORgLZr8l4jnrEYEzUQ6RB9O7P4myzGwCCo/s912/qFs3.png)
 
-# 4. Qualidade
+## 2.9 Qualidade
 Para mais detalhes sobre a qualidade por Sprints, consute a secção "Qualidade" em cada Sprint estas contém a descrição sobre estas métricas, bem como a evolução das mesmas. Abaixo segue o resultado obtido ao final da Release.
 
-## Cobertura (Rspec)
+## 2.10 Cobertura (Rspec)
 ![Imgur](http://i.imgur.com/dn49wQY.png)
  
-## Saikuro
+## 2.11 Saikuro
 ![Imgur](http://i.imgur.com/0YhW03s.png)
 
-## Rails Best Practices
+## 2.12 Rails Best Practices
 ![Imgur](http://i.imgur.com/hUoEUZY.png)
 
-## Stats
+## 2.13 Stats
 Foi desconsiderada por se mostrar ineficiente neste projeto.
 
-## Flay
+## 2.14 Flay
 ![Imgur](http://i.imgur.com/3gtu8eN.png)
 
-# Conclusão
+# 3. Conclusão
 
 Com o resultado final do projeto, entende-se que o mesmo foi bem executado. Apesar das dificuldades encontradas, tanto nas tecnologias quanto nas metodologias, houve um grande crescimento de toda equipe, no âmbito técnico e pessoal. O grau de interesse dos membros do projeto, somado a dedicação, permitiu que a equipe superasse todos os problemas e chegasse a um produto final que trouxesse satisfação a todos envolvidos, chamado AbasteceAqui.
