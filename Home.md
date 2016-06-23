@@ -2,7 +2,7 @@
 
  **O AbasteceAqui é um software que tem como intuito elucidar dados relativos a preços de combustíveis no Brasil. Esta solução esta sendo desenvolvida em plataforma Ruby on Rails.**
 
-![Equipe](https://lh3.googleusercontent.com/-uyYl4RXuGKI/V2wkxDrMwMI/AAAAAAAAAps/nAb4MjAONHkLzAtYyP_E719MQLJ7sGKXQCCo/s255/equipe.png)
+![Equipe](https://lh3.googleusercontent.com/-LUp1p8O1JKE/V2wrRkY4sgI/AAAAAAAAArI/PbFSmvyk9mUxJUCdEdjMHKyhuj7vNPZigCCo/s195/equipe.png)
 
 #### GPP                                              
 Membro|Usuário git                                          
@@ -23,7 +23,7 @@ Thiago Lima|[@ThiagosLima](https://github.com/ThiagosLima)
 
 ![R1](https://lh3.googleusercontent.com/-6suN0KGhXOA/V2wpdsiKmsI/AAAAAAAAAqg/zlkDX47K12MeRgGEq8kyAraRj0cwuMsTQCCo/s195/release1.jpg) 
 
-[Link Aqui](http://lappis.unb.br/redmine/projects/grupo-7-gasolina/wiki)
+[Redmine - R1](http://lappis.unb.br/redmine/projects/grupo-7-gasolina/wiki)
 
 ![R2](https://lh3.googleusercontent.com/-MV8yULHd8Ys/V2wpYpgHReI/AAAAAAAAAqs/9gpFvJKS4bUg432xMm-unYguWwiYdTtqACCo/s195/r2.jpg)
  * [Planejamento da Release](Planejamento-Da-Release)
