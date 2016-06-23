@@ -64,19 +64,19 @@ Responsáveis: **Marco Antônio e Anderson Silva**
 
  * Os pontos completos diferem dos pontos completos reais, pois o grupo escolheu por considerar que mesmo que a história não seja agregada ao "cliente", existiu esforço relacionado a mesma, ou seja os pontos completos consideram a história somente quando ela é totalmente entregue (13 pontos), já os pontos completos reais, consideram o esforço relacionado a mesma (somente 8 pontos faltavam nesta Sprint).
 
-## 2.1.1 Gráfico de valor agregado
+## 2.1.2 Gráfico de valor agregado
 ![Imgur](http://i.imgur.com/NHnmkJM.png)
 
 * Como podemos observar, ao fim dessa sprint, todas as retas se encontram, isso se dá ao fato de que todos os pontos planejados inicialmente foram concluídos, assim como o débito de 8 pontos da sprint 0. 
 
-## 2.1.2 Gráficos de performance
+## 2.1.3 Gráficos de performance
 ![Imgur](http://imgur.com/TmyB19Y.png)
 
 * Como os valores acumulados do custo agregado e planejado foram iguais nessa sprint e o SPI é calculado pela divisão entre os dois respectivamente, o mesmo teve valor igual a 1, significando que o andamento do projeto está de acordo com o que foi planejado inicialmente.
 
 * Como os valores acumulados do custo agregado e real foram iguais nessa sprint e o CPI é calculado pela divisão entre os dois respectivamente, o mesmo teve valor igual a 1, significando que o custo do projeto está de acordo com o orçamento.
 
-## 2.1.3 Gráfico De Variação CV/SV
+## 2.1.4 Gráfico De Variação CV/SV
 
 ![CV/SV1](http://imgur.com/tvLTUgw.png)
 
