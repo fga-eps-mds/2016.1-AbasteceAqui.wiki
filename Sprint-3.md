@@ -4,14 +4,14 @@
 
 ## 1.2 Backlog da Sprint
 
-**Observação**: Mudanças tiveram que ser feitas para a Sprint em questão, já que as entregas do projeto foram adiantadas em uma semana, o que ocasionaria uma Sprint 4 (sprint seguinte) de apenas 2 dias. Desta forma, o grupo decidiu que não haveria Sprint 4, exclui-se uma história e foram trazidas duas histórias previstas para a Sprint 4 para a Sprint 3. Os dois dias que sobrariam da Sprint 4, foram adicionados a Sprint 3. O Roadmap abaixo evidência as mudanças:
+**Observação**: Mudanças tiveram que ser feitas para a Sprint em questão, já que a entrega do projeto foi adiantada, o que ocasionaria uma Sprint 4 (sprint seguinte) de apenas 2 dias. Desta forma, o grupo decidiu que não haveria Sprint 4, exclui-se uma história e foram trazidas duas histórias previstas para a Sprint 4 para a Sprint 3. Os dois dias que sobrariam da Sprint 4, foram adicionados a Sprint 3. O Roadmap abaixo evidência as mudanças:
  
 ![](https://lh3.googleusercontent.com/-MqHDmJ8T7-A/V2ssrvc9mMI/AAAAAAAAAoE/NpB0xoMpk3oN_szV_TlDWwFrwJxfCtongCCo/s345/road3.PNG)
 
-* **Azul** : História planejadas no Roadmap do projeto
-* **Amarelo**: Histórias puxadas da Sprint 4
-* **Verde** : História criada nessa sprint por necessidade
-* **Vermelho** : História retirada do projeto
+* **Azul**: História planejadas no Roadmap inicial do projeto.
+* **Amarelo**: Histórias provenientes da Sprint 4.
+* **Verde** : História criada na Sprint 3.
+* **Vermelho** : História retirada do projeto.
 
 ## 1.3 Histórias de Usuário (US) / Histórias Técnicas (TS)
 
@@ -27,7 +27,7 @@
 ### TS09: Otimizar e refatorar código - 13 pontos
 ![](https://lh3.googleusercontent.com/-v77T4Oou7Jo/V2iO8KGMWgI/AAAAAAAAAlk/hb-xpJpKF-A07pZxm9c_eXl2E5-oNOpgACCo/s691/ts09.png)
 
-### TS05: Refatorar o Layout - 5 pontos
+### TS02: Refatorar o Layout - 5 pontos
 
 **Eu Como** Desenvolvedor
 
@@ -66,6 +66,9 @@ Responsáveis: **Todos**
 ## 2.1 EVM
 
 ![](http://i.imgur.com/Wfk0V4q.png)
+
+#### 2.1.1 Descrição dos resultados:
+
 
 ### 2.2 Gráfico valor agregado
 ![](http://imgur.com/AHWGLZc.png)
