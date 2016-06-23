@@ -30,6 +30,8 @@ Este documento busca mostrar os pontos positivos e negativos da release, também
 
 ### 4. Melhorias
 
+**Maior paciência e vontade de ensinar:** Auxiliar e ser paciente com a dupla do pareamento de forma a alinhar o conhecimento, algo que posteriormente só facilita e agrega ao projeto.
+
 **Maior foco nas reuniões:** Evitar brincadeiras ou utilização de ferramentas que não auxiliam na execução do projeto, tais como celular.
 
 **Gráfico de commits melhor distruído:** Mesmo erro cometido na Release 1. Que não foi solucionado.
