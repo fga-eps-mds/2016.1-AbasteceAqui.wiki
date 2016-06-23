@@ -1,0 +1,36 @@
+# 1.Resumo da Segunda Release
+
+# 2.Resultado da Segunda Release
+A segunda Release foi executado com base nas práticas ágeis do Scrum e do XP, no intervalo de 24/05/2016 a 23/06/2016.
+
+## 2.1 Escopo
+O projeto sofreu pouca alteração em relação ao escopo inicialmente planejado, com somente uma historia removida e outra adicionada. Porém além das funcionalidades desenvolvidas o grupo manteve grande esforço na melhoria da qualidade do código, reduzindo consideravelmente os valores sobre as métricas aplicadas no projeto.
+Focou-se também na entrega de uma interface agradável, colocando grande empenho na melhoria da mesma.
+Para visualizar a funcionalidades desenvolvidas, acesse as notas da Release, que contém todas as funcionalidades desenvolvidas durante a release 2.
+
+## 2.2 Tempo
+Foram realizadas 4 Sprints, começando na Sprint 0 até a Sprint 3, as quais começavam as terça-feiras tendo sete dias cada. porém a Sprint 03, no caso a quarta e ultima Sprint teve o tempo de execução estendido em dois dias, devido ao fato que o grupo entendeu que não fazia sentido uma Sprint de somente dois dias, prazo para o final da Release 2. 
+
+Totalizando assim 30 dias de projeto na Release 2, abaixo segue a data de execução por Sprint:
+
+Data de Inicio|Data de Fim| 
+------------ | -------------
+[[Sprint 0]]|24/05/2016 - 30/05/2016| 
+[[Sprint 1]]|31/05/2016 - 06/06/2016| 
+[[Sprint 2]]|07/06/2016 - 13/06/2016| 
+[[Sprint 3]]|14/06/2016 - 23/06/2016| 
+ 
+
+## 2.3 Custo
+
+O Custo real ao final da Release foi de R$ 13.029,30, um valor um pouco acima do planejado no caso R$ 11.168,05, para mais informações decorrentes do custo no projeto, acesse a Planilha de Custo - EVM, que detalha a evolução do custo do projeto ao decorrer da Release 02. 
+
+Caso queira saber o motivo pela variação do custo ao decorrer das Sprints, cada Sprint contém uma secção detalhando os custos na Sprint.
+
+[Sprint 00](https://github.com/fga-gpp-mds/2016.1-AbasteceAqui/wiki/Sprint-0#2-resultados)
+[Sprint 01](https://github.com/fga-gpp-mds/2016.1-AbasteceAqui/wiki/Sprint-1#2-resultados)
+[Sprint 02](https://github.com/fga-gpp-mds/2016.1-AbasteceAqui/wiki/Sprint-2#2-resultados)
+[Sprint 03](https://github.com/fga-gpp-mds/2016.1-AbasteceAqui/wiki/Sprint-3#2-resultados)
+
+## Conclusão
+
