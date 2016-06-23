@@ -9,7 +9,7 @@
  
 
 * **Amarelo**: Histórias puxadas da Sprint 4
-* **Verde** : História criada nessa sprint
+* **Verde** : História criada nessa sprint por necessidade
 * **Vermelho** : História retirada do projeto
 
 ## 1.3 Histórias de Usuário (US) / Histórias Técnicas (TS)
