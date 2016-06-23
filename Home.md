@@ -2,7 +2,7 @@
 
  **O AbasteceAqui é um software que tem como intuito elucidar dados relativos a preços de combustíveis no Brasil. Esta solução esta sendo desenvolvida em plataforma Ruby on Rails.**
 
-![Equipe](http://i.imgur.com/DR8RnBT.png)
+![Equipe](https://lh3.googleusercontent.com/-FS0xjNftNtY/V2wkNNMdvxI/AAAAAAAAApg/NUHxetCS5xgA14TNgL0VCjG1fBYzGnlUwCCo/s364/equipe.png)
 
 #### GPP                                              
 Membro|Usuário git                                          
