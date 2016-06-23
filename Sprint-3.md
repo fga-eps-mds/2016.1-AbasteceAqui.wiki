@@ -86,6 +86,9 @@ Este gráfico tem completa relação com o gráfico acima (perfomance), entretan
 ## 2.2 Burndown
 ![](http://imgur.com/LfSB7Ri.png)
 
+##2.2.1 Descrição dos resultados:
+Observando o gráfico acima referente a essa Sprint, podemos observar que apesar dos pontos planejados serem bem menores que os pontos a serem concluídos, ao final da Sprint as duas retas terminaram praticamente alinhadas, o que significa que a equipe distribuiu os pontos das histórias a serem completas de maneira uniforme durante os dias da sprint. Também podemos observar que todos os pontos planejados nessa Sprint foram entregues, como também os pontos da Sprint 04 que foram adicionados a esta.
+
 ## 2.3 Velocity
 ![](http://i.imgur.com/5Xfwfvv.png)
 
