@@ -20,7 +20,7 @@ Detalhes e histórias completas podem ser encontrados em Backlog Do Produto.
 ### 3.2 Final
 ![](https://lh3.googleusercontent.com/-1XDvk-YEwNM/V2snxMkn9aI/AAAAAAAAAnQ/JQJL_tXR0X07lw42oCZwqM4xQtjIySFGQCCo/s912/roadpmapF.PNG)
 
-**Observação**: Mudanças tiveram que ser feitas para a Sprint em questão, já que as entregas do projeto foram adiantadas em uma semana, o que ocasionaria uma Sprint 4 (sprint seguinte) de apenas 2 dias. Desta forma, o grupo decidiu que não haveria Sprint 4, exclui-se uma história e foram trazidas duas histórias previstas para a Sprint 4 para a Sprint 3. Os dois dias que sobrariam da Sprint 4, foram adicionados a Sprint 3. Por este motivo existem dois Roadmaps, um do planejamento inicial e um do planejamento final.
+**Observação**: Mudanças tiveram que ser feitas, já que as entregas do projeto foram adiantadas em uma semana, o que ocasionaria uma Sprint 4 (sprint seguinte) de apenas 2 dias. Desta forma, o grupo decidiu que não haveria Sprint 4, exclui-se uma história e foram trazidas duas histórias previstas para a Sprint 4 para a Sprint 3. Os dois dias que sobrariam da Sprint 4, foram adicionados a Sprint 3. Por este motivo existem dois Roadmaps, um do planejamento inicial e um do planejamento final.
 
 
 # 4. Papéis
