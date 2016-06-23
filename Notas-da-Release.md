@@ -1,6 +1,6 @@
-# Funcionalidades desenvolvidas
+# Funcionalidades desenvolvidas/Entregues
 
-**1.* O usuário pode determinar uma rota entre dois municípios, e visualizar os melhores municípios para abastecer durante a viagem.
+**1.** O usuário pode determinar uma rota entre dois municípios, e visualizar os melhores municípios para abastecer durante a viagem.
 
 **2.** O usuário visualizar gráficos anual dos preços dos combustíveis por município.
 
