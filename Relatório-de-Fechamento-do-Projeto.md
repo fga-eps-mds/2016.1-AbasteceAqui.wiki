@@ -5,8 +5,11 @@ A segunda Release foi executado com base nas práticas ágeis do Scrum e do XP, 
 
 ## 2.1 Escopo
 O projeto sofreu pouca alteração em relação ao escopo inicialmente planejado, com somente uma historia removida e outra adicionada. Porém além das funcionalidades desenvolvidas o grupo manteve grande esforço na melhoria da qualidade do código, reduzindo consideravelmente os valores sobre as métricas aplicadas no projeto.
+
 Focou-se também na entrega de uma interface agradável, colocando grande empenho na melhoria da mesma.
 Para visualizar a funcionalidades desenvolvidas, acesse as [notas da Release](https://github.com/fga-gpp-mds/2016.1-AbasteceAqui/wiki/Notas-da-Release), que contém todas as funcionalidades desenvolvidas durante a release 2.
+
+Com relação aos pontos no projeto, forma planejados 134 pontos no início da Release, e entregues 133 pontos, uma vez que uma historia foi retirada devido ao prazo para o encerramento do ter sido reduzido em uma semana, e para contornar uma historia foi retirada, porém uma outra historia técnica foi adicionada, mantendo assim o projeto dentro do previsto.
 
 ## 2.2 Tempo
 Foram realizadas 4 Sprints, começando na Sprint 0 até a Sprint 3, as quais começavam as terça-feiras tendo sete dias cada. porém a Sprint 03, no caso a quarta e ultima Sprint teve o tempo de execução estendido em dois dias, devido ao fato que o grupo entendeu que não fazia sentido uma Sprint de somente dois dias, prazo para o final da Release 2. 
