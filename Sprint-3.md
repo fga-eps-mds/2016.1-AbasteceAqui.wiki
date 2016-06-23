@@ -80,6 +80,8 @@ Este gráfico mostra que até o final da Sprint 01, o projeto estava custando ma
 
 ### 2.4 Gráfico de variação de custo e cronograma
 ![](http://imgur.com/kk5A0Ap.png)
+#### 2.4.1 Descrição dos resultados:
+Este gráfico tem completa relação com o gráfico acima (perfomance), entretanto trata a variação de custo do projeto com relação ao cronograma. No ínicio do projeto, o custo estaria abaixo do previsto (negativo) já que houve atraso na entrega de uma história. Entretanto ao final do projeto, como foi já foi relatado anteriormente, como houve a inclusão e a entrega de novas histórias para a Sprint 03, a custo variou acima do planejado. 
 
 ## 2.2 Burndown
 ![](http://imgur.com/LfSB7Ri.png)
@@ -88,7 +90,6 @@ Este gráfico mostra que até o final da Sprint 01, o projeto estava custando ma
 ![](http://i.imgur.com/5Xfwfvv.png)
 
 ### 2.3.1 Descrição dos resultados:
-
 Inicialmente para esta Sprint foram planejados 28 pontos, mas por conta da redução do tempo da Sprint 4 e a necessidade da criação de uma TS para refatoração e otimização do código a partir das métricas que vinham sendo coletadas ao longos das Sprints, o grupo decidiu que seria necessária a remoção de uma US no projeto, para o que mesmo fosse entregue em tempo hábil. A história a ser removida foi a US07 (Visualizar gráfico de comparação entre preços dos combustíveis entre dois municípios escolhidos) que agregaria 8 pontos para a Sprint. A história a ser criada foi a TS09(Refatorar e otimizar código) agregou 13 pontos a Sprint, sem contar os pontos trazidos da Sprint 4 que foram adicionados a Sprint 3. Outro ponto importante, foi que os pontos das TS's de atuar como Scrum Master, P.O e Tracker subiram alguns ponto nesta Sprint, pois a mesma durou mais tempo. Tudo isto, totalizou os 47 pontos que foram agregados nela e um valor de velocity de 44,3 pontos por Sprint.
   
 # 3. Quadros 
