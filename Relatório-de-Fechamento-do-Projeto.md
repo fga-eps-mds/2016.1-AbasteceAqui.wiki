@@ -78,3 +78,4 @@ Foi desconsiderada por se mostrar ineficiente neste projeto.
 
 # Conclusão
 
+Com o resultado final do projeto, entende-se que o mesmo foi bem executado. Apesar das dificuldades encontradas, tanto nas tecnologias quanto nas metodologias, houve um grande crescimento de toda equipe, no âmbito técnico e pessoal. O grau de interesse dos membros do projeto, somado a dedicação, permitiu que a equipe superasse todos os problemas e chegasse a um produto final que trouxesse satisfação a todos envolvidos, chamado AbasteceAqui.
