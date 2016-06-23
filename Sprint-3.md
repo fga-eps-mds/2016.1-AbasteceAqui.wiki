@@ -70,40 +70,54 @@ Responsáveis: **Todos**
 ![](http://imgur.com/AHWGLZc.png)
 
 #### 2.2.1 Descrição dos resultados:
-Como pode-se notar, o gráfico acima mostra como o projeto se desenvolveu com relação aos custos (planejado, real e agregado). Ao final da Sprint 0, o valor agregado se encontrava abaixo do planejado e do real, pois uma das histórias planejadas não foi entregue, apesar de ter havido esforço na mesma. Entretanto, ao final da Sprint 1, todos os pontos previstos, juntamente com os os pontos da história não entregue na Sprint anterior foram agregados, fazendo com que as retas dos três gráficos se encontrassem. Ao final da Sprint 02, como todos os pontos previstos para a mesma foram entregues, as retas se mantiveram constantes e as mesmas com relação aos três custos. Já ao final de Sprint 03, como a mesma foi adaptada a receber mais histórias referente a Sprint 04, as retas dos custos real e agregado ficaram acima da reta do planejado.
+Como pode-se notar, o gráfico acima mostra como o projeto se desenvolveu com relação aos custos (planejado, real e agregado). Ao final da Sprint 0, o valor agregado se encontrava abaixo do planejado e do real, pois uma das histórias planejadas não foi entregue, apesar de ter havido esforço na mesma. Entretanto, ao final da Sprint 1, todos os pontos previstos, juntamente com os os pontos da história não entregue na Sprint anterior foram agregados, fazendo com que as retas dos três gráficos se encontrassem. 
+
+Ao final da Sprint 02, como todos os pontos previstos para a mesma foram entregues, as retas se mantiveram constantes e as mesmas com relação aos três custos. Já ao final de Sprint 03, como a mesma foi adaptada a receber mais histórias referente a Sprint 04, as retas dos custos real e agregado ficaram acima da reta do planejado.
 
 ### 2.3 Gráfico de performance
 ![](http://imgur.com/OCtTtLr.png)
 
 #### 2.3.1 Descrição dos resultados:
-Este gráfico mostra que até o final da Sprint 01, o projeto estava custando mais do que deveria. Mas é notório também que a partir do final desta mesma Sprint, como o custo real e o agregado caminhavam juntos, o CPI ao final do projeto se encontrou exatamente em 1, indicando que o custo do projeto com relação ao que foi entregue se encontrava compatível. É possível identificar também que ao final do projeto, como foi entregue mais do que planejado anteriormente para a Sprint 03, o SPI do projeto ficou maior que 1.
+Este gráfico mostra que até o final da Sprint 01, o projeto estava custando mais do que deveria. Mas é notório também que a partir do final desta mesma Sprint, como o custo real e o agregado caminhavam juntos, o CPI ao final do projeto se encontrou exatamente em 1, indicando que o custo do projeto com relação ao que foi entregue se encontrava compatível. 
+
+É possível identificar também que ao final do projeto, como foi entregue mais do que planejado anteriormente para a Sprint 03, o SPI do projeto ficou maior que 1.
 
 ### 2.4 Gráfico de variação de custo e cronograma
 ![](http://imgur.com/kk5A0Ap.png)
 #### 2.4.1 Descrição dos resultados:
-Este gráfico tem completa relação com o gráfico acima (perfomance), entretanto trata a variação de custo do projeto com relação ao cronograma. No ínicio do projeto, o custo estaria abaixo do previsto (negativo) já que houve atraso na entrega de uma história. Entretanto ao final do projeto, como foi já foi relatado anteriormente, como houve a inclusão e a entrega de novas histórias para a Sprint 03, a custo variou acima do planejado. 
+Este gráfico tem completa relação com o gráfico acima (perfomance), entretanto trata a variação de custo do projeto com relação ao cronograma. 
+
+No início do projeto, o custo estaria abaixo do previsto (negativo) já que houve atraso na entrega de uma história. Entretanto ao final do projeto, como foi já foi relatado anteriormente, como houve a inclusão e a entrega de novas histórias para a Sprint 03, a custo variou acima do planejado. 
 
 ## 2.2 Burndown
 ![](http://imgur.com/LfSB7Ri.png)
 
 ##2.2.1 Descrição dos resultados:
-Observando o gráfico acima referente a essa Sprint, podemos observar que apesar dos pontos planejados serem bem menores que os pontos a serem concluídos, ao final da Sprint as duas retas terminaram praticamente alinhadas, o que significa que a equipe distribuiu os pontos das histórias a serem completas de maneira uniforme durante os dias da sprint. Também podemos observar que todos os pontos planejados nessa Sprint foram entregues, como também os pontos da Sprint 04 que foram adicionados a esta.
+Observando o gráfico acima referente a essa Sprint, podemos observar que apesar dos pontos planejados serem bem menores que os pontos a serem concluídos, ao final da Sprint as duas retas terminaram praticamente alinhadas, o que significa que a equipe distribuiu os pontos das histórias a serem completas de maneira uniforme durante os dias da sprint. 
+
+Também podemos observar que todos os pontos planejados nessa Sprint foram entregues, como também os pontos da Sprint 04 que foram adicionados a esta.
 
 ## 2.3 Velocity
 ![](http://i.imgur.com/5Xfwfvv.png)
 
 ### 2.3.1 Descrição dos resultados:
-Inicialmente para esta Sprint foram planejados 28 pontos, mas por conta da redução do tempo da Sprint 4 e a necessidade da criação de uma TS para refatoração e otimização do código a partir das métricas que vinham sendo coletadas ao longos das Sprints, o grupo decidiu que seria necessária a remoção de uma US no projeto, para o que mesmo fosse entregue em tempo hábil. A história a ser removida foi a US07 (Visualizar gráfico de comparação entre preços dos combustíveis entre dois municípios escolhidos) que agregaria 8 pontos para a Sprint. A história a ser criada foi a TS09(Refatorar e otimizar código) agregou 13 pontos a Sprint, sem contar os pontos trazidos da Sprint 4 que foram adicionados a Sprint 3. Outro ponto importante, foi que os pontos das TS's de atuar como Scrum Master, P.O e Tracker subiram alguns ponto nesta Sprint, pois a mesma durou mais tempo. Tudo isto, totalizou os 47 pontos que foram agregados nela e um valor de velocity de 44,3 pontos por Sprint.
+Inicialmente para esta Sprint foram planejados 28 pontos, mas por conta da redução do tempo da Sprint 4 e a necessidade da criação de uma TS para refatoração e otimização do código a partir das métricas que vinham sendo coletadas ao longos das Sprints, o grupo decidiu que seria necessária a remoção de uma US no projeto, para o que mesmo fosse entregue em tempo hábil.
+
+A história a ser removida foi a US07 (Visualizar gráfico de comparação entre preços dos combustíveis entre dois municípios escolhidos) que agregaria 8 pontos para a Sprint. A história a ser criada foi a TS09(Refatorar e otimizar código) agregou 13 pontos a Sprint, sem contar os pontos trazidos da Sprint 4 que foram adicionados a Sprint 3. Outro ponto importante, foi que os pontos das TS's de atuar como Scrum Master, P.O e Tracker subiram alguns ponto nesta Sprint, pois a mesma durou mais tempo. Tudo isto, totalizou os 47 pontos que foram agregados nela e um valor de velocity de 44,3 pontos por Sprint.
   
 # 3. Quadros 
+
 ## 3.1 Conhecimento
 ![](https://lh3.googleusercontent.com/-Kw-DObcTcqE/V2iFMbH5M5I/AAAAAAAAAkA/AZK8b1XacyUAQM8KbV9KVqqShzMCzBgugCCo/s912/qdCs03.png)
+
 ## 3.2 Pareamento
 ![](http://i.imgur.com/qwXav79.png)
+
 ## 3.3 Freqüência
 ![](https://lh3.googleusercontent.com/-wZkKtOmSat8/V2iC2z2RBvI/AAAAAAAAAjM/xGORgLZr8l4jnrEYEzUQ6RB9O7P4myzGwCCo/s912/qFs3.png)
 
 # 4. Qualidade
+
 ## 4.1 Saikuro
 ![Imgur](http://i.imgur.com/0YhW03s.png)
 ### 4.1.1 Descrição dos resultados:
