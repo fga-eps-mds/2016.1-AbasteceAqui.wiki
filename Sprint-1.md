@@ -69,7 +69,7 @@ Responsáveis: **Marco Antônio e Anderson Silva**
 
 * Como podemos observar, ao fim dessa sprint, todas as retas se encontram, isso se dá ao fato de que todos os pontos planejados inicialmente foram concluídos, assim como o débito de 8 pontos da sprint 0. 
 
-## 2.1.3 Gráficos de performance
+## 2.1.3 Gráficos de performance CPI/SPI
 ![Imgur](http://imgur.com/TmyB19Y.png)
 
 * Como os valores acumulados do custo agregado e planejado foram iguais nessa sprint e o SPI é calculado pela divisão entre os dois respectivamente, o mesmo teve valor igual a 1, significando que o andamento do projeto está de acordo com o que foi planejado inicialmente.
