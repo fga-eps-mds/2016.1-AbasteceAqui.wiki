@@ -5,8 +5,9 @@
 ## 1.2 Backlog da Sprint
 ![](https://lh3.googleusercontent.com/-9NCTtnl_Esc/V2sppkcbyOI/AAAAAAAAAnk/diXlsK4lhmcP_n1bFsIo6a1YHGn3fR20wCCo/s912/roadpmapF.PNG)
 
-* Azul Escuro: Histórias Da Sprint 4
+* Amarelo: Histórias puxadas da Sprint 4
 * Verde : História criada nessa sprint
+* Vermelho : História retirada do projeto
 
 ## 1.3 Histórias de Usuário (US) / Histórias Técnicas (TS)
 
