@@ -50,10 +50,6 @@ Caso queira saber o motivo pela variação do custo ao decorrer das Sprints, cad
 
 # Quadro
 
-## Presença
-Felizmente não houve problemas em relação a assiduidade dos integrantes nas reuniões, sendo que todos os membros participarão de quase todas as reuniões, ocorrendo somente duas faltas que foram justificadas e comunicadas antecipadamente. 
-![Imgur](http://i.imgur.com/OPR1zmI.png)
-
 ## Conhecimento
 ![](https://lh3.googleusercontent.com/-Kw-DObcTcqE/V2iFMbH5M5I/AAAAAAAAAkA/AZK8b1XacyUAQM8KbV9KVqqShzMCzBgugCCo/s912/qdCs03.png)
 
@@ -61,7 +57,8 @@ Felizmente não houve problemas em relação a assiduidade dos integrantes nas r
 ![](http://i.imgur.com/qwXav79.png)
 
 ## Freqüência
-![](https://lh3.googleusercontent.com/-wZkKtOmSat8/V2iC2z2RBvI/AAAAAAAAAjM/xGORgLZr8l4jnrEYEzUQ6RB9O7P4myzGwCCo/s912/qFs3.png)
+Felizmente não houve problemas em relação a assiduidade dos integrantes nas reuniões, sendo que todos os membros participarão de quase todas as reuniões, ocorrendo somente duas faltas que foram justificadas e comunicadas antecipadamente. 
+![Imgur](http://i.imgur.com/OPR1zmI.png)
 
 # 4. Qualidade
 Para mais detalhes sobre a qualidade por Sprints, consute a secção "Qualidade" em cada Sprint estas contém a descrição sobre estas métricas, bem como a evolução das mesmas. Abaixo segue o resultado obtido ao final da Release.
