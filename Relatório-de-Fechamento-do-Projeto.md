@@ -6,6 +6,8 @@ A segunda Release foi executado com base nas práticas ágeis do Scrum e do XP, 
 ## 2.1 Escopo
 O projeto sofreu pouca alteração em relação ao escopo inicialmente planejado, com somente uma historia removida e outra adicionada. Porém além das funcionalidades desenvolvidas o grupo manteve grande esforço na melhoria da qualidade do código, reduzindo consideravelmente os valores sobre as métricas aplicadas no projeto.
 
+Para este projeto todas as funcionalidade somente foram consideradas terminadas após a execução dos testes unitários associadas a elas, assim consegui-se manter os 100% de cobertura de código durante toda a Release 2. 
+
 Focou-se também na entrega de uma interface agradável, colocando grande empenho na melhoria da mesma.
 Para visualizar a funcionalidades desenvolvidas, acesse as [notas da Release](https://github.com/fga-gpp-mds/2016.1-AbasteceAqui/wiki/Notas-da-Release), que contém todas as funcionalidades desenvolvidas durante a release 2.
 
