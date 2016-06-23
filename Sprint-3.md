@@ -3,7 +3,7 @@
 ![](http://i.imgur.com/yL0k2y5.png)
 
 ## 1.2 Backlog da Sprint
-![](https://lh3.googleusercontent.com/-xow49rBcPP0/V2iHffOFhdI/AAAAAAAAAkI/amFOAUegW_QzK14Fa6-QXoQuANLxTR2FQCCo/s385/backlog.png)
+![](https://lh3.googleusercontent.com/-9NCTtnl_Esc/V2sppkcbyOI/AAAAAAAAAnk/diXlsK4lhmcP_n1bFsIo6a1YHGn3fR20wCCo/s912/roadpmapF.PNG)
 
 * Azul Escuro: Histórias Da Sprint 4
 * Verde : História criada nessa sprint
