@@ -67,24 +67,26 @@ Responsáveis: **Todos**
 
 ![](http://i.imgur.com/Wfk0V4q.png)
 
+### 2.1.1 Descrição Dos Resultados
+
 * Como foi evidenciado no tópico _**1.2 Backlog Da Sprint**_ nesta sprint foram adicionados 19 pontos de histórias não planejadas para essa sprint. Desses 19 pontos todos foram completos, evidenciado pelos valores iguais do custo agregado e custo real, ou seja, tudo o que foi trabalhado na sprint, foi entregue para o usuário.
 
 
-### 2.1.1 Gráfico valor agregado
+### 2.1.2 Gráfico valor agregado
 ![](http://imgur.com/AHWGLZc.png)
 
 * Como pode-se notar, o gráfico acima mostra como o projeto se desenvolveu com relação aos custos (planejado, real e agregado). Ao final da Sprint 0, o valor agregado se encontrava abaixo do planejado e do real, pois uma das histórias planejadas não foi entregue, apesar de ter havido esforço na mesma. Entretanto, ao final da Sprint 1, todos os pontos previstos, juntamente com os os pontos da história não entregue na Sprint anterior foram agregados, fazendo com que as retas dos três gráficos se encontrassem. 
 
 * Ao final da Sprint 02, como todos os pontos previstos para a mesma foram entregues, as retas se mantiveram constantes e as mesmas com relação aos três custos. Já ao final de Sprint 03, como a mesma foi adaptada a receber mais histórias referente a Sprint 04, as retas dos custos real e agregado ficaram acima da reta do planejado.
 
-### 2.1.2 Gráfico de performance CPI/SPI
+### 2.1.3 Gráfico de performance CPI/SPI
 ![](http://imgur.com/OCtTtLr.png)
 
 * Este gráfico mostra que até o final da Sprint 01, o projeto estava custando mais do que deveria. Mas é notório também que a partir do final desta mesma Sprint, como o custo real e o agregado caminhavam juntos, o CPI ao final do projeto se encontrou exatamente em 1, indicando que o custo do projeto com relação ao que foi entregue se encontrava compatível. 
 
 * É possível identificar também que ao final do projeto, como foi entregue mais do que planejado anteriormente para a Sprint 03, o SPI do projeto ficou maior que 1.
 
-### 2.4 Gráfico de variação de custo e cronograma CV/SV
+### 2.1.4 Gráfico de variação de custo e cronograma CV/SV
 ![](http://imgur.com/kk5A0Ap.png)
 
 * Este gráfico tem completa relação com o gráfico acima (perfomance), entretanto trata a variação de custo do projeto com relação ao cronograma. 
