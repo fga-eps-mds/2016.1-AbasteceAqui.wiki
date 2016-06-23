@@ -69,7 +69,7 @@ Responsáveis: **Todos**
 
 ### 2.1.1 Descrição Dos Resultados
 
-* Como foi evidenciado no tópico _**1.2 Backlog Da Sprint**_ nesta sprint foram adicionados 19 pontos de histórias não planejadas para essa sprint. Desses 19 pontos todos foram completos, evidenciado pelos valores iguais do custo agregado e custo real, ou seja, tudo o que foi trabalhado na sprint, foi entregue para o usuário.
+* Como foi evidenciado no tópico _**1.2 Backlog Da Sprint**_ nesta sprint foram adicionados 19 pontos de histórias não planejadas para essa sprint. Desses 19 pontos todos foram completos, evidenciado pelos valores iguais do custo agregado e custo real, ou seja, tudo o que foi trabalhado na sprint, foi entregue para o cliente.
 
 
 ### 2.1.2 Gráfico valor agregado
