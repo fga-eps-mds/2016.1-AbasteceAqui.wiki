@@ -12,7 +12,7 @@ Jônnatas Lennon|[@jonnatas](https://github.com/jonnatas)
 Ruan Donato|[@ruandonato](https://github.com/ruandonato)    
 Victor Fernandes|[@victorhmf](https://github.com/victorhmf) 
 
-#### Equipe MDS                                                           
+#### MDS                                                           
 Membro|Usuário git
 ----------------------- | --------------------------------
 Anderson Silva|[@andersonms1](https://github.com/andersonms1)
