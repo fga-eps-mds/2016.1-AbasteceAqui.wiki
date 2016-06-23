@@ -1,6 +1,10 @@
 ![logoPrincipal](http://i.imgur.com/LF15mw1.png)
 
-#### Equipe GPP                                              
+O AbasteceAqui é um software que tem como intuito elucidar dados relativos a preços de combustíveis no Brasil. Esta solução esta sendo desenvolvida em plataforma Ruby on Rails.
+
+![Equipe](http://i.imgur.com/DR8RnBT.png)
+
+#### GPP                                              
 Membro|Usuário git                                          
 ----------------------- | -------------------------------   
 João Guilherme|[@joaaogui](https://github.com/joaaogui)     
