@@ -143,6 +143,9 @@
 
 **Para** garantir o comportamento correto das requisições da aplicação .
 
+### TS09: Otimizar e refatorar código - 13 pontos
+![](https://lh3.googleusercontent.com/-v77T4Oou7Jo/V2iO8KGMWgI/AAAAAAAAAlk/hb-xpJpKF-A07pZxm9c_eXl2E5-oNOpgACCo/s691/ts09.png)
+
 
 
 
