@@ -28,7 +28,9 @@ Data de Inicio|Data de Fim|
 
 ## 2.3 Custo
 
-O Custo real ao final da Release foi de R$ 13.029,30, um valor um pouco acima do planejado no caso R$ 11.168,05, para mais informações decorrentes do custo no projeto, acesse a Planilha de Custo - EVM, que detalha a evolução do custo do projeto ao decorrer da Release 02. 
+O Custo real ao final da Release foi de R$ 13.029,30, um valor um pouco acima do planejado no caso R$ 11.168,05, para mais informações decorrentes do custo no projeto, acesse a [Planilha de Custo - EVM](https://docs.google.com/spreadsheets/d/1kpvUevjaWCmweTwVKNtqcgg-Y2rJQDE2yzvnJWTsck0/edit#gid=547617318), que detalha a evolução do custo do projeto ao decorrer da Release 02, abaixo segue a EVM da Release 02. 
+
+![](http://i.imgur.com/Wfk0V4q.png)
 
 Caso queira saber o motivo pela variação do custo ao decorrer das Sprints, cada Sprint contém uma secção detalhando os custos na Sprint.
 
@@ -40,5 +42,13 @@ Caso queira saber o motivo pela variação do custo ao decorrer das Sprints, cad
 
 [Sprint 03](https://github.com/fga-gpp-mds/2016.1-AbasteceAqui/wiki/Sprint-3#2-resultados)
 
-## Conclusão
+## Burndown
+## Velocity
+# Quadro
+Quadro de Conhecimento
+Quadro de Pareamento
+Quadro de Frequência
+
+
+# Conclusão
 
