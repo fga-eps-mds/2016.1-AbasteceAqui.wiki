@@ -62,7 +62,7 @@ Caso queira saber o motivo pela variação do custo ao decorrer das Sprints, cad
 Houve uma melhora no conhecimento dos integrantes em relação principalmente aos Testes, Rails e ao Ruby.
  
 ## 3.2. Pareamento
-Como pode ser visto na imagem abaixo, houve o máximo de rodizio possível na Sprint com cada integrante pareando com em rodizio durante as Sprints, assim foi possível equilibrar os pareamentos afim de equilibrar o conhecimento entre o Time responsável pelo desenvolvimento.
+Como pode ser visto na imagem abaixo, houve o máximo de rodizio possível na Sprint com cada integrante pareando em rodizio durante as Sprints, assim foi possível equilibrar os pareamentos afim de equilibrar o conhecimento entre o time responsável pelo desenvolvimento.
 ![Imgur](http://i.imgur.com/9zazfZm.png)
 
 ## 3.3. Freqüência
