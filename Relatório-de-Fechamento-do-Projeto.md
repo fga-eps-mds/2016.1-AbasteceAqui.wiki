@@ -58,6 +58,23 @@ Caso queira saber o motivo pela variação do custo ao decorrer das Sprints, cad
 ## Freqüência
 ![](https://lh3.googleusercontent.com/-wZkKtOmSat8/V2iC2z2RBvI/AAAAAAAAAjM/xGORgLZr8l4jnrEYEzUQ6RB9O7P4myzGwCCo/s912/qFs3.png)
 
+# 4. Qualidade
+Para mais detalhes sobre a qualidade por Sprints, consute a secção "Qualidade" em cada Sprint estas contém a descrição sobre estas métricas, bem como a evolução das mesmas. Abaixo segue o resultado obtido ao final da Release.
+ 
+## Saikuro
+![Imgur](http://i.imgur.com/0YhW03s.png)
+
+## Rails Best Practices
+![Imgur](http://i.imgur.com/hUoEUZY.png)
+
+## Cobertura (Rspec)
+![Imgur](http://i.imgur.com/dn49wQY.png)
+
+## Stats
+Foi desconsiderada por se mostrar ineficiente neste projeto.
+
+## Flay
+![Imgur](http://i.imgur.com/3gtu8eN.png)
 
 # Conclusão
 
