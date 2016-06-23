@@ -61,7 +61,6 @@ Responsáveis: **Todos**
 **Para** garantir a qualidade do projeto.
 
 
-
 # 2. Resultados
 ## 2.1 EVM
 
@@ -69,6 +68,9 @@ Responsáveis: **Todos**
 
 ### 2.2 Gráfico valor agregado
 ![](http://imgur.com/AHWGLZc.png)
+
+#### 2.2.1 Descrição dos resultados:
+Como pode-se notar, o gráfico acima mostra como o projeto se desenvolveu com relação aos custos (planejado, real e agregado). Ao final da Sprint 0, o valor agregado se encontrava abaixo do planejado e do real, pois uma das histórias planejadas não foi entregue, apesar de ter havido esforço na mesma. Entretanto, ao final da Sprint 1, todos os pontos previstos mais os pontos da história não entregue na Sprint anterior foram agregados, fazendo com que a reta dos três gráficos se encontra-se. Ao final da Sprint 02, como todos os pontos previstos foram entregues, a reta se manteve constante e a mesma com relação aos três custos. Já ao final de Sprint 03, como a mesma foi adaptada a receber mais histórias referente a Sprint 04, os custos real e agregado ficaram acima do planejado, algo que é possível perceber pois está ilustrado no gráfico.
 
 ### 2.3 Gráfico de performance
 ![](http://imgur.com/OCtTtLr.png)
