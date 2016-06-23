@@ -21,7 +21,7 @@ Marco Antônio|[@MarcoRLK](https://github.com/MarcoRLK)
 Ygor Galeno|[@jokman](https://github.com/jokman)
 Thiago Lima|[@ThiagosLima](https://github.com/ThiagosLima)
 
-![](http://imgur.com/Xas24mr)
+![R1](http://imgur.com/Xas24mr)
 * [Release 1](http://lappis.unb.br/redmine/projects/grupo-7-gasolina/wiki)
 
 * [Release 2](http://i.imgur.com/rOjeB8x.png)
