@@ -57,7 +57,7 @@ Caso queira saber o motivo pela variação do custo ao decorrer das Sprints, cad
 ### Conhecimento Final
 ![](https://lh3.googleusercontent.com/-Kw-DObcTcqE/V2iFMbH5M5I/AAAAAAAAAkA/AZK8b1XacyUAQM8KbV9KVqqShzMCzBgugCCo/s912/qdCs03.png)
 
-### Conhecimento Final
+### Descrção
 Houve uma melhora no conhecimento dos integrantes em relação principalmente aos Testes, Rails e ao Ruby.
  
 ## Pareamento
