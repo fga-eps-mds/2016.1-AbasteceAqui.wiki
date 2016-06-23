@@ -53,11 +53,16 @@ Caso queira saber o motivo pela variação do custo ao decorrer das Sprints, cad
 ## Conhecimento
 ### Conhecimento Inicial 
 ![](http://i.imgur.com/R3PhEfC.png)
-### Conhecimento Fianl
+
+### Conhecimento Final
 ![](https://lh3.googleusercontent.com/-Kw-DObcTcqE/V2iFMbH5M5I/AAAAAAAAAkA/AZK8b1XacyUAQM8KbV9KVqqShzMCzBgugCCo/s912/qdCs03.png)
 
+### Conhecimento Final
+Houve uma melhora no conhecimento dos integrantes em relação principalmente aos Testes, Rails e ao Ruby.
+ 
 ## Pareamento
-![](http://i.imgur.com/qwXav79.png)
+Como pode ser visto na imagem abaixo, houve o máximo de rodizio possível na Sprint com cada integrante pareando com em rodizio durante as Sprints, assim foi possível equilibrar os pareamentos afim de equilibrar o conhecimento entre o Time responsável pelo desenvolvimento.
+![Imgur](http://i.imgur.com/9zazfZm.png)
 
 ## Freqüência
 Felizmente não houve problemas em relação a assiduidade dos integrantes nas reuniões, sendo que todos os membros participarão de quase todas as reuniões, ocorrendo somente duas faltas que foram justificadas e comunicadas antecipadamente. 
