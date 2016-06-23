@@ -1,3 +1,4 @@
+
 # 1.Resumo da Segunda Release
 A segunda Release foi executado com base nas práticas ágeis do Scrum e do XP, no intervalo de 24/05/2016 a 23/06/2016.
 
@@ -42,40 +43,43 @@ Caso queira saber o motivo pela variação do custo ao decorrer das Sprints, cad
 
 [Sprint 03](https://github.com/fga-gpp-mds/2016.1-AbasteceAqui/wiki/Sprint-3#2-resultados)
 
-## 2.4 Burndown
+## Burndown
 
-## 2.5 Velocity
+## Velocity
 ![](http://i.imgur.com/5Xfwfvv.png)
 
-## 2.6 Quadro
+# Quadro
+
+## Presença
+Felizmente não houve problemas em relação a assiduidade dos integrantes nas reuniões, sendo que todos os membros participarão de quase todas as reuniões, ocorrendo somente duas faltas que foram justificadas e comunicadas antecipadamente. 
+![Imgur](http://i.imgur.com/OPR1zmI.png)
 
 ## Conhecimento
 ![](https://lh3.googleusercontent.com/-Kw-DObcTcqE/V2iFMbH5M5I/AAAAAAAAAkA/AZK8b1XacyUAQM8KbV9KVqqShzMCzBgugCCo/s912/qdCs03.png)
 
-## 2.7 Pareamento
+## Pareamento
 ![](http://i.imgur.com/qwXav79.png)
 
-## 2.8 Freqüência
+## Freqüência
 ![](https://lh3.googleusercontent.com/-wZkKtOmSat8/V2iC2z2RBvI/AAAAAAAAAjM/xGORgLZr8l4jnrEYEzUQ6RB9O7P4myzGwCCo/s912/qFs3.png)
 
-## 2.9 Qualidade
+# 4. Qualidade
 Para mais detalhes sobre a qualidade por Sprints, consute a secção "Qualidade" em cada Sprint estas contém a descrição sobre estas métricas, bem como a evolução das mesmas. Abaixo segue o resultado obtido ao final da Release.
 
-## 2.10 Cobertura (Rspec)
+## Cobertura (Rspec)
 ![Imgur](http://i.imgur.com/dn49wQY.png)
  
-## 2.11 Saikuro
+## Saikuro
 ![Imgur](http://i.imgur.com/0YhW03s.png)
 
-## 2.12 Rails Best Practices
+## Rails Best Practices
 ![Imgur](http://i.imgur.com/hUoEUZY.png)
 
-## 2.13 Stats
+## Stats
 Foi desconsiderada por se mostrar ineficiente neste projeto.
 
-## 2.14 Flay
+## Flay
 ![Imgur](http://i.imgur.com/3gtu8eN.png)
 
-# 3. Conclusão
-
+# Conclusão
 Com o resultado final do projeto, entende-se que o mesmo foi bem executado. Apesar das dificuldades encontradas, tanto nas tecnologias quanto nas metodologias, houve um grande crescimento de toda equipe, no âmbito técnico e pessoal. O grau de interesse dos membros do projeto, somado a dedicação, permitiu que a equipe superasse todos os problemas e chegasse a um produto final que trouxesse satisfação a todos envolvidos, chamado AbasteceAqui.
