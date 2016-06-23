@@ -102,6 +102,7 @@ Inicialmente para esta Sprint foram planejados 28 pontos, mas por conta da redu√
 
 # 4. Qualidade
 ## 4.1 Saikuro
+![](https://lh3.googleusercontent.com/-RFDb40qMcjo/V2tJk-EGdSI/AAAAAAAAAo0/ecgFnjLe-P0cfB82f4N0_KM4Na3Y9OFiQCCo/s594/saikuro%2Bmethods.PNG)
 
 ## 4.2 Rails Best Practices
 ![Imgur](http://i.imgur.com/hUoEUZY.png)
