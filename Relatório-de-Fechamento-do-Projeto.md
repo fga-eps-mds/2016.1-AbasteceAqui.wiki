@@ -43,11 +43,14 @@ Caso queira saber o motivo pela variação do custo ao decorrer das Sprints, cad
 [Sprint 03](https://github.com/fga-gpp-mds/2016.1-AbasteceAqui/wiki/Sprint-3#2-resultados)
 
 ## Burndown
+
 ## Velocity
+![](http://i.imgur.com/5Xfwfvv.png)
+
 # Quadro
-Quadro de Conhecimento
-Quadro de Pareamento
-Quadro de Frequência
+## Quadro de Conhecimento
+## Quadro de Pareamento
+## Quadro de Frequência
 
 
 # Conclusão
