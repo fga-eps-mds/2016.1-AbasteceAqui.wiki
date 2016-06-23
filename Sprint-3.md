@@ -8,6 +8,7 @@
  
 ![](https://lh3.googleusercontent.com/-MqHDmJ8T7-A/V2ssrvc9mMI/AAAAAAAAAoE/NpB0xoMpk3oN_szV_TlDWwFrwJxfCtongCCo/s345/road3.PNG)
 
+* **Azul** : História planejadas no Roadmap do projeto
 * **Amarelo**: Histórias puxadas da Sprint 4
 * **Verde** : História criada nessa sprint por necessidade
 * **Vermelho** : História retirada do projeto
