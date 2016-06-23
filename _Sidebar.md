@@ -2,14 +2,14 @@
 
 ## Release 1
 
-- [[Release 1]]
+- [Release 1](http://lappis.unb.br/redmine/projects/grupo-7-gasolina/wiki)
 
 ## Release 2 
 
 - [[Planejamento da Release]]
  * [[Backlog do Produto]]
  * [[Descrição Do Acompanhamento do Projeto]]
- * [[Planilha de Custo - EVM]]
+ * [Planilha de Custo - EVM](https://docs.google.com/spreadsheets/d/1kpvUevjaWCmweTwVKNtqcgg-Y2rJQDE2yzvnJWTsck0/edit#gid=547617318)
 
 ### Sprints Do Projeto
 
