@@ -105,7 +105,7 @@ Inicialmente para esta Sprint foram planejados 28 pontos, mas por conta da redu�
 
 # 4. Qualidade
 ## 4.1 Saikuro
-![](https://lh3.googleusercontent.com/-RFDb40qMcjo/V2tJk-EGdSI/AAAAAAAAAo0/ecgFnjLe-P0cfB82f4N0_KM4Na3Y9OFiQCCo/s594/saikuro%2Bmethods.PNG)
+![Imgur](http://i.imgur.com/0YhW03s.png)
 ### 4.1.1 Descrição dos resultados:
 Analisando a Sprint anterior (02), percebemos que existiam métodos com complexidade 7, o que de acordo com os indicadores usados pela equipe, eram métodos preocupantes e que possivelmente deveriam ser refatorados. Desta forma, a TS09 (Refatorar e otimizar código) trouxe grande evolução ao código neste quesito, já que o método mais complexo agora tem complexidade 4, que é uma boa complexidade de acordo com os indicadores utilizados.
 
