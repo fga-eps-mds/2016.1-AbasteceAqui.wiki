@@ -1,7 +1,7 @@
 # 1.Resumo da Segunda Release
+A segunda Release foi executado com base nas práticas ágeis do Scrum e do XP, no intervalo de 24/05/2016 a 23/06/2016.
 
 # 2.Resultado da Segunda Release
-A segunda Release foi executado com base nas práticas ágeis do Scrum e do XP, no intervalo de 24/05/2016 a 23/06/2016.
 
 ## 2.1 Escopo
 O projeto sofreu pouca alteração em relação ao escopo inicialmente planejado, com somente uma historia removida e outra adicionada. Porém além das funcionalidades desenvolvidas o grupo manteve grande esforço na melhoria da qualidade do código, reduzindo consideravelmente os valores sobre as métricas aplicadas no projeto.
