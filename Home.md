@@ -21,10 +21,10 @@ Marco Antônio|[@MarcoRLK](https://github.com/MarcoRLK)
 Ygor Galeno|[@jokman](https://github.com/jokman)
 Thiago Lima|[@ThiagosLima](https://github.com/ThiagosLima)
 
-![R1](https://lh3.googleusercontent.com/-6suN0KGhXOA/V2wpdsiKmsI/AAAAAAAAAqg/zlkDX47K12MeRgGEq8kyAraRj0cwuMsTQCCo/s195/release1.jpg) [R1](http://lappis.unb.br/redmine/projects/grupo-7-gasolina/wiki)
+![R1](https://lh3.googleusercontent.com/-6suN0KGhXOA/V2wpdsiKmsI/AAAAAAAAAqg/zlkDX47K12MeRgGEq8kyAraRj0cwuMsTQCCo/s195/release1.jpg) 
+[R1](http://lappis.unb.br/redmine/projects/grupo-7-gasolina/wiki)
 
-* [Release 2](http://i.imgur.com/rOjeB8x.png)
-
+![R2](https://lh3.googleusercontent.com/-MV8yULHd8Ys/V2wpYpgHReI/AAAAAAAAAqs/9gpFvJKS4bUg432xMm-unYguWwiYdTtqACCo/s195/r2.jpg)
  * [Planejamento da Release](Planejamento-Da-Release)
   * [Backlog do Produto](Backlog-Do-Produto)
   * [Descrição do Acompanhamento do Projeto](https://github.com/fga-gpp-mds/2016.1-AbasteceAqui/wiki/Descri%C3%A7%C3%A3o-do-Acompanhamento-do-Projeto)
