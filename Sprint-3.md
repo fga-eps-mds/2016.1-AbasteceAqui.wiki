@@ -99,9 +99,11 @@ Responsáveis: **Todos**
 ### 2.1.4 Gráfico de variação de custo e cronograma CV/SV
 ![](http://imgur.com/kk5A0Ap.png)
 
-* Este gráfico tem completa relação com o gráfico acima (perfomance), entretanto trata a variação de custo do projeto com relação ao cronograma. 
+* No início do projeto, o CV estava abaixo do previsto (negativo) já que houve atraso na entrega de uma história. Entretanto, até o final do projeto, no decorrer do restante das sprints, ele se manteve com valor 0, significando que o projeto estava custando exatamente o que estava sendo entregue ao cliente.
 
-* No início do projeto, o custo estaria abaixo do previsto (negativo) já que houve atraso na entrega de uma história. Entretanto ao final do projeto, como foi já foi relatado anteriormente, como houve a inclusão e a entrega de novas histórias para a Sprint 03, a custo variou acima do planejado. 
+* Em relação ao SV, também podemos observar, que na sprint inicial houve um pequeno atraso no projeto, devido ao fato da história que não foi entregue completamente, mas posteriormente esse valor manteve-se em 0 até o final da sprint 2, significando que o projeto estava no prazo. Na sprint 3, o valor do SV ficou maior que 0, devido ao fato relatado anteriormente das histórias adicionadas nessa sprint, logo, foi agregado ao cliente um valor maior do que havia sido planejado inicialmente.
+
+
 
 ## 2.2 Burndown
 ![](http://imgur.com/LfSB7Ri.png)
