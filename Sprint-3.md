@@ -73,9 +73,9 @@ Responsáveis: **Todos**
 
 * Análise ETC e EAC:
  * ETC: Como o ETC indica qual é o valor que ainda é necessário ser gasto para o fim da release, foi um ótimo indicador de quanto ainda seria gasto no projeto, trazendo uma visão de custos, que caso existisse um cliente real, seria de grande importância. 
-  * Analisando o resultado em si, no final da sprint 3 ainda se encontra um custo faltante de R$ 97.97, o qual é exatamente o custo do nosso ponto de história, por que só foram terminados 133 dos 134 pontos planejados, ou seja, esse custo remanescente do ETC, se referente a esse um ponto faltante, em relação ao planejamento.
+   * Analisando o resultado em si, no final da sprint 3 ainda se encontra um custo faltante de R$ 97.97, o qual é exatamente o custo do nosso ponto de história, por que só foram terminados 133 dos 134 pontos planejados, ou seja, esse custo remanescente do ETC, se referente a esse um ponto faltante, em relação ao planejamento.
  * EAC: Já o EAC, indica qual a estimativa de custo do projeto, ao fim de cada sprint. No final da sprint 0, houve um EAC maior que o BAC pelo motivo de termos trabalhado a mais do que o que foi agregado ao cliente, o que ocasionou um custo real maior que o valor agregado, o que por sua vez ocasionou em um CPI menor que 1. Como o EAC é calculado da seguinte forma: BAC/CPI, vide [[Descrição do Acompanhamento do Projeto]], O valor do EAC ficou maior que o BAC do projeto.
-  * Como nas sprints, tudo o que foi trabalhado foi entregue ao cliente, o CPI continuou igual a 1, e em consequência disso, o EAC se encontrou igual ao BAC nas sprints subsequentes
+   * Como nas sprints que vieram, tudo o que foi trabalhado foi entregue ao cliente, o CPI continuou igual a 1, e em consequência disso, o EAC se encontrou igual ao BAC nas sprints subsequentes
  
 
 
