@@ -104,7 +104,7 @@ Inicialmente para esta Sprint foram planejados 28 pontos, mas por conta da redu�
 ## 4.1 Saikuro
 ![](https://lh3.googleusercontent.com/-RFDb40qMcjo/V2tJk-EGdSI/AAAAAAAAAo0/ecgFnjLe-P0cfB82f4N0_KM4Na3Y9OFiQCCo/s594/saikuro%2Bmethods.PNG)
 ### 4.1.1 Descrição dos resultados:
-Analisando a Sprint anterior (02), percebemos que existiam métodos com complexidade 7, o que de acordo com os indicadores usados pela equipe, eram métodos preocupantes e que possivelmente deveriam ser refatorados. Desta forma, a TS09 (Refatorar e otimizar código) trouxe grande evolução ao código neste quesito, já que o método mais complexo agora tem complexidade 4, que é uma complexidade considerada boa de acordo com os indicadores utilizados.
+Analisando a Sprint anterior (02), percebemos que existiam métodos com complexidade 7, o que de acordo com os indicadores usados pela equipe, eram métodos preocupantes e que possivelmente deveriam ser refatorados. Desta forma, a TS09 (Refatorar e otimizar código) trouxe grande evolução ao código neste quesito, já que o método mais complexo agora tem complexidade 4, que é uma boa complexidade de acordo com os indicadores utilizados.
 
 ## 4.2 Rails Best Practices
 ![Imgur](http://i.imgur.com/hUoEUZY.png)
