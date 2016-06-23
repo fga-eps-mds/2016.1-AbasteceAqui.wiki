@@ -1,19 +1,17 @@
 # Funcionalidades desenvolvidas/Entregues
 
-**1.** O usuário pode determinar uma rota entre dois municípios, e visualizar os melhores municípios para abastecer durante a viagem.
+**1.** O usuário pode determinar uma cidade de origem e destino e visualizar os melhores municípios para abastecer durante a viagem de acordo com a rota traçada pelo sistema.
 
-**2.** O usuário visualizar gráficos anual dos preços dos combustíveis por município.
+**2.** O usuário pode visualizar um gráfico anual dos preços dos combustíveis por município.
 
-**3.** O usuário visualizar gráficos mensal dos preços dos combustíveis por município.
+**3.** O usuário pode visualizar um gráfico mensal dos preços dos combustíveis por município.
 
-**4.** O usuário visualizar gráficos anual dos preços dos combustíveis por estado.
+**4.** O usuário pode visualizar um gráfico anual dos preços dos combustíveis por estado.
 
-**5.** O usuário visualizar gráficos mensal dos preços dos combustíveis por estado.
+**5.** O usuário pode visualizar um gráfico mensal dos preços dos combustíveis por estado.
 
-**6.** O usuário visualizar gráficos mensal dos preços dos combustíveis no país.
+**6.** O usuário pode visualizar um gráfico mensal dos preços dos combustíveis no país.
 
-**7.** O usuário visualizar gráficos da comparação do preço dos combustíveis por município.
+**7.** O usuário pode visualizar um ranking dos municípios no estado com base no preço dos combustíveis.
 
-**8.** O usuário visualizar ranking dos municípios no estado com base no preço dos combustíveis.
-
-**9.** O usuário visualizar visualizar o ranking do desvio padrão dos combustíveis no município.
+**8.** O usuário pode visualizar um ranking do desvio padrão dos combustíveis no município.
