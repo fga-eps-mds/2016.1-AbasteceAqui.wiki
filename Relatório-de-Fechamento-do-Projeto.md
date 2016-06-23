@@ -46,46 +46,46 @@ Caso queira saber o motivo pela variação do custo ao decorrer das Sprints, cad
 ## 2.4 Burndown da Release
 ![Imgur](http://i.imgur.com/YPT4pyX.png)
 
-## Velocity
+## 2.5 Velocity
 ![](http://i.imgur.com/5Xfwfvv.png)
 
-# Quadro
+# 3. Quadro
 
-## Conhecimento
-### Conhecimento Inicial 
+## 3.1. Conhecimento
+### 3.1.1. Conhecimento Inicial 
 ![](http://i.imgur.com/R3PhEfC.png)
 
-### Conhecimento Final
+### 3.1.2. Conhecimento Final
 ![](https://lh3.googleusercontent.com/-Kw-DObcTcqE/V2iFMbH5M5I/AAAAAAAAAkA/AZK8b1XacyUAQM8KbV9KVqqShzMCzBgugCCo/s912/qdCs03.png)
 
-### Descrição
+### 3.1.3. Descrição
 Houve uma melhora no conhecimento dos integrantes em relação principalmente aos Testes, Rails e ao Ruby.
  
-## Pareamento
+## 3.2. Pareamento
 Como pode ser visto na imagem abaixo, houve o máximo de rodizio possível na Sprint com cada integrante pareando com em rodizio durante as Sprints, assim foi possível equilibrar os pareamentos afim de equilibrar o conhecimento entre o Time responsável pelo desenvolvimento.
 ![Imgur](http://i.imgur.com/9zazfZm.png)
 
-## Freqüência
+## 3.3. Freqüência
 Felizmente não houve problemas em relação a assiduidade dos integrantes nas reuniões, sendo que todos os membros participarão de quase todas as reuniões, ocorrendo somente duas faltas que foram justificadas e comunicadas antecipadamente. 
 ![Imgur](http://i.imgur.com/OPR1zmI.png)
 
 # 4. Qualidade
 Para mais detalhes sobre a qualidade por Sprints, consute a secção "Qualidade" em cada Sprint estas contém a descrição sobre estas métricas, bem como a evolução das mesmas. Abaixo segue o resultado obtido ao final da Release.
 
-## Cobertura (Rspec)
+## 4.1 Cobertura (Rspec)
 ![Imgur](http://i.imgur.com/dn49wQY.png)
  
-## Saikuro
+## 4.2 Saikuro
 ![Imgur](http://i.imgur.com/0YhW03s.png)
 
-## Rails Best Practices
+## 4.3 Rails Best Practices
 ![Imgur](http://i.imgur.com/hUoEUZY.png)
 
-## Stats
+## 4.4 Stats
 Foi desconsiderada por se mostrar ineficiente neste projeto.
 
-## Flay
+## 4.5 Flay
 ![Imgur](http://i.imgur.com/3gtu8eN.png)
 
-# Conclusão
+# 5. Conclusão
 Com o resultado final do projeto, entende-se que o mesmo foi bem executado. Apesar das dificuldades encontradas, tanto nas tecnologias quanto nas metodologias, houve um grande crescimento de toda equipe, no âmbito técnico e pessoal. O grau de interesse dos membros do projeto, somado a dedicação, permitiu que a equipe superasse todos os problemas e chegasse a um produto final que trouxesse satisfação a todos envolvidos, chamado AbasteceAqui.
