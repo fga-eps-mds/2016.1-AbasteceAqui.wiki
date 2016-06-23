@@ -21,11 +21,9 @@ Marco Antônio|[@MarcoRLK](https://github.com/MarcoRLK)
 Ygor Galeno|[@jokman](https://github.com/jokman)
 Thiago Lima|[@ThiagosLima](https://github.com/ThiagosLima)
 
-![Release1](http://i.imgur.com/Xas24mr.png)
-
 * [Release 1](http://lappis.unb.br/redmine/projects/grupo-7-gasolina/wiki)
 
-![Release2](http://i.imgur.com/rOjeB8x.png)
+* [Release2](http://i.imgur.com/rOjeB8x.png)
 
  * [Planejamento da Release](Planejamento-Da-Release)
   * [Backlog do Produto](Backlog-Do-Produto)
