@@ -12,9 +12,13 @@ Foram definidas 9 histórias de usuário e 08 histórias técnicas, totalizando 
 
 Detalhes e histórias completas podem ser encontrados em Backlog Do Produto.
 
-## 3. RoadMap
+## 3. RoadMap Inicial / Roadmap Final (Adaptado)
 
+### 3.1 Inicial
 ![RoadMap](http://i.imgur.com/5m6n5MW.png)
+
+### 3.2 Final
+![](https://lh3.googleusercontent.com/-1XDvk-YEwNM/V2snxMkn9aI/AAAAAAAAAnQ/JQJL_tXR0X07lw42oCZwqM4xQtjIySFGQCCo/s912/roadpmapF.PNG)
 
 # 4. Papéis
 
