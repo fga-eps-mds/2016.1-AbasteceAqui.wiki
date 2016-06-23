@@ -21,7 +21,7 @@ Marco Antônio|[@MarcoRLK](https://github.com/MarcoRLK)
 Ygor Galeno|[@jokman](https://github.com/jokman)
 Thiago Lima|[@ThiagosLima](https://github.com/ThiagosLima)
 
-![R1](https://lh3.googleusercontent.com/-6suN0KGhXOA/V2wpdsiKmsI/AAAAAAAAAqg/zlkDX47K12MeRgGEq8kyAraRj0cwuMsTQCCo/s195/release1.jpg)* [Release 1](http://lappis.unb.br/redmine/projects/grupo-7-gasolina/wiki)
+![R1](https://lh3.googleusercontent.com/-6suN0KGhXOA/V2wpdsiKmsI/AAAAAAAAAqg/zlkDX47K12MeRgGEq8kyAraRj0cwuMsTQCCo/s195/release1.jpg) [R1](http://lappis.unb.br/redmine/projects/grupo-7-gasolina/wiki)
 
 * [Release 2](http://i.imgur.com/rOjeB8x.png)
 
