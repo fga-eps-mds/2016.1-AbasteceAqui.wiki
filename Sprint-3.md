@@ -5,9 +5,12 @@
 ## 1.2 Backlog da Sprint
 ![](https://lh3.googleusercontent.com/-9NCTtnl_Esc/V2sppkcbyOI/AAAAAAAAAnk/diXlsK4lhmcP_n1bFsIo6a1YHGn3fR20wCCo/s912/roadpmapF.PNG)
 
-* Amarelo: Histórias puxadas da Sprint 4
-* Verde : História criada nessa sprint
-* Vermelho : História retirada do projeto
+**Observação**: Mudanças tiveram que ser feitas para a Sprint em questão, já que as apresentações finais para o projeto foram adiantadas em uma semana, o que ocasionaria uma Sprint 4 (sprint seguinte) de apenas 2 dias. Desta forma, o grupo decidiu que não haveria Sprint 4, foram trazidas duas histórias previstas para a Sprint 4, para a Sprint 3 e também foram adicionados mais dois dias a Sprint 3. O Roadpmap abaixo deixa isto claro:
+ 
+
+* **Amarelo**: Histórias puxadas da Sprint 4
+* **Verde** : História criada nessa sprint
+* **Vermelho** : História retirada do projeto
 
 ## 1.3 Histórias de Usuário (US) / Histórias Técnicas (TS)
 
