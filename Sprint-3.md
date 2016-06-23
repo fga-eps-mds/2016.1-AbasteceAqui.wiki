@@ -3,9 +3,9 @@
 ![](http://i.imgur.com/yL0k2y5.png)
 
 ## 1.2 Backlog da Sprint
-![](https://lh3.googleusercontent.com/-9NCTtnl_Esc/V2sppkcbyOI/AAAAAAAAAnk/diXlsK4lhmcP_n1bFsIo6a1YHGn3fR20wCCo/s912/roadpmapF.PNG)
+![](https://lh3.googleusercontent.com/-MqHDmJ8T7-A/V2ssrvc9mMI/AAAAAAAAAoE/NpB0xoMpk3oN_szV_TlDWwFrwJxfCtongCCo/s345/road3.PNG)
 
-**Observação**: Mudanças tiveram que ser feitas para a Sprint em questão, já que as apresentações finais para o projeto foram adiantadas em uma semana, o que ocasionaria uma Sprint 4 (sprint seguinte) de apenas 2 dias. Desta forma, o grupo decidiu que não haveria Sprint 4, foram trazidas duas histórias previstas para a Sprint 4, para a Sprint 3 e também foram adicionados mais dois dias a Sprint 3. O Roadpmap abaixo deixa isto claro:
+**Observação**: Mudanças tiveram que ser feitas para a Sprint em questão, já que as entregas do projeto foram adiantadas em uma semana, o que ocasionaria uma Sprint 4 (sprint seguinte) de apenas 2 dias. Desta forma, o grupo decidiu que não haveria Sprint 4, exclui-se uma história e foram trazidas duas histórias previstas para a Sprint 4 para a Sprint 3. Os dois dias que sobrariam da Sprint 4, foram adicionados a Sprint 3. O Roadpmap abaixo evidência as mudanças:
  
 
 * **Amarelo**: Histórias puxadas da Sprint 4
