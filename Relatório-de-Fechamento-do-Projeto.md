@@ -60,15 +60,15 @@ Caso queira saber o motivo pela variação do custo ao decorrer das Sprints, cad
 
 # 4. Qualidade
 Para mais detalhes sobre a qualidade por Sprints, consute a secção "Qualidade" em cada Sprint estas contém a descrição sobre estas métricas, bem como a evolução das mesmas. Abaixo segue o resultado obtido ao final da Release.
+
+## Cobertura (Rspec)
+![Imgur](http://i.imgur.com/dn49wQY.png)
  
 ## Saikuro
 ![Imgur](http://i.imgur.com/0YhW03s.png)
 
 ## Rails Best Practices
 ![Imgur](http://i.imgur.com/hUoEUZY.png)
-
-## Cobertura (Rspec)
-![Imgur](http://i.imgur.com/dn49wQY.png)
 
 ## Stats
 Foi desconsiderada por se mostrar ineficiente neste projeto.
