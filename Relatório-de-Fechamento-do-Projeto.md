@@ -48,9 +48,15 @@ Caso queira saber o motivo pela variação do custo ao decorrer das Sprints, cad
 ![](http://i.imgur.com/5Xfwfvv.png)
 
 # Quadro
-## Quadro de Conhecimento
-## Quadro de Pareamento
-## Quadro de Frequência
+
+## Conhecimento
+![](https://lh3.googleusercontent.com/-Kw-DObcTcqE/V2iFMbH5M5I/AAAAAAAAAkA/AZK8b1XacyUAQM8KbV9KVqqShzMCzBgugCCo/s912/qdCs03.png)
+
+## Pareamento
+![](http://i.imgur.com/qwXav79.png)
+
+## Freqüência
+![](https://lh3.googleusercontent.com/-wZkKtOmSat8/V2iC2z2RBvI/AAAAAAAAAjM/xGORgLZr8l4jnrEYEzUQ6RB9O7P4myzGwCCo/s912/qFs3.png)
 
 
 # Conclusão
