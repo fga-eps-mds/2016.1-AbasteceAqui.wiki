@@ -43,6 +43,8 @@ Caso queira saber o motivo pela variação do custo ao decorrer das Sprints, cad
 
 [Sprint 03](https://github.com/fga-gpp-mds/2016.1-AbasteceAqui/wiki/Sprint-3#2-resultados)
 
+Se somarmos os R$ 13.029,30, que foi o custo real da release 2, com os R$ 33.135,60 que foi o custo real da release 1, já incluindo o custo com aquisições, chegamos a um custo total do projeto de R$ 46.164,90.
+
 ## 2.4 Burndown da Release
 ![Imgur](http://i.imgur.com/YPT4pyX.png)
 
